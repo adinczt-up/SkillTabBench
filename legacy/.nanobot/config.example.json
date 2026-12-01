@@ -1,0 +1,17 @@
+{
+  "providers": {
+    "custom": {
+      "apiKey": "${OPENAI_COMPATIBLE_API_KEY}",
+      "apiBase": "${OPENAI_COMPATIBLE_BASE_URL}"
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": "YOUR_MODEL_ID",
+      "provider": "custom",
+      "contextWindowTokens": 32000,
+      "maxToolIterations": 70,
+      "temperature": 0
+    }
+  }
+}
