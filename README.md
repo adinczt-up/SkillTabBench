@@ -4,30 +4,28 @@ Companion repository for *SkillTab-Bench: Benchmarking Skill-Driven Agents for M
 
 ## Quick start
 
-Use Python 3.11 or newer. The offline demo, archive preparation, validation, and aggregation require only the standard library.
+Download or check out this repository, then open its root directory. Use Python 3.11 or newer. The offline demo, archive preparation, validation, and aggregation require only the standard library.
 
 ```bash
-git clone https://github.com/adinczt-up/SkillTabBench.git
-cd SkillTabBench
 python benchmark.py demo --out runs/demo
 python benchmark.py validate --tasks legacy/task.json
 python benchmark.py prepare-resources --out assets
 ```
 
-The demo solves a small two-turn task using both Python and SQL, injects one failure, and checks the seven manuscript metrics and five optional legacy metrics against expected values. Its `runs/demo/table3.csv` illustrates the report format using synthetic data. `validate` counts **134 dialogues, 560 turns, and 669 unique source tables** in the upstream task snapshot.
+The demo solves a small two-turn task using both Python and SQL, injects one failure, and checks the seven manuscript metrics and five optional legacy metrics against expected values. Its `runs/demo/table3.csv` illustrates the report format using synthetic data. `validate` counts **134 dialogues, 560 turns, and 669 source table-file paths** in the upstream task snapshot.
 
 ## Which assets are available?
 
 | Resource | Public snapshot in this repository | Manuscript protocol |
 | --- | --- | --- |
 | Task data | 134 dialogues, 560 turns, 669 source table files, 2,084 rubric points | Same headline counts. The manuscript uses a taxonomy of 6 domains and 28 subdomains. The public JSON lacks final per-dialogue domain, provenance, and DAG labels. |
-| Skills | 8 basic + 284 domain-specific skill packages (292 total) | 93 generic + 200 table-specific packages (293 total). Supply the manuscript's frozen inventory to run these conditions. |
+| Skills | [293 upstream skill packages](paper-skills/README.md) with [version and license manifest](paper-skills/manifest.json). The historical 292-package snapshot is archived under `legacy/`. | 93 generic + 200 table-specific packages. Use `--asset-profile paper --skills-root paper-skills`. |
 | Difficulty and retrieval gold | Legacy difficulty tags and related-table hints | Use reviewed DAG labels, two table-structure flags, and explicit required table paths. Legacy hints can refer to extracted worksheet names that are absent from the workspace. |
 | Results | Raw benchmark resources and reproducible smoke tests | The run and score commands generate new results. Manuscript result logs and the original judge configuration are separate inputs. |
 
 The bundled JSON retains its original content, including an empty user query in `tab_9f3109c568f4` at `idx=1`. The pinned upstream archives and public supplement are under [legacy](legacy). Their provenance and hashes are in [the upstream inventory](legacy/UPSTREAM.md).
 
-## Run a public-snapshot pilot
+## Run a historical-snapshot pilot
 
 Prepare one task and inspect the isolated workspace without contacting a model provider:
 
@@ -43,12 +41,12 @@ The historical snapshot mode labels are `upstream-no-skill`, `upstream-basic-onl
 ## Run the manuscript protocol
 
 1. Prepare a frozen, reviewed task file. The demo's `runs/demo/tasks.json` provides the annotated schema. Run `python benchmark.py validate --strict --tasks paper-tasks.json`.
-2. Put the reviewed skill packages under `paper-skills/generic/<name>/SKILL.md` and `paper-skills/table-specific/<name>/SKILL.md`. Pass `--skills-root paper-skills` and use the default `--asset-profile paper`. Runs with skills validate both pool sizes and disallow overlapping package names.
+2. Use the [released skill pool](paper-skills/README.md) with `--asset-profile paper --skills-root paper-skills`. The loader validates both pool sizes and disallows overlapping package names. Review any task-level skill labels against the released inventory before using skill diagnostics.
 3. Run each desired condition: `no-skill`, `generic-only`, `table-only`, `full-skill`. Use the same task file, runtime settings, and `--k 3` for all conditions. Keep each run in a separate output directory. Table hints are disabled by default.
 4. Run the judge and scorer. The example uses an independent, authenticated Codex judge. The rules-only path, obtained by omitting both judge flags, is useful for smoke tests and does not produce RQ.
 
 ```bash
-python benchmark.py run-nanobot --tasks paper-tasks.json --data-root assets/data --skills-root paper-skills --skill-mode full-skill --config local-nanobot.json --k 3 --out runs/nanobot-full
+python benchmark.py run-nanobot --tasks paper-tasks.json --data-root assets/data --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config local-nanobot.json --k 3 --out runs/nanobot-full
 python benchmark.py judge --tasks paper-tasks.json --runs runs/nanobot-full/raw_runs.jsonl --judge-model YOUR_JUDGE_MODEL --judge-logs runs/judge-nanobot-full --telemetry reviewed-telemetry.jsonl --out runs/nanobot-full/graded.jsonl
 python benchmark.py score --tasks paper-tasks.json --runs runs/nanobot-full/graded.jsonl --k 3 --out runs/paper-summary
 ```

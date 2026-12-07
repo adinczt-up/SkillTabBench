@@ -8,7 +8,6 @@ __pycache__/
 *.key
 **/.nanobot/config.json
 local-nanobot.json
-paper-skills/
 assets/
 runs/
 demo_results/

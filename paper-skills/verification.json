@@ -1,0 +1,16 @@
+{
+  "mode_counts": {
+    "no-skill": 0,
+    "generic-only": 93,
+    "table-only": 200,
+    "full-skill": 293
+  },
+  "nanobot_runs_prepared": 1,
+  "catalog_entries": 293,
+  "all_staged_skill_md_sha256_matched": true,
+  "validation_scope": "workspace preparation and file integrity",
+  "third_party_skill_execution": false,
+  "validated_skill_count": 293,
+  "locally_rewritten_skills": 0,
+  "duplicate_entry_sha256": 0
+}

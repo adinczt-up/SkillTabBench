@@ -4,3 +4,4 @@ legacy/evaluation/evaluate_task_outputs.py -text whitespace=cr-at-eol
 legacy/README.upstream.md -text whitespace=cr-at-eol
 legacy/*.zip binary
 legacy/*.pdf binary
+paper-skills/** -text whitespace=cr-at-eol

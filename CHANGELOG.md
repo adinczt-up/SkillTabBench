@@ -1,5 +1,10 @@
 # Migration log
 
+## 2026-12-07
+
+- Add the [293-package upstream release](paper-skills/README.md), including the pinned source, applicable licenses and per-file hashes. Document how to use it in the four manuscript conditions and keep the earlier 292-package archive available for historical runs.
+- Verify package integrity and prepare one Nanobot task in each of the four conditions without a provider call.
+
 ## 2026-12-01
 
 - Imported the pinned public table, skill, and evaluation archives, plus the public data supplement. Preserved upstream attribution and Git object identities. Extracted the task manifest and legacy Nanobot entry points so they are directly usable.
