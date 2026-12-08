@@ -463,7 +463,7 @@ def build_parser():
         runner.add_argument("--data-root", type=Path, required=True)
         runner.add_argument("--skills-root", type=Path, help="Parent of per-category skill directories")
         runner.add_argument("--asset-profile", choices=("paper", "upstream"), default="paper",
-                            help="Use the paper inventory or explicitly select the archived skill snapshot")
+                            help="Use the released paper inventory or a separately supplied legacy inventory")
         runner.add_argument("--skill-mode", choices=SKILL_MODES, default="no-skill")
         runner.add_argument("--table-hints", action="store_true")
         runner.add_argument("--k", type=int, default=3)
@@ -489,8 +489,6 @@ def build_parser():
     subset_cmd.add_argument("--tasks", type=Path, required=True)
     subset_cmd.add_argument("--task-id", required=True, nargs="+")
     subset_cmd.add_argument("--out", type=Path, required=True)
-    resources_cmd = commands.add_parser("prepare-resources", help="Extract the public data and skill pools")
-    resources_cmd.add_argument("--out", type=Path, required=True)
     return parser
 
 
@@ -499,9 +497,6 @@ def main():
     if args.command == "demo":
         from demo import run_demo
         result = run_demo(args.out)
-    elif args.command == "prepare-resources":
-        from resources import prepare
-        result = prepare(args.out)
     else:
         tasks = read(args.tasks)
         counts = validate(tasks, getattr(args, "strict", False))

@@ -1,5 +1,9 @@
 # Migration log
 
+## 2026-12-08
+
+- Prepare a review-only snapshot with the 293 released skill packages, evaluation adapters, and an offline example. Remove the obsolete supplement and legacy data bundles from this snapshot. See the [release scope](docs/release-scope.md).
+
 ## 2026-12-07
 
 - Add the [293-package upstream release](paper-skills/README.md), including the pinned source, applicable licenses and per-file hashes. Document how to use it in the four manuscript conditions and keep the earlier 292-package archive available for historical runs.
