@@ -1,4 +1,7 @@
 *.py text eol=lf
+dataset/Source_Data.zip binary
+dataset/metal.csv -text whitespace=cr-at-eol
+dataset/LICENSE-TableAgentBench.txt text eol=lf
 legacy/task.json -text whitespace=cr-at-eol
 legacy/evaluation/evaluate_task_outputs.py -text whitespace=cr-at-eol
 legacy/README.upstream.md -text whitespace=cr-at-eol

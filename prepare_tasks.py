@@ -102,8 +102,8 @@ def build(archive, supplement, out):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--archive",type=Path,required=True)
-    parser.add_argument("--supplement",type=Path,required=True)
+    parser.add_argument("--archive",type=Path,default=bench.ROOT/"dataset"/"Source_Data.zip")
+    parser.add_argument("--supplement",type=Path,default=bench.ROOT/"dataset"/"metal.csv")
     parser.add_argument("--out",type=Path,required=True,help="New local directory")
     args = parser.parse_args()
     print(json.dumps(build(args.archive,args.supplement,args.out),indent=2))
