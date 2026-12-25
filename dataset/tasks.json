@@ -2548,7 +2548,7 @@
         "env_path": "datasets/仪器仪表(15).xlsx"
       },
       {
-        "path": "supplement/金属_金属.csv",
+        "path": "Source_Data/tab_bdd3f8900b89/金属_金属.csv",
         "type": "csv",
         "env_path": "datasets/金属_金属.csv"
       }

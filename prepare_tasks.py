@@ -1,4 +1,4 @@
-"""Build local inputs from the pinned archive and supplemental CSV, without running upstream code."""
+"""Build local inputs from the pinned combined archive, without running upstream code."""
 import argparse
 import csv
 import hashlib
@@ -8,7 +8,7 @@ from pathlib import Path
 from statistics import mean
 import benchmark as bench
 
-ARCHIVE_SHA = "ec9b75371dbb9f8b0a6df8b3554e793d110974b09848965fe85c77d387b3f31f"
+ARCHIVE_SHA = "c37a0939de0be9e307119ff2595934023251996ac1da78dc34e3ec8c9b31e8a0"
 METAL_SHA = "8081c24f46266e81ba898890a608bae7b3a8e9857a88142b640ec80c8577f193"
 CPI = "tab_3ac3fb106c03"
 
@@ -54,14 +54,12 @@ def check_cpi(task, root):
                   and scores["SC"] == 16/17, "Scoring negative control failed")
     return {"US":avgs[0],"euro_area":avgs[1],"Japan":avgs[2]}
 
-def build(archive, supplement, out):
+def build(archive, out):
     tasks = bench.read(bench.ROOT / "dataset" / "tasks.json")
     stats = bench.validate(tasks)
     bench.require((len(tasks), stats["turns"], stats["score_points"], stats["empty_questions"])
                   == (134, 560, 2084, 0), "Unexpected task manifest")
     bench.require(hashlib.sha256(archive.read_bytes()).hexdigest() == ARCHIVE_SHA, "Wrong Source_Data.zip")
-    extra = supplement.read_bytes()
-    bench.require(hashlib.sha256(extra).hexdigest() == METAL_SHA, "Wrong supplemental CSV. Use the raw file.")
     files = {}
     with zipfile.ZipFile(archive) as z:
         for task in tasks:
@@ -75,13 +73,13 @@ def build(archive, supplement, out):
                 path = a["path"]
                 bench.require((out / path).resolve().is_relative_to(out.resolve()) and path not in files,
                               "Duplicate or unsafe path")
-                if path == "supplement/金属_金属.csv":
-                    files[path] = extra
-                else:
-                    bench.require(path.startswith("Source_Data/"+task["task_id"]+"/"), "Unknown asset")
-                    files[path] = z.read(path)
-    original = [b for k,b in files.items() if k.startswith("Source_Data/")]
-    bench.require(len(files)==670 and len(original)==669 and len(set(original))==335, "Asset count mismatch")
+                bench.require(path.startswith("Source_Data/"+task["task_id"]+"/"), "Unknown asset")
+                files[path] = z.read(path)
+        members = [i.filename for i in z.infolist() if not i.is_dir()]
+        bench.require(len(members) == len(files) == 670 and set(members) == set(files),
+                      "Archive does not match the task manifest")
+    bench.require(hashlib.sha256(files["Source_Data/tab_bdd3f8900b89/金属_金属.csv"]).hexdigest() == METAL_SHA, "Wrong metal CSV")
+    bench.require(len(set(files.values())) == 336, "Asset content count mismatch")
     out.mkdir(parents=True, exist_ok=False)
     for name, data in files.items():
         path = out / name
@@ -103,7 +101,6 @@ def build(archive, supplement, out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive",type=Path,default=bench.ROOT/"dataset"/"Source_Data.zip")
-    parser.add_argument("--supplement",type=Path,default=bench.ROOT/"dataset"/"metal.csv")
     parser.add_argument("--out",type=Path,required=True,help="New local directory")
     args = parser.parse_args()
-    print(json.dumps(build(args.archive,args.supplement,args.out),indent=2))
+    print(json.dumps(build(args.archive,args.out),indent=2))
