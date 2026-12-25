@@ -94,12 +94,6 @@
           "datasets/金 蝶EAS-最新模块清单及功能简述.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/库存管理 (16)_Sheet1.csv",
-      "datasets/生产制造 表格 (33).xlsx",
-      "datasets/生产制造 表格 (609).xlsx",
-      "datasets/金 蝶EAS-最新模块清单及功能简述.xlsx"
     ]
   },
   {
@@ -162,9 +156,6 @@
           "datasets/等额利息表.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/等额利息表.xlsx"
     ]
   },
   {
@@ -270,12 +261,6 @@
           "datasets/暑假学习计划表1.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Sheet50.xlsx",
-      "datasets/学生课文朗读比赛评分表1.xlsx",
-      "datasets/暑假学习计划表1.xlsx",
-      "datasets/西南石油大学各单位实验室和设备主管领导及设备秘书名单-.xlsx"
     ]
   },
   {
@@ -344,9 +329,6 @@
           "datasets/【店铺数据】旗舰店运营报表12月-.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/【店铺数据】旗舰店运营报表12月-.xlsx"
     ]
   },
   {
@@ -410,9 +392,6 @@
           "datasets/三人制篮球竞赛日程安排表.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/三人制篮球竞赛日程安排表.xls"
     ]
   },
   {
@@ -472,9 +451,6 @@
           "datasets/主要材料运输费用计算表.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/主要材料运输费用计算表.xls"
     ]
   },
   {
@@ -568,11 +544,6 @@
           "datasets/电商商品库存明细分析表1.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/价格分析表1_主表.csv",
-      "datasets/电商商品库存明细分析表1.xlsx",
-      "datasets/销售业绩分析表（带公式）1.xlsx"
     ]
   },
   {
@@ -660,10 +631,6 @@
           "datasets/全国超高层建筑成本统计(1999-2010年).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国超高层建筑成本统计(1999-2010年).xlsx",
-      "datasets/全国超高层建筑成本统计(1999-2010年)_透视表.csv"
     ]
   },
   {
@@ -727,9 +694,6 @@
           "datasets/北京市07-12年土地出让数据.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/北京市07-12年土地出让数据.xlsx"
     ]
   },
   {
@@ -809,11 +773,6 @@
           "datasets/工作分配_表.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/吐鲁番建设工程材料价格信息全套2012年5月1.xlsx",
-      "datasets/工作分配_表.xlsx",
-      "datasets/燮里某村庄改造项目招标文件含地勘资料1.xlsx"
     ]
   },
   {
@@ -907,12 +866,6 @@
           "datasets/长期贷款返还计划.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/利润分析表1.xlsx",
-      "datasets/年度经营分析表1.xlsx",
-      "datasets/生产加工分析表1.xlsx",
-      "datasets/长期贷款返还计划.xlsx"
     ]
   },
   {
@@ -995,11 +948,6 @@
           "datasets/保险公司财务费用动态分析表1(1).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/保险公司财务费用动态分析表1(1).xlsx",
-      "datasets/粉丝情况分析表1.xlsx",
-      "datasets/股票情况7.xlsx"
     ]
   },
   {
@@ -1060,9 +1008,6 @@
           "datasets/股票交易记事本-流水-每日统计.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/股票交易记事本-流水-每日统计.xlsx"
     ]
   },
   {
@@ -1124,9 +1069,6 @@
           "datasets/蒸压轻质加气混凝土板运输及安装工程预算定额.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/蒸压轻质加气混凝土板运输及安装工程预算定额.xls"
     ]
   },
   {
@@ -1203,9 +1145,6 @@
           "datasets/财务报表分析模板.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/财务报表分析模板.xls"
     ]
   },
   {
@@ -1298,11 +1237,6 @@
           "datasets/电商商品库存明细分析表1.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/价格分析表1_主表.csv",
-      "datasets/电商商品库存明细分析表1.xlsx",
-      "datasets/销售业绩分析表（带公式）1.xlsx"
     ]
   },
   {
@@ -1363,9 +1297,6 @@
           "datasets/2015-2019江苏高考文理科逐分段统计表.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015-2019江苏高考文理科逐分段统计表.xlsx"
     ]
   },
   {
@@ -1448,9 +1379,6 @@
           "datasets/产品价目表.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/产品价目表.xls"
     ]
   },
   {
@@ -1541,11 +1469,6 @@
           "datasets/电商商品库存明细分析表1.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/价格分析表1_主表.csv",
-      "datasets/电商商品库存明细分析表1.xlsx",
-      "datasets/销售业绩分析表（带公式）1.xlsx"
     ]
   },
   {
@@ -1620,10 +1543,6 @@
           "datasets/全国超高层建筑成本统计(1999-2010年).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国超高层建筑成本统计(1999-2010年).xlsx",
-      "datasets/全国超高层建筑成本统计(1999-2010年)_透视表.csv"
     ]
   },
   {
@@ -1705,9 +1624,6 @@
           "datasets/冲压指标对标数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/冲压指标对标数据.xls"
     ]
   },
   {
@@ -1782,9 +1698,6 @@
           "datasets/各水泥厂重点生产数据监测分析.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/各水泥厂重点生产数据监测分析.xlsx"
     ]
   },
   {
@@ -1880,10 +1793,6 @@
           "datasets/水泥搅拌桩施工记录汇总表1.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/基础数据分析 (2).xlsx",
-      "datasets/水泥搅拌桩施工记录汇总表1.xlsx"
     ]
   },
   {
@@ -1952,9 +1861,6 @@
           "datasets/家庭装修业主自助预算.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/家庭装修业主自助预算.xls"
     ]
   },
   {
@@ -2025,10 +1931,6 @@
           "datasets/库存管理 (26)_库存管理明细表.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/库存管理 (26)_库存管理明细表.csv",
-      "datasets/库存管理 (26)_库存统计.csv"
     ]
   },
   {
@@ -2127,11 +2029,6 @@
           "datasets/教育心理学_Sheet3.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/教育心理学_Sheet1.csv",
-      "datasets/教育心理学_Sheet2.csv",
-      "datasets/教育心理学_Sheet3.csv"
     ]
   },
   {
@@ -2206,11 +2103,6 @@
           "datasets/生产制造 表格 (129).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/服饰入库登记表-多条件查询.xlsx",
-      "datasets/生产制造 表格 (129).xlsx",
-      "datasets/生产制造 表格 (401).xlsx"
     ]
   },
   {
@@ -2287,9 +2179,6 @@
           "datasets/职场通用 (56).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/职场通用 (56).xlsx"
     ]
   },
   {
@@ -2353,9 +2242,6 @@
           "datasets/股票交易记事本-流水-每日统计.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/股票交易记事本-流水-每日统计.xlsx"
     ]
   },
   {
@@ -2430,9 +2316,6 @@
           "datasets/计算建筑工程量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/计算建筑工程量.xlsx"
     ]
   },
   {
@@ -2505,10 +2388,6 @@
           "datasets/财务报表-应收账款分析表1(3).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/年终门店销售额分析表1.xlsx",
-      "datasets/财务报表-应收账款分析表1(3).xlsx"
     ]
   },
   {
@@ -2595,10 +2474,6 @@
           "datasets/进销存出入库管理明细表_Sheet1.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/进销存出入库管理明细表_Sheet1.csv",
-      "datasets/进销存出入库管理明细表_Sheet2.csv"
     ]
   },
   {
@@ -2661,9 +2536,6 @@
           "datasets/连锁超市商品分类明细表.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/连锁超市商品分类明细表.xlsx"
     ]
   },
   {
@@ -2731,10 +2603,6 @@
           "datasets/金属_金属.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/仪器仪表(15).xlsx",
-      "datasets/金属_金属.csv"
     ]
   },
   {
@@ -2818,9 +2686,6 @@
           "datasets/钢建筑材料容量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/钢建筑材料容量.xlsx"
     ]
   },
   {
@@ -2896,9 +2761,6 @@
           "datasets/钢材建筑容量汇总.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/钢材建筑容量汇总.xlsx"
     ]
   },
   {
@@ -2984,9 +2846,6 @@
           "datasets/钢类材料容量表.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/钢类材料容量表.xlsx"
     ]
   },
   {
@@ -3191,15 +3050,6 @@
           "datasets/2011年度4S店预算报表模版(3季度)_1.2.5售后.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2011年度4S店预算报表模版(3季度)_1.1资产负债表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.11关键业务指标表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.1整车销售汇总表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.5售后.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.6零部件.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.8保险.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2利润分析表（预算）.xlsx"
     ]
   },
   {
@@ -3403,14 +3253,6 @@
           "datasets/2011年度4S店预算报表模版(3季度)_1.2.6零部件.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2011年度4S店预算报表模版(3季度)_1.1资产负债表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.11关键业务指标表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.1整车销售汇总表.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.6零部件.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2.8保险.xlsx",
-      "datasets/2011年度4S店预算报表模版(3季度)_1.2利润分析表（预算）.xlsx"
     ]
   },
   {
@@ -3507,11 +3349,6 @@
           "datasets/4.项目管理_全体_01项目组成员.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/4.项目管理_全体_01项目组成员.xlsx",
-      "datasets/4.项目管理_全体_02策划任务书.xlsx",
-      "datasets/4.项目管理_全体_05风险管理.xlsx"
     ]
   },
   {
@@ -3658,10 +3495,6 @@
           "datasets/2014-2022年按业态分连锁零售企业门店总数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年按业态分连锁零售企业门店总数.xls",
-      "datasets/2014-2022年按登记注册类型分连锁零售企业门店总数.xls"
     ]
   },
   {
@@ -3742,10 +3575,6 @@
           "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
-      "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
     ]
   },
   {
@@ -3810,9 +3639,6 @@
           "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
     ]
   },
   {
@@ -3870,10 +3696,6 @@
           "datasets/2010年1月份德国汽车(分车型)产量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
-      "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
     ]
   },
   {
@@ -3974,11 +3796,6 @@
           "datasets/2018-2019年房间空气调节器销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年家用洗衣机销售与库存数据.xls",
-      "datasets/2018-2019年家用电冰箱销售与库存数据.xls",
-      "datasets/2018-2019年房间空气调节器销售与库存数据.xls"
     ]
   },
   {
@@ -4089,10 +3906,6 @@
           "datasets/2018-2019年家用电冰箱销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年家用洗衣机销售与库存数据.xls",
-      "datasets/2018-2019年家用电冰箱销售与库存数据.xls"
     ]
   },
   {
@@ -4195,11 +4008,6 @@
           "datasets/2019年钢材销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年盘条(线材)销售与库存数据.xls",
-      "datasets/2019年生铁销售与库存数据.xls",
-      "datasets/2019年钢材销售与库存数据.xls"
     ]
   },
   {
@@ -4267,10 +4075,6 @@
           "datasets/保险系统职工人数统计2014-2019年.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/保险系统机构数量统计2014-2019年.xls",
-      "datasets/保险系统职工人数统计2014-2019年.xls"
     ]
   },
   {
@@ -4404,10 +4208,6 @@
           "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
-      "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
     ]
   },
   {
@@ -4510,10 +4310,6 @@
           "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
-      "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
     ]
   },
   {
@@ -4608,10 +4404,6 @@
           "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
-      "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
     ]
   },
   {
@@ -4681,10 +4473,6 @@
           "datasets/历年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -4746,10 +4534,6 @@
           "datasets/历年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -4829,11 +4613,6 @@
           "datasets/2023-2024年美国经济指标数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2023-2024年日本经济指标数据.csv",
-      "datasets/2023-2024年欧元区经济指标数据.csv",
-      "datasets/2023-2024年美国经济指标数据.csv"
     ]
   },
   {
@@ -4928,11 +4707,6 @@
           "datasets/2023-2024年美国经济指标数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2023-2024年日本经济指标数据.csv",
-      "datasets/2023-2024年欧元区经济指标数据.csv",
-      "datasets/2023-2024年美国经济指标数据.csv"
     ]
   },
   {
@@ -5021,10 +4795,6 @@
           "datasets/2023-2024年美国经济指标数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2023-2024年日本经济指标数据.csv",
-      "datasets/2023-2024年美国经济指标数据.csv"
     ]
   },
   {
@@ -5142,11 +4912,6 @@
           "datasets/各行业企业电子商务销售额统计(2014-2022).xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/各行业企业数量统计(2014-2022).xls",
-      "datasets/各行业企业电子商务销售额统计(2014-2022).xls",
-      "datasets/各行业期末使用计算机数统计(2014-2022).xls"
     ]
   },
   {
@@ -5246,11 +5011,6 @@
           "datasets/各行业企业数量统计(2014-2022).xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/各行业企业数量统计(2014-2022).xls",
-      "datasets/各行业期末使用计算机数统计(2014-2022).xls",
-      "datasets/各行业每百人使用计算机数统计(2014-2022).xls"
     ]
   },
   {
@@ -5349,10 +5109,6 @@
           "datasets/各行业企业电子商务采购额统计(2014-2022).xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/各行业企业电子商务采购额统计(2014-2022).xls",
-      "datasets/各行业每百人使用计算机数统计(2014-2022).xls"
     ]
   },
   {
@@ -5423,10 +5179,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -5523,11 +5275,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -5614,10 +5361,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -5707,10 +5450,6 @@
           "datasets/建设工程监理企业从业人员统计2014-2022.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/建设工程监理企业从业人员统计2014-2022.xls",
-      "datasets/建设工程监理企业单位数量统计2014-2022.xls"
     ]
   },
   {
@@ -5801,10 +5540,6 @@
           "datasets/2014-2022年连锁餐饮企业餐位数统计.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年连锁餐饮企业餐位数统计.xls",
-      "datasets/2014-2022年连锁餐饮企业餐饮营业面积统计.xls"
     ]
   },
   {
@@ -5867,11 +5602,6 @@
           "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
     ]
   },
   {
@@ -5952,11 +5682,6 @@
           "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
     ]
   },
   {
@@ -6035,11 +5760,6 @@
           "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
     ]
   },
   {
@@ -6150,10 +5870,6 @@
           "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
-      "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
     ]
   },
   {
@@ -6253,11 +5969,6 @@
           "datasets/全国季度GDP指数.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国季度GDP指数.csv",
-      "datasets/全国季度GDP数据(不变价).csv",
-      "datasets/全国季度GDP数据(现价).csv"
     ]
   },
   {
@@ -6344,11 +6055,6 @@
           "datasets/农村居民人均支出季度数据_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国居民人均支出季度数据_2020Q1-2024Q2.xls",
-      "datasets/农村居民人均支出季度数据_2020Q1-2024Q2.xls",
-      "datasets/城镇居民人均支出季度数据_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -6462,12 +6168,6 @@
           "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年化学纤维布(纯化纤布)销售与库存数据.xls",
-      "datasets/2015年棉布销售与库存数据.xls",
-      "datasets/2015年棉混纺布(混纺交织布)销售与库存数据.xls",
-      "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
     ]
   },
   {
@@ -6571,10 +6271,6 @@
           "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年新能源汽车销售与库存数据.xls",
-      "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
     ]
   },
   {
@@ -6664,10 +6360,6 @@
           "datasets/2015年啤酒销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年啤酒销售与库存数据.xls",
-      "datasets/2015年成品糖销售与库存数据.xls"
     ]
   },
   {
@@ -6760,10 +6452,6 @@
           "datasets/2015年家用电风扇销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年家用电风扇销售与库存数据.xls",
-      "datasets/2015年电饭锅销售与库存数据.xls"
     ]
   },
   {
@@ -6857,10 +6545,6 @@
           "datasets/2019年生铁销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年水泥销售与库存数据.xls",
-      "datasets/2019年生铁销售与库存数据.xls"
     ]
   },
   {
@@ -6936,11 +6620,6 @@
           "datasets/内河主要港口生产用泊位数量统计_2014-2022.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
-      "datasets/内河主要港口生产用泊位数量统计_2014-2022.xls",
-      "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
     ]
   },
   {
@@ -7033,10 +6712,6 @@
           "datasets/全国居民人均收入季度数据_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国居民人均支出季度数据_2020Q1-2024Q2.xls",
-      "datasets/全国居民人均收入季度数据_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -7114,10 +6789,6 @@
           "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
-      "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
     ]
   },
   {
@@ -7225,10 +6896,6 @@
           "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年新能源汽车销售与库存数据.xls",
-      "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
     ]
   },
   {
@@ -7303,10 +6970,6 @@
           "datasets/历年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -7397,10 +7060,6 @@
           "datasets/各行业有电子商务交易活动的企业数比重统计(2014-2022).xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/各行业有电子商务交易活动的企业数比重统计(2014-2022).xls",
-      "datasets/各行业期末使用计算机数统计(2014-2022).xls"
     ]
   },
   {
@@ -7460,10 +7119,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -7526,10 +7181,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -7592,11 +7243,6 @@
           "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
-      "datasets/内河主要港口生产用泊位数量统计_2014-2022.xls",
-      "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
     ]
   },
   {
@@ -7666,10 +7312,6 @@
           "datasets/CJMF_STAT_TOLL1HEXIT.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/CJMF_STAT_TOLL1HEXIT.csv",
-      "datasets/收费站进站1小时数据统计.csv"
     ]
   },
   {
@@ -7743,10 +7385,6 @@
           "datasets/CJMF_STAT_TOLL1HEXIT.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/CJMF_STAT_TOLL1HEXIT.csv",
-      "datasets/收费站进站1小时数据统计.csv"
     ]
   },
   {
@@ -7834,10 +7472,6 @@
           "datasets/2019年金属切削机床销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年挖掘机销售与库存数据.xls",
-      "datasets/2019年金属切削机床销售与库存数据.xls"
     ]
   },
   {
@@ -7906,10 +7540,6 @@
           "datasets/Manufacturing_Table_(248)_Sheet57.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Equipment_Repair_and_Maintenance_Record_Follow-up_Table_Sheet1.csv",
-      "datasets/Manufacturing_Table_(248)_Sheet57.csv"
     ]
   },
   {
@@ -7984,11 +7614,6 @@
           "datasets/Price_Analysis_Table_1_Main_Table.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/E-commerce_Product_Inventory_Detail_Analysis_Table_1_Sheet1.csv",
-      "datasets/Price_Analysis_Table_1_Main_Table.csv",
-      "datasets/Sales_Performance_Analysis_Table_(with_Formulas)_1_Sheet1.csv"
     ]
   },
   {
@@ -8231,12 +7856,6 @@
           "datasets/24.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/10.csv",
-      "datasets/24.csv",
-      "datasets/25.csv",
-      "datasets/29.csv"
     ]
   },
   {
@@ -8320,10 +7939,6 @@
           "datasets/Deflection_Value_Record_Table_Right_of_Minzhu_Road.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Deflection_Value_Record_Table_Left_of_Minzhu_Road.csv",
-      "datasets/Deflection_Value_Record_Table_Right_of_Minzhu_Road.csv"
     ]
   },
   {
@@ -8376,9 +7991,6 @@
           "datasets/Sheet13 (3).xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Sheet13 (3).xlsx"
     ]
   },
   {
@@ -8456,11 +8068,6 @@
           "datasets/Sheet57.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Athletics_Meet_Points_Table_1_Sheet1.csv",
-      "datasets/It_can_be_used_31_Sheet0.csv",
-      "datasets/Sheet57.xlsx"
     ]
   },
   {
@@ -8542,12 +8149,6 @@
           "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Screening.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Auxiliary.csv",
-      "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Crushing_Value.csv",
-      "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Screening.csv",
-      "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Technical_Performance.csv"
     ]
   },
   {
@@ -8621,11 +8222,6 @@
           "datasets/Inventory_Report_for_Products_Inventory_Table.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Inventory_Report_for_Products_180-360_days.csv",
-      "datasets/Inventory_Report_for_Products_360_days_or_more.csv",
-      "datasets/Inventory_Report_for_Products_Inventory_Table.csv"
     ]
   },
   {
@@ -8686,10 +8282,6 @@
           "datasets/Co-rearing_Temperature_Statistics_Table_Sheet1_(5).csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Co-rearing_Temperature_Statistics_Table_Sheet1_(4).csv",
-      "datasets/Co-rearing_Temperature_Statistics_Table_Sheet1_(5).csv"
     ]
   },
   {
@@ -8756,12 +8348,6 @@
           "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet2.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet1.csv",
-      "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet2.csv",
-      "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet3.csv",
-      "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet4.csv"
     ]
   },
   {
@@ -8835,11 +8421,6 @@
           "datasets/Production_Master_Plan_Big_Plan.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Production_Master_Plan_Big_Plan.csv",
-      "datasets/Production_Master_Plan_Mid-term_Plan.csv",
-      "datasets/Production_Master_Plan_Sheet1.csv"
     ]
   },
   {
@@ -8897,10 +8478,6 @@
           "datasets/2015_Weldment_2015_Weldment.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015_Weldment_2015_Weldment.csv",
-      "datasets/2015_Weldment_Sorted_table.csv"
     ]
   },
   {
@@ -8972,10 +8549,6 @@
           "datasets/Quarterly_Sales_Report_Sheet1.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Quarterly_Sales_Report_Monthly_Statistics_Table.csv",
-      "datasets/Quarterly_Sales_Report_Sheet1.csv"
     ]
   },
   {
@@ -9052,10 +8625,6 @@
           "datasets/First_Quarter_Sales_Table_Sheet3.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/First_Quarter_Sales_Table_Sheet2.csv",
-      "datasets/First_Quarter_Sales_Table_Sheet3.csv"
     ]
   },
   {
@@ -9132,12 +8701,6 @@
           "datasets/Fresh_Single_Item_Control_Table_Sheet1.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Fresh_Single_Item_Control_Table_Sheet1.csv",
-      "datasets/Fresh_Single_Item_Control_Table_Sheet2.csv",
-      "datasets/Fresh_Single_Item_Control_Table_Sheet3.csv",
-      "datasets/Fresh_Single_Item_Control_Table_Sheet4.csv"
     ]
   },
   {
@@ -9380,12 +8943,6 @@
           "datasets/24.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/10.csv",
-      "datasets/24.csv",
-      "datasets/25.csv",
-      "datasets/29.csv"
     ]
   },
   {
@@ -9471,11 +9028,6 @@
           "datasets/Production_Master_Plan_Big_Plan.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/Production_Master_Plan_Big_Plan.csv",
-      "datasets/Production_Master_Plan_Mid-term_Plan.csv",
-      "datasets/Production_Master_Plan_Sheet1.csv"
     ]
   },
   {
@@ -9597,11 +9149,6 @@
           "datasets/2019年载货汽车销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年SUV销售与库存数据.xls",
-      "datasets/2019年载货汽车销售与库存数据.xls",
-      "datasets/2019年轿车销售与库存数据.xls"
     ]
   },
   {
@@ -9733,10 +9280,6 @@
           "datasets/2014-2022年按业态分连锁零售企业商品销售额.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年按业态分连锁零售企业商品销售额.xls",
-      "datasets/2014-2022年按业态分连锁零售企业门店总数.xls"
     ]
   },
   {
@@ -9805,10 +9348,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -9887,11 +9426,6 @@
           "datasets/2023-2024年美国经济指标数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2023-2024年日本经济指标数据.csv",
-      "datasets/2023-2024年欧元区经济指标数据.csv",
-      "datasets/2023-2024年美国经济指标数据.csv"
     ]
   },
   {
@@ -9963,10 +9497,6 @@
           "datasets/1978年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -10075,10 +9605,6 @@
           "datasets/2019年生铁销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年水泥销售与库存数据.xls",
-      "datasets/2019年生铁销售与库存数据.xls"
     ]
   },
   {
@@ -10181,12 +9707,6 @@
           "datasets/2019年载货汽车销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年SUV销售与库存数据.xls",
-      "datasets/2019年汽车销售与库存数据.xls",
-      "datasets/2019年载货汽车销售与库存数据.xls",
-      "datasets/2019年轿车销售与库存数据.xls"
     ]
   },
   {
@@ -10264,10 +9784,6 @@
           "datasets/2024年5月20日境外主要股指涨跌及估值情况.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2024年5月20日主要股指涨跌及估值情况.xlsx",
-      "datasets/2024年5月20日境外主要股指涨跌及估值情况.xlsx"
     ]
   },
   {
@@ -10387,10 +9903,6 @@
           "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年新能源汽车销售与库存数据.xls",
-      "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
     ]
   },
   {
@@ -10455,10 +9967,6 @@
           "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年亿元以上批发市场成交额统计.xls",
-      "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
     ]
   },
   {
@@ -10522,11 +10030,6 @@
           "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
     ]
   },
   {
@@ -10593,11 +10096,6 @@
           "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
-      "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
     ]
   },
   {
@@ -10695,10 +10193,6 @@
           "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2018-2019年新能源汽车销售与库存数据.xls",
-      "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
     ]
   },
   {
@@ -10765,10 +10259,6 @@
           "datasets/历年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -10846,10 +10336,6 @@
           "datasets/历年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -10958,10 +10444,6 @@
           "datasets/2019年橡胶轮胎外胎销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年塑料制品销售与库存数据.xls",
-      "datasets/2019年橡胶轮胎外胎销售与库存数据.xls"
     ]
   },
   {
@@ -11102,18 +10584,6 @@
           "datasets/2024年大兴区二手房价数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2024年东城区二手房价数据.csv",
-      "datasets/2024年丰台区二手房价数据.csv",
-      "datasets/2024年大兴区二手房价数据.csv",
-      "datasets/2024年密云区二手房价数据.csv",
-      "datasets/2024年延庆区二手房价数据.csv",
-      "datasets/2024年房山区二手房价数据.csv",
-      "datasets/2024年昌平区二手房价数据.csv",
-      "datasets/2024年朝阳区二手房价数据.csv",
-      "datasets/2024年海淀区二手房价数据.csv",
-      "datasets/2024年西城区二手房价数据.csv"
     ]
   },
   {
@@ -11233,10 +10703,6 @@
           "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
-      "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
     ]
   },
   {
@@ -11306,10 +10772,6 @@
           "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年亿元以上批发市场成交额统计.xls",
-      "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
     ]
   },
   {
@@ -11390,10 +10852,6 @@
           "datasets/1978年基准分行业增加值指数.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/1978年基准分行业增加值指数.xls",
-      "datasets/历年基准分行业增加值指数.xls"
     ]
   },
   {
@@ -11452,10 +10910,6 @@
           "datasets/中国证券市场关键指标年度变化_2014至2023年.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/中国证券市场关键指标年度变化_2014至2023年.xls",
-      "datasets/中国证券市场年度统计_2014至2023年.csv"
     ]
   },
   {
@@ -11534,11 +10988,6 @@
           "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
-      "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
     ]
   },
   {
@@ -11630,10 +11079,6 @@
           "datasets/2015年啤酒销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年啤酒销售与库存数据.xls",
-      "datasets/2015年成品糖销售与库存数据.xls"
     ]
   },
   {
@@ -11756,13 +11201,6 @@
           "datasets/2014年12月份爱尔兰轻型商用车(分品牌)注册量.xlsx"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014年10月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
-      "datasets/2014年11月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
-      "datasets/2014年12月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
-      "datasets/2014年1月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
-      "datasets/2014年2月份爱尔兰轻型商用车(分品牌)注册量.xlsx"
     ]
   },
   {
@@ -11844,10 +11282,6 @@
           "datasets/2014-2023年乡镇卫生院卫生人员统计.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2014-2022年乡镇卫生院医疗服务统计.xls",
-      "datasets/2014-2023年乡镇卫生院卫生人员统计.xls"
     ]
   },
   {
@@ -11941,10 +11375,6 @@
           "datasets/全国季度GDP数据(不变价).csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/全国季度GDP数据(不变价).csv",
-      "datasets/全国季度GDP数据(现价).csv"
     ]
   },
   {
@@ -12104,10 +11534,6 @@
           "datasets/2024年东城区二手房价数据.csv"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2024年东城区二手房价数据.csv",
-      "datasets/2024年朝阳区二手房价数据.csv"
     ]
   },
   {
@@ -12235,12 +11661,6 @@
           "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2015年化学纤维布(纯化纤布)销售与库存数据.xls",
-      "datasets/2015年棉布销售与库存数据.xls",
-      "datasets/2015年棉混纺布(混纺交织布)销售与库存数据.xls",
-      "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
     ]
   },
   {
@@ -12356,12 +11776,6 @@
           "datasets/2019年载货汽车销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年SUV销售与库存数据.xls",
-      "datasets/2019年汽车销售与库存数据.xls",
-      "datasets/2019年载货汽车销售与库存数据.xls",
-      "datasets/2019年轿车销售与库存数据.xls"
     ]
   },
   {
@@ -12438,10 +11852,6 @@
           "datasets/2019年金属切削机床销售与库存数据.xls"
         ]
       }
-    ],
-    "required_tables": [
-      "datasets/2019年挖掘机销售与库存数据.xls",
-      "datasets/2019年金属切削机床销售与库存数据.xls"
     ]
   }
 ]
