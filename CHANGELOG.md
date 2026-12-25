@@ -1,5 +1,9 @@
 # Migration log
 
+## Historical task import
+
+- Add a checksum-pinned offline importer, a four-turn CPI case and scoring checks. Document the two held-out records and limits of the historical trial set.
+
 ## 2026-12-08
 
 - Prepare a review-only snapshot with the 293 released skill packages, evaluation adapters, and an offline example. Remove the obsolete supplement and legacy data bundles from this snapshot. See the [release scope](docs/release-scope.md).

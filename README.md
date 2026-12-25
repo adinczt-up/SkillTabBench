@@ -14,13 +14,26 @@ python benchmark.py run-nanobot --tasks runs/demo/tasks.json --data-root demo_da
 
 The demonstration uses invented CSVs and checks the scoring and aggregation paths. Its generated `table3.csv` is an example of the output format. The preparation command stages both example tables and the released skill pool without contacting a model provider.
 
+## Prepare historical tasks locally
+
+For a real four-turn task, obtain [evaluation.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/evaluation.zip) and [Source_Data.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/Source_Data.zip) from the pinned upstream revision if permitted. Put both unchanged archives in `assets/`. The importer verifies both SHA-256 digests, reads the task JSON without executing upstream code, and copies only referenced data files. Choose a fresh output directory each time.
+
+```bash
+python prepare_tasks.py --source assets --out runs/inputs
+python benchmark.py validate --tasks runs/inputs/case.json
+python benchmark.py validate --tasks runs/inputs/tasks.json
+python benchmark.py run-nanobot --tasks runs/inputs/case.json --data-root runs/inputs --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config config/nanobot.example.json --prepare-only --k 1 --out runs/cpi-check
+```
+
+The CPI case checks three series against the source CSVs. The importer also tests scoring with controlled inputs. These checks make no model calls. The historical trial file contains 132 dialogues; its labels are incomplete. Read the [scope and exclusions](docs/release-scope.md) before running it.
+
 ## Review artifact contents
 
 | Item | What this snapshot contains |
 | --- | --- |
 | Skills | [293 upstream packages](paper-skills/README.md), comprising 93 generic and 200 table-specific skills, with [pinned sources and license notices](paper-skills/manifest.json). |
 | Evaluation | Three framework adapters, four skill conditions, seven paper metrics, and paired difficulty-stratified exports. |
-| Task and table data | An annotated synthetic example and its CSV files. The full task manifest and original workbooks are outside this review snapshot. |
+| Task and table data | A bundled synthetic example and a local importer for 134 upstream records, including one checked CPI case. The historical source archives are external. |
 | Results | An offline demonstration and reproducible output schema. Paper result logs, final task labels, and the original judge configuration are separate inputs. |
 
 See [data and release scope](docs/release-scope.md) for the historical snapshot, dataset counts, and requirements for reproducing the paper tables.
