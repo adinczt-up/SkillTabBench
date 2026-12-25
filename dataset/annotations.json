@@ -1,0 +1,940 @@
+[
+  {
+    "task_id": "tab_a72465b3c243",
+    "dag_type": "Star",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_cc279d29d3fb",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_52252facfbb1",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_2e4af525e967",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_437ca3438f4a",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_cc034a0e81f1",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_c10279be9ad8",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_bbcac3ce120b",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_e56c23536491",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_318d5b7d859c",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_3a8913134563",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_73da3f5513be",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_48172113e93d",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_8b053e837646",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_a2b823298e31",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_4e5b586eab31",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9aa193c7475a",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_bfed82b4a454",
+    "dag_type": "Star",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_8a17f5f5dc00",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_c908f9f7de1e",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_08a0347f8da7",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4580004f75b4",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_ee3760a0ea94",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_409d464b5e6a",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_69469a99dab6",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_97f064c8b386",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Hard",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_be6f086b035f",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4023e870172f",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Medium",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_8043e8284bd9",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_4e8beafb4a89",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_cb70557427a6",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_eafa3c03b4d7",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_e2b42b14e182",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Hard",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_bdd3f8900b89",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_0abde212728e",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_0efafbc74e9d",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4a4c9efa686d",
+    "dag_type": "Star",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_86b16c736c7f",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_b1f2537c87eb",
+    "dag_type": "Mesh",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_a076bb2f902b",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_61624f3ca7f1",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_f2120958f1ac",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_36c8ce990bdd",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_9f99be72e233",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_e71d6887ff03",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_16c9fb8ee882",
+    "dag_type": "Mesh",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_3751afee6172",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_8488bfb4377f",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_baae6597d5ad",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_1882a220c591",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_b0e0375a355d",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_d975cd78bd20",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_70e35e2b062d",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_b0a99d64d41f",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_f8f1e9594fac",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_c6c2685f9ec8",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_abec48880ca1",
+    "dag_type": "Star",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_6e8548dbd4e4",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_82d61876bb8e",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_c1087db198e8",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_2f48e1f46838",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9cd6ccddd4ed",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_1e62d7a8f71f",
+    "dag_type": "Mesh",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9a171b2121f4",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_54c8f0af3a41",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_29bca3543536",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_b10f8119c865",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_ffada3796795",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_e78fa5002a1c",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_c13396180d09",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_3685b6094040",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_427407a8259b",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_e3688d9f22b7",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_bb24a1bdc519",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_229ef89aa376",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_87384312d705",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_08f3ce04170c",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_5156a9bcffe6",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4c42e74ad42c",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_614f7c1b977f",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_f63fcd54e2c0",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_272dc68e359b",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_101b949dbdff",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_0e546ad9c597",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_0711158c5a27",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_fcb4e780190b",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_6051d251a60d",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_21ae574dcee5",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_1fa993155c11",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9f3109c568f4",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_364c480b2082",
+    "dag_type": "Star",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_78b9c39bd570",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9c5510037876",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_265f9d3a4c90",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_32e2599e12d7",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_d678f416a938",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_1222f9d93ccf",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_fddf1eb5b282",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_93456f6437ea",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_54f0354fde56",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_16b24e290419",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_f508b9965c19",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_e36d50f712d5",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Medium",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_7f1cbc675259",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_67b9199a7e9f",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_a4789a333581",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_8b4280fc21ae",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_3ac3fb106c03",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_f1b54808d850",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_99eca1714b4e",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_11f776663216",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_2babfa5e68a9",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_f8f0222de367",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_ff6c236c1a16",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_8776e233c36b",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_b19e19d476ff",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_d44df05f8bc7",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_37e86515cb57",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_6de9c86ca281",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_737a086823e9",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_826fbb2f7bb4",
+    "dag_type": "Branch-Merge",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_a8a4c1d47b74",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_411b59f8d7ed",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4b4a78f74f30",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_176e6ac1d9b2",
+    "dag_type": "Star",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_e50418188df8",
+    "dag_type": "Tree",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_cc0ec36bf0e0",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_4c12ee128212",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_a1458b0365a5",
+    "dag_type": "Chain",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_677020b5c42c",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_9a022192f48c",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_92c786e3e771",
+    "dag_type": "Mesh",
+    "task_difficulty": "Hard",
+    "table_difficulty": "Easy",
+    "group": "Human-written"
+  },
+  {
+    "task_id": "tab_585386b25639",
+    "dag_type": "Tree",
+    "task_difficulty": "Medium",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  },
+  {
+    "task_id": "tab_637e42316f95",
+    "dag_type": "Chain",
+    "task_difficulty": "Easy",
+    "table_difficulty": "Easy",
+    "group": "LLM-assisted"
+  }
+]
