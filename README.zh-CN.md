@@ -7,7 +7,7 @@ SkillTab-Bench 用于评估智能体在工业多表分析中定位表格、选�
 | 资源 | 内容 |
 | --- | --- |
 | [任务清单](dataset/tasks.json) | 134 条对话记录，共 560 轮，每轮附有评分标准。 |
-| [配套表格](dataset/) | 用于离线测评的 Excel 工作簿和 CSV 文件。 |
+| [配套表格](dataset/) | 669 个 Excel 或 CSV 文件，按任务引用加载。 |
 | [技能池](paper-skills/README.md) | 93 个通用技能、200 个表格专用技能。智能体从当前实验条件允许的技能池中自主选择。 |
 
 ## 离线快速验证
@@ -38,6 +38,8 @@ python benchmark.py score --tasks runs/inputs/tasks.json --runs runs/nanobot-ful
 
 七项指标为 Avg@k、RQ、TC、SC、RQ-turn、Avg@k-turn 和 TRR。`summary.csv` 记录汇总结果和指标覆盖范围，`scores.jsonl` 保存逐次结果。缺少观测依据的指标显示为 N/A。
 
-TRR 根据实际文件访问记录和本地清单中各轮关联文件的并集计算。这个文件级参考集合无法区分同一工作簿内的不同工作表。公开任务文件不含经专家核验的 DAG、难度或起草来源标签。复现分层实验还需要这些标签和对应的执行记录。
+TRR 按文件计算。每条任务的参考集合由各轮关联文件取并集得到，命中数以执行轨迹中成功读取的参考文件数为准。同一工作簿的多个工作表计为一个文件。
+
+[任务标注](dataset/annotations.json) 通过 `task_id` 与任务对应，也可直接读取每条任务的 `annotation` 字段。四项标签为 DAG 类型、任务难度、表格难度和构造来源。使用 `--difficulty-ablation` 对比相同配置下的 `no-skill` 和 `full-skill` 结果。
 
 请参阅[数据来源说明](docs/release-scope.md)、[仓库许可证](LICENSE)和[技能许可文件](paper-skills/licenses)。原始资料可能含有联系方式，请仅在测评所需范围内处理，避免在输出中展示个人信息。

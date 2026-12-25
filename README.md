@@ -7,7 +7,7 @@ SkillTab-Bench evaluates how agents find relevant tables, use skills and carry i
 | Resource | Contents |
 | --- | --- |
 | [Task manifest](dataset/tasks.json) | 134 dialogue records and 560 turns, with scoring criteria for each turn. |
-| [Source tables](dataset/) | Excel workbooks and CSV files for offline evaluation. |
+| [Source tables](dataset/) | 669 Excel and CSV files for offline evaluation. |
 | [Skill pool](paper-skills/README.md) | 93 generic and 200 table-specific skills. Agents choose skills from the available pool. |
 
 ## Offline quick start
@@ -20,7 +20,7 @@ python benchmark.py validate --tasks runs/inputs/tasks.json
 python benchmark.py run-nanobot --tasks runs/inputs/case.json --data-root runs/inputs --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config config/nanobot.example.json --prepare-only --k 1 --out runs/cpi-check
 ```
 
-The first command checks both data files against their SHA-256 digests, extracts the tables and generates the local scoring manifest. The four-turn CPI case covers Japan, the euro area and the United States. The preparation check stages files and skills without calling a model. See `runs/inputs/verification.json` for counts and arithmetic checks. To test the scorer on synthetic inputs, run `python benchmark.py demo --out runs/demo`.
+The first command verifies the SHA-256 digest of the table archive, extracts the tables and generates the local scoring manifest. The four-turn CPI case covers Japan, the euro area and the United States. The preparation check stages files and skills without calling a model. See `runs/inputs/verification.json` for counts and arithmetic checks. To test the scorer on synthetic inputs, run `python benchmark.py demo --out runs/demo`.
 
 ## Model evaluation
 
@@ -38,6 +38,8 @@ Use `no-skill`, `generic-only`, `table-only` and `full-skill` for pools of 0, 93
 
 The seven metrics are Avg@k, RQ, TC, SC, RQ-turn, Avg@k-turn and TRR. See `summary.csv` for coverage and `scores.jsonl` for individual runs. Missing observations are reported as N/A.
 
-TRR uses observed file accesses and the union of per-turn file references in the local manifest. This file-level proxy does not distinguish sheets within a workbook. The public task file does not contain expert-verified DAG, difficulty or authoring-source labels. Reproducing stratified results requires those labels and the corresponding execution records.
+TRR measures the fraction of referenced files successfully read in the execution trace. The reference set combines file references across all turns. Multiple sheets in a workbook count as one file.
+
+[Task annotations](dataset/annotations.json) join on `task_id` and appear in each task’s `annotation` field. They cover DAG type, task difficulty, table difficulty and authoring group. Use `--difficulty-ablation` to compare matched `no-skill` and `full-skill` runs.
 
 See the [source notices](docs/release-scope.md), [repository license](LICENSE) and [skill licenses](paper-skills/licenses). Source data may contain contact information. Limit processing to the evaluation and avoid including personal details in outputs.

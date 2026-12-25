@@ -8,7 +8,8 @@ from pathlib import Path
 from statistics import mean
 import benchmark as bench
 
-ARCHIVE_SHA = "c37a0939de0be9e307119ff2595934023251996ac1da78dc34e3ec8c9b31e8a0"
+ARCHIVE_SHA = "ca0222b53a0a4bb96348529f492fc35738c0391365ef9fa45054ba9762aa3039"
+SHARED_CEMENT = "Source_Data/tab_3751afee6172/2019年水泥销售与库存数据.xls"
 METAL_SHA = "8081c24f46266e81ba898890a608bae7b3a8e9857a88142b640ec80c8577f193"
 CPI = "tab_3ac3fb106c03"
 
@@ -56,9 +57,9 @@ def check_cpi(task, root):
 
 def build(archive, out):
     tasks = bench.read(bench.ROOT / "dataset" / "tasks.json")
-    stats = bench.validate(tasks)
+    stats = bench.validate(tasks, strict=True)
     bench.require((len(tasks), stats["turns"], stats["score_points"], stats["empty_questions"])
-                  == (134, 560, 2084, 0), "Unexpected task manifest")
+                  == (134, 560, 2090, 0), "Unexpected task manifest")
     bench.require(hashlib.sha256(archive.read_bytes()).hexdigest() == ARCHIVE_SHA, "Wrong Source_Data.zip")
     files = {}
     with zipfile.ZipFile(archive) as z:
@@ -71,12 +72,13 @@ def build(archive, out):
             task["required_tables"] = sorted(refs)  # Local file-level proxy only
             for a in task["data_assets"]:
                 path = a["path"]
-                bench.require((out / path).resolve().is_relative_to(out.resolve()) and path not in files,
-                              "Duplicate or unsafe path")
-                bench.require(path.startswith("Source_Data/"+task["task_id"]+"/"), "Unknown asset")
-                files[path] = z.read(path)
+                shared = path == SHARED_CEMENT and task["task_id"] == "tab_99eca1714b4e"
+                bench.require((out / path).resolve().is_relative_to(out.resolve()), "Unsafe path")
+                bench.require(shared or path.startswith("Source_Data/"+task["task_id"]+"/"), "Unknown asset")
+                if path not in files:
+                    files[path] = z.read(path)
         members = [i.filename for i in z.infolist() if not i.is_dir()]
-        bench.require(len(members) == len(files) == 670 and set(members) == set(files),
+        bench.require(len(members) == len(files) == 669 and set(members) == set(files),
                       "Archive does not match the task manifest")
     bench.require(hashlib.sha256(files["Source_Data/tab_bdd3f8900b89/金属_金属.csv"]).hexdigest() == METAL_SHA, "Wrong metal CSV")
     bench.require(len(set(files.values())) == 336, "Asset content count mismatch")
@@ -88,8 +90,8 @@ def build(archive, out):
     case = [t for t in tasks if t["task_id"] == CPI]
     means = check_cpi(case[0], out)
     report = {"revision":"corrected review edition", "counts":bench.validate(tasks),
-              "tracked_manifest_counts":stats, "original_file_paths":669,
-              "supplemental_files":1, "distinct_original_contents":335,
+              "tracked_manifest_counts":stats, "archive_file_paths":len(files),
+              "task_file_references":sum(len(t["data_assets"]) for t in tasks),
               "distinct_full_contents":len(set(files.values())),
               "distinct_question_sequences":len({tuple(y["question"] for y in t["turns"]) for t in tasks}),
               "case_mean_yoy_percent":means, "metric_unit_tests":"passed (controlled inputs)", "model_runs":0}
