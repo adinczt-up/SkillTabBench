@@ -6,9 +6,8 @@ SkillTab-Bench evaluates how agents find relevant tables, use skills and carry i
 
 | Resource | Contents |
 | --- | --- |
-| [Task manifest](dataset/tasks.json) | 134 dialogue records, 560 turns and 2,084 scoring points. Two records share an ordered sequence of questions. |
-| [Source_Data.zip](dataset/Source_Data.zip) | 669 task-associated file paths. Reused files account for 335 distinct file contents in the archive. |
-| [Metal fabrication table](dataset/metal.csv) | One CSV used together with an instrument workbook. The complete evaluation workspace uses 670 file paths. |
+| [Task manifest](dataset/tasks.json) | 134 dialogue records and 560 turns, with scoring criteria for each turn. |
+| [Source tables](dataset/) | Excel workbooks and CSV files for offline evaluation. |
 | [Skill pool](paper-skills/README.md) | 93 generic and 200 table-specific skills. Agents choose skills from the available pool. |
 
 ## Offline quick start
