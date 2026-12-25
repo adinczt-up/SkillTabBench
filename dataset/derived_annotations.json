@@ -1,10 +1,6 @@
 [
   {
     "task_id": "tab_a72465b3c243",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -13,29 +9,19 @@
       "datasets/生产制造 表格 (33).xlsx",
       "datasets/生产制造 表格 (609).xlsx",
       "datasets/金 蝶EAS-最新模块清单及功能简述.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_cc279d29d3fb",
-    "source_pattern": "循环回填（Loop-back）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/等额利息表.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_52252facfbb1",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -44,57 +30,37 @@
       "datasets/学生课文朗读比赛评分表1.xlsx",
       "datasets/暑假学习计划表1.xlsx",
       "datasets/西南石油大学各单位实验室和设备主管领导及设备秘书名单-.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_2e4af525e967",
-    "source_pattern": "unknown",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/【店铺数据】旗舰店运营报表12月-.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_437ca3438f4a",
-    "source_pattern": "星型（Star/One-to-Many）",
-    "dag_candidate": "star",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/三人制篮球竞赛日程安排表.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_cc034a0e81f1",
-    "source_pattern": "序列+分支（Sequential with Branching）",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/主要材料运输费用计算表.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_c10279be9ad8",
-    "source_pattern": "螺旋深入式",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -102,44 +68,29 @@
       "datasets/价格分析表1_主表.csv",
       "datasets/电商商品库存明细分析表1.xlsx",
       "datasets/销售业绩分析表（带公式）1.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_bbcac3ce120b",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/全国超高层建筑成本统计(1999-2010年).xlsx",
       "datasets/全国超高层建筑成本统计(1999-2010年)_透视表.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e56c23536491",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/北京市07-12年土地出让数据.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_318d5b7d859c",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -147,15 +98,10 @@
       "datasets/吐鲁番建设工程材料价格信息全套2012年5月1.xlsx",
       "datasets/工作分配_表.xlsx",
       "datasets/燮里某村庄改造项目招标文件含地勘资料1.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_3a8913134563",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
@@ -164,15 +110,10 @@
       "datasets/年度经营分析表1.xlsx",
       "datasets/生产加工分析表1.xlsx",
       "datasets/长期贷款返还计划.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_73da3f5513be",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -180,57 +121,37 @@
       "datasets/保险公司财务费用动态分析表1(1).xlsx",
       "datasets/粉丝情况分析表1.xlsx",
       "datasets/股票情况7.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_48172113e93d",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/股票交易记事本-流水-每日统计.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8b053e837646",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/蒸压轻质加气混凝土板运输及安装工程预算定额.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_a2b823298e31",
-    "source_pattern": "unknown",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/财务报表分析模板.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4e5b586eab31",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -238,43 +159,28 @@
       "datasets/价格分析表1_主表.csv",
       "datasets/电商商品库存明细分析表1.xlsx",
       "datasets/销售业绩分析表（带公式）1.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9aa193c7475a",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/2015-2019江苏高考文理科逐分段统计表.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_bfed82b4a454",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/产品价目表.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8a17f5f5dc00",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -282,102 +188,67 @@
       "datasets/价格分析表1_主表.csv",
       "datasets/电商商品库存明细分析表1.xlsx",
       "datasets/销售业绩分析表（带公式）1.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_c908f9f7de1e",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/全国超高层建筑成本统计(1999-2010年).xlsx",
       "datasets/全国超高层建筑成本统计(1999-2010年)_透视表.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_08a0347f8da7",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/冲压指标对标数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4580004f75b4",
-    "source_pattern": "unknown",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/各水泥厂重点生产数据监测分析.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_ee3760a0ea94",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/基础数据分析 (2).xlsx",
       "datasets/水泥搅拌桩施工记录汇总表1.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_409d464b5e6a",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/家庭装修业主自助预算.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_69469a99dab6",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/库存管理 (26)_库存管理明细表.csv",
       "datasets/库存管理 (26)_库存统计.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_97f064c8b386",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
@@ -385,15 +256,10 @@
       "datasets/教育心理学_Sheet1.csv",
       "datasets/教育心理学_Sheet2.csv",
       "datasets/教育心理学_Sheet3.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_be6f086b035f",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -401,158 +267,103 @@
       "datasets/服饰入库登记表-多条件查询.xlsx",
       "datasets/生产制造 表格 (129).xlsx",
       "datasets/生产制造 表格 (401).xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4023e870172f",
-    "source_pattern": "分层筛选-聚合分析（Fork-Join进阶）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/职场通用 (56).xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8043e8284bd9",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/股票交易记事本-流水-每日统计.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4e8beafb4a89",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/计算建筑工程量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_cb70557427a6",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/年终门店销售额分析表1.xlsx",
       "datasets/财务报表-应收账款分析表1(3).xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_eafa3c03b4d7",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/进销存出入库管理明细表_Sheet1.csv",
       "datasets/进销存出入库管理明细表_Sheet2.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e2b42b14e182",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": true,
     "table_difficulty_screen": "hard",
     "required_tables_proxy": [
       "datasets/连锁超市商品分类明细表.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_bdd3f8900b89",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/仪器仪表(15).xlsx",
       "datasets/金属_金属.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_0abde212728e",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/钢建筑材料容量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_0efafbc74e9d",
-    "source_pattern": "分层汇聚",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/钢材建筑容量汇总.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4a4c9efa686d",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/钢类材料容量表.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_86b16c736c7f",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -564,15 +375,10 @@
       "datasets/2011年度4S店预算报表模版(3季度)_1.2.6零部件.xlsx",
       "datasets/2011年度4S店预算报表模版(3季度)_1.2.8保险.xlsx",
       "datasets/2011年度4S店预算报表模版(3季度)_1.2利润分析表（预算）.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_b1f2537c87eb",
-    "source_pattern": "四维并行诊断+综合归因建议",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -583,15 +389,10 @@
       "datasets/2011年度4S店预算报表模版(3季度)_1.2.6零部件.xlsx",
       "datasets/2011年度4S店预算报表模版(3季度)_1.2.8保险.xlsx",
       "datasets/2011年度4S店预算报表模版(3季度)_1.2利润分析表（预算）.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_a076bb2f902b",
-    "source_pattern": "星型（Star/One-to-Many）",
-    "dag_candidate": "star",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -599,74 +400,49 @@
       "datasets/4.项目管理_全体_01项目组成员.xlsx",
       "datasets/4.项目管理_全体_02策划任务书.xlsx",
       "datasets/4.项目管理_全体_05风险管理.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_61624f3ca7f1",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年按业态分连锁零售企业门店总数.xls",
       "datasets/2014-2022年按登记注册类型分连锁零售企业门店总数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f2120958f1ac",
-    "source_pattern": "树形展开",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
       "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_36c8ce990bdd",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9f99be72e233",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
       "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e71d6887ff03",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -674,30 +450,20 @@
       "datasets/2018-2019年家用洗衣机销售与库存数据.xls",
       "datasets/2018-2019年家用电冰箱销售与库存数据.xls",
       "datasets/2018-2019年房间空气调节器销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_16c9fb8ee882",
-    "source_pattern": "网状结构（Mesh）",
-    "dag_candidate": "mesh",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2018-2019年家用洗衣机销售与库存数据.xls",
       "datasets/2018-2019年家用电冰箱销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_3751afee6172",
-    "source_pattern": "链式 (Chain)",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -705,105 +471,70 @@
       "datasets/2015年盘条(线材)销售与库存数据.xls",
       "datasets/2019年生铁销售与库存数据.xls",
       "datasets/2019年钢材销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8488bfb4377f",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/保险系统机构数量统计2014-2019年.xls",
       "datasets/保险系统职工人数统计2014-2019年.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_baae6597d5ad",
-    "source_pattern": "平行+合并",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
       "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_1882a220c591",
-    "source_pattern": "链式",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
       "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_b0e0375a355d",
-    "source_pattern": "树形展开",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
       "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_d975cd78bd20",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_70e35e2b062d",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_b0a99d64d41f",
-    "source_pattern": "平行+合并",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -811,15 +542,10 @@
       "datasets/2023-2024年日本经济指标数据.csv",
       "datasets/2023-2024年欧元区经济指标数据.csv",
       "datasets/2023-2024年美国经济指标数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f8f1e9594fac",
-    "source_pattern": "树形展开",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -827,30 +553,20 @@
       "datasets/2023-2024年日本经济指标数据.csv",
       "datasets/2023-2024年欧元区经济指标数据.csv",
       "datasets/2023-2024年美国经济指标数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_c6c2685f9ec8",
-    "source_pattern": "循环回填",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2023-2024年日本经济指标数据.csv",
       "datasets/2023-2024年美国经济指标数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_abec48880ca1",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -858,15 +574,10 @@
       "datasets/各行业企业数量统计(2014-2022).xls",
       "datasets/各行业企业电子商务销售额统计(2014-2022).xls",
       "datasets/各行业期末使用计算机数统计(2014-2022).xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_6e8548dbd4e4",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -874,45 +585,30 @@
       "datasets/各行业企业数量统计(2014-2022).xls",
       "datasets/各行业期末使用计算机数统计(2014-2022).xls",
       "datasets/各行业每百人使用计算机数统计(2014-2022).xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_82d61876bb8e",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/各行业企业电子商务采购额统计(2014-2022).xls",
       "datasets/各行业每百人使用计算机数统计(2014-2022).xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_c1087db198e8",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_2f48e1f46838",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -920,60 +616,40 @@
       "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9cd6ccddd4ed",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_1e62d7a8f71f",
-    "source_pattern": "网状结构",
-    "dag_candidate": "mesh",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/建设工程监理企业从业人员统计2014-2022.xls",
       "datasets/建设工程监理企业单位数量统计2014-2022.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9a171b2121f4",
-    "source_pattern": "平行+合并 (Fork-Join)",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年连锁餐饮企业餐位数统计.xls",
       "datasets/2014-2022年连锁餐饮企业餐饮营业面积统计.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_54c8f0af3a41",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -981,15 +657,10 @@
       "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_29bca3543536",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -997,15 +668,10 @@
       "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_b10f8119c865",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1013,30 +679,20 @@
       "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_ffada3796795",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
       "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e78fa5002a1c",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1044,15 +700,10 @@
       "datasets/全国季度GDP指数.csv",
       "datasets/全国季度GDP数据(不变价).csv",
       "datasets/全国季度GDP数据(现价).csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_c13396180d09",
-    "source_pattern": "链式（Chain）",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1060,15 +711,10 @@
       "datasets/全国居民人均支出季度数据_2020Q1-2024Q2.xls",
       "datasets/农村居民人均支出季度数据_2020Q1-2024Q2.xls",
       "datasets/城镇居民人均支出季度数据_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_3685b6094040",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1077,75 +723,50 @@
       "datasets/2015年棉布销售与库存数据.xls",
       "datasets/2015年棉混纺布(混纺交织布)销售与库存数据.xls",
       "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_427407a8259b",
-    "source_pattern": "平行+合并 (Fork-Join)",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2018-2019年新能源汽车销售与库存数据.xls",
       "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e3688d9f22b7",
-    "source_pattern": "树形展开",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2015年啤酒销售与库存数据.xls",
       "datasets/2015年成品糖销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_bb24a1bdc519",
-    "source_pattern": "unknown",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2015年家用电风扇销售与库存数据.xls",
       "datasets/2015年电饭锅销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_229ef89aa376",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2019年水泥销售与库存数据.xls",
       "datasets/2019年生铁销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_87384312d705",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1153,120 +774,80 @@
       "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
       "datasets/内河主要港口生产用泊位数量统计_2014-2022.xls",
       "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_08f3ce04170c",
-    "source_pattern": "链式 (Chain)",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/全国居民人均支出季度数据_2020Q1-2024Q2.xls",
       "datasets/全国居民人均收入季度数据_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_5156a9bcffe6",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2010年1月份德国汽车(分车型)产量.xlsx",
       "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4c42e74ad42c",
-    "source_pattern": "unknown",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2018-2019年新能源汽车销售与库存数据.xls",
       "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_614f7c1b977f",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f63fcd54e2c0",
-    "source_pattern": "平行+聚合分析",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/各行业有电子商务交易活动的企业数比重统计(2014-2022).xls",
       "datasets/各行业期末使用计算机数统计(2014-2022).xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_272dc68e359b",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_101b949dbdff",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_0e546ad9c597",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1274,75 +855,50 @@
       "datasets/内河主要港口万吨级泊位数量统计_2014-2022.xls",
       "datasets/内河主要港口生产用泊位数量统计_2014-2022.xls",
       "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_0711158c5a27",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/CJMF_STAT_TOLL1HEXIT.csv",
       "datasets/收费站进站1小时数据统计.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_fcb4e780190b",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/CJMF_STAT_TOLL1HEXIT.csv",
       "datasets/收费站进站1小时数据统计.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_6051d251a60d",
-    "source_pattern": "平行+合并 (Fork-Join)",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2019年挖掘机销售与库存数据.xls",
       "datasets/2019年金属切削机床销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_21ae574dcee5",
-    "source_pattern": "Fork-Join",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/Equipment_Repair_and_Maintenance_Record_Follow-up_Table_Sheet1.csv",
       "datasets/Manufacturing_Table_(248)_Sheet57.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_1fa993155c11",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1350,15 +906,10 @@
       "datasets/E-commerce_Product_Inventory_Detail_Analysis_Table_1_Sheet1.csv",
       "datasets/Price_Analysis_Table_1_Main_Table.csv",
       "datasets/Sales_Performance_Analysis_Table_(with_Formulas)_1_Sheet1.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9f3109c568f4",
-    "source_pattern": "Parallel + Merge (Fork-Join)",
-    "dag_candidate": null,
-    "dag_basis": "unresolved",
-    "task_difficulty_candidate": null,
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -1367,44 +918,29 @@
       "datasets/24.csv",
       "datasets/25.csv",
       "datasets/29.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_364c480b2082",
-    "source_pattern": "unknown",
-    "dag_candidate": "star",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/Deflection_Value_Record_Table_Left_of_Minzhu_Road.csv",
       "datasets/Deflection_Value_Record_Table_Right_of_Minzhu_Road.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_78b9c39bd570",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": true,
     "complex_header_signal": false,
     "table_difficulty_screen": "medium",
     "required_tables_proxy": [
       "datasets/Sheet13 (3).xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9c5510037876",
-    "source_pattern": "Fork-Join",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1412,15 +948,10 @@
       "datasets/Athletics_Meet_Points_Table_1_Sheet1.csv",
       "datasets/It_can_be_used_31_Sheet0.csv",
       "datasets/Sheet57.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_265f9d3a4c90",
-    "source_pattern": "unknown",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1429,15 +960,10 @@
       "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Crushing_Value.csv",
       "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Screening.csv",
       "datasets/Test_Record_Form_of_Technical_Performance_of_Coarse_Aggregate_Technical_Performance.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_32e2599e12d7",
-    "source_pattern": "Parallel + Merge (Fork-Join)",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1445,30 +971,20 @@
       "datasets/Inventory_Report_for_Products_180-360_days.csv",
       "datasets/Inventory_Report_for_Products_360_days_or_more.csv",
       "datasets/Inventory_Report_for_Products_Inventory_Table.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_d678f416a938",
-    "source_pattern": "Fork-Join",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/Co-rearing_Temperature_Statistics_Table_Sheet1_(4).csv",
       "datasets/Co-rearing_Temperature_Statistics_Table_Sheet1_(5).csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_1222f9d93ccf",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1477,15 +993,10 @@
       "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet2.csv",
       "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet3.csv",
       "datasets/Summary_of_Steel_Structure_Building_Capacity_Sheet4.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_fddf1eb5b282",
-    "source_pattern": "unknown",
-    "dag_candidate": "tree",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1493,60 +1004,40 @@
       "datasets/Production_Master_Plan_Big_Plan.csv",
       "datasets/Production_Master_Plan_Mid-term_Plan.csv",
       "datasets/Production_Master_Plan_Sheet1.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_93456f6437ea",
-    "source_pattern": "Fork-Join",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2015_Weldment_2015_Weldment.csv",
       "datasets/2015_Weldment_Sorted_table.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_54f0354fde56",
-    "source_pattern": "DAG",
-    "dag_candidate": "tree",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/Quarterly_Sales_Report_Monthly_Statistics_Table.csv",
       "datasets/Quarterly_Sales_Report_Sheet1.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_16b24e290419",
-    "source_pattern": "Star (One-to-Many)",
-    "dag_candidate": "star",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/First_Quarter_Sales_Table_Sheet2.csv",
       "datasets/First_Quarter_Sales_Table_Sheet3.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f508b9965c19",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1555,15 +1046,10 @@
       "datasets/Fresh_Single_Item_Control_Table_Sheet2.csv",
       "datasets/Fresh_Single_Item_Control_Table_Sheet3.csv",
       "datasets/Fresh_Single_Item_Control_Table_Sheet4.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e36d50f712d5",
-    "source_pattern": "Parallel and Merge (Fork-Join)",
-    "dag_candidate": null,
-    "dag_basis": "unresolved",
-    "task_difficulty_candidate": null,
     "multi_sheet": false,
     "complex_header_signal": true,
     "table_difficulty_screen": "medium",
@@ -1572,15 +1058,10 @@
       "datasets/24.csv",
       "datasets/25.csv",
       "datasets/29.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_7f1cbc675259",
-    "source_pattern": "Fork-Join",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1588,15 +1069,10 @@
       "datasets/Production_Master_Plan_Big_Plan.csv",
       "datasets/Production_Master_Plan_Mid-term_Plan.csv",
       "datasets/Production_Master_Plan_Sheet1.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_67b9199a7e9f",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1604,45 +1080,30 @@
       "datasets/2019年SUV销售与库存数据.xls",
       "datasets/2019年载货汽车销售与库存数据.xls",
       "datasets/2019年轿车销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_a4789a333581",
-    "source_pattern": "对比分析型树形结构",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年按业态分连锁零售企业商品销售额.xls",
       "datasets/2014-2022年按业态分连锁零售企业门店总数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8b4280fc21ae",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_3ac3fb106c03",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1650,45 +1111,30 @@
       "datasets/2023-2024年日本经济指标数据.csv",
       "datasets/2023-2024年欧元区经济指标数据.csv",
       "datasets/2023-2024年美国经济指标数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f1b54808d850",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_99eca1714b4e",
-    "source_pattern": "Linear (with analytical branches)",
-    "dag_candidate": "tree",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2019年水泥销售与库存数据.xls",
       "datasets/2019年生铁销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_11f776663216",
-    "source_pattern": "平行+合并（Fork-Join）",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1697,60 +1143,40 @@
       "datasets/2019年汽车销售与库存数据.xls",
       "datasets/2019年载货汽车销售与库存数据.xls",
       "datasets/2019年轿车销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_2babfa5e68a9",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2024年5月20日主要股指涨跌及估值情况.xlsx",
       "datasets/2024年5月20日境外主要股指涨跌及估值情况.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_f8f0222de367",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2018-2019年新能源汽车销售与库存数据.xls",
       "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_ff6c236c1a16",
-    "source_pattern": "Sequential",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年亿元以上批发市场成交额统计.xls",
       "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_8776e233c36b",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1758,15 +1184,10 @@
       "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_b19e19d476ff",
-    "source_pattern": "平行+合并",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1774,75 +1195,50 @@
       "datasets/2010年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2011年7月份韩国汽车(分车型)保有量.xlsx",
       "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_d44df05f8bc7",
-    "source_pattern": "平行+合并",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2018-2019年新能源汽车销售与库存数据.xls",
       "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_37e86515cb57",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_6de9c86ca281",
-    "source_pattern": "树形展开 (Tree)",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_737a086823e9",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2019年塑料制品销售与库存数据.xls",
       "datasets/2019年橡胶轮胎外胎销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_826fbb2f7bb4",
-    "source_pattern": "平行+合并",
-    "dag_candidate": "branch_merge",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1857,75 +1253,50 @@
       "datasets/2024年朝阳区二手房价数据.csv",
       "datasets/2024年海淀区二手房价数据.csv",
       "datasets/2024年西城区二手房价数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_a8a4c1d47b74",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2016-2023年医疗保健类城市居民消费价格指数.xls",
       "datasets/2016-2023年衣着类城市居民消费价格指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_411b59f8d7ed",
-    "source_pattern": "Sequential",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年亿元以上批发市场成交额统计.xls",
       "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4b4a78f74f30",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/1978年基准分行业增加值指数.xls",
       "datasets/历年基准分行业增加值指数.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_176e6ac1d9b2",
-    "source_pattern": "树形展开(Tree)",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/中国证券市场关键指标年度变化_2014至2023年.xls",
       "datasets/中国证券市场年度统计_2014至2023年.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_e50418188df8",
-    "source_pattern": "树形展开",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1933,30 +1304,20 @@
       "datasets/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工价值统计_2020Q1-2024Q2.xls",
       "datasets/国有及国有控股建筑业企业房屋建筑竣工面积统计_2020Q1-2024Q2.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_cc0ec36bf0e0",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2015年啤酒销售与库存数据.xls",
       "datasets/2015年成品糖销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_4c12ee128212",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -1966,60 +1327,40 @@
       "datasets/2014年12月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
       "datasets/2014年1月份爱尔兰轻型商用车(分品牌)注册量.xlsx",
       "datasets/2014年2月份爱尔兰轻型商用车(分品牌)注册量.xlsx"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_a1458b0365a5",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2014-2022年乡镇卫生院医疗服务统计.xls",
       "datasets/2014-2023年乡镇卫生院卫生人员统计.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_677020b5c42c",
-    "source_pattern": "树形展开（Tree）",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/全国季度GDP数据(不变价).csv",
       "datasets/全国季度GDP数据(现价).csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_9a022192f48c",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2024年东城区二手房价数据.csv",
       "datasets/2024年朝阳区二手房价数据.csv"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_92c786e3e771",
-    "source_pattern": "unknown",
-    "dag_candidate": "mesh",
-    "dag_basis": "inferred",
-    "task_difficulty_candidate": "hard",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -2028,15 +1369,10 @@
       "datasets/2015年棉布销售与库存数据.xls",
       "datasets/2015年棉混纺布(混纺交织布)销售与库存数据.xls",
       "datasets/2015年毛机织物(呢绒)销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_585386b25639",
-    "source_pattern": "Tree",
-    "dag_candidate": "tree",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "medium",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
@@ -2045,22 +1381,16 @@
       "datasets/2019年汽车销售与库存数据.xls",
       "datasets/2019年载货汽车销售与库存数据.xls",
       "datasets/2019年轿车销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   },
   {
     "task_id": "tab_637e42316f95",
-    "source_pattern": "Chain",
-    "dag_candidate": "chain",
-    "dag_basis": "source_mapping",
-    "task_difficulty_candidate": "easy",
     "multi_sheet": false,
     "complex_header_signal": false,
     "table_difficulty_screen": "easy",
     "required_tables_proxy": [
       "datasets/2019年挖掘机销售与库存数据.xls",
       "datasets/2019年金属切削机床销售与库存数据.xls"
-    ],
-    "authoring_source": null
+    ]
   }
 ]

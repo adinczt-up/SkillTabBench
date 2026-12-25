@@ -20,11 +20,10 @@ The earlier task manifest has 134 dialogue records, 560 turn records, and 669 ta
 
 [Derived annotations](../dataset/derived_annotations.json) are a separate post-submission analysis keyed by task ID. They do not establish the original experimental strata. The loader does not use them as expert labels.
 
-- DAG candidates normalize legacy pattern names for 115 records and use question-based inference for 17. The two repeated sequences lack a demonstrated merge and have no candidate. Task difficulty counts turns above four and membership in Branch-Merge or Mesh as one condition each. Zero, one and two conditions correspond to Easy, Medium and Hard.
 - Table screening counts a multi-sheet workbook and a complex-header signal across all supplied files. The heuristic checks for vertical or partial-width horizontal merges starting in the first four spreadsheet rows or line breaks in a CSV header. It can miss unmerged hierarchical headers or mistake decorative merges for structure.
-- The file-level proxy uses the same union as the local loader. It is not an observed TRR score. Authoring source is null because the task records do not identify the drafting process.
+- The file-level proxy uses the same union as the local loader. It is not an observed TRR score.
 
-Use ordinary validation. This edition supports task execution but cannot independently reproduce the published scores, difficulty ablations or authoring-source comparison. Do not equate new scores from the corrected edition with the original results.
+Both ordinary and strict validation support the public task format. This edition supports task execution but cannot independently reproduce the published scores, difficulty ablations or authoring-source comparison. Do not equate new scores from the corrected edition with the original results.
 
 ## Evaluation inputs
 

@@ -8,9 +8,9 @@ Each `task_id` identifies one dialogue. A turn is one user query and its corresp
 
 The five analysis categories are `comparison`, `trend`, `distribution`, `anomaly`, and `correlation`. The five DAG labels are `chain`, `tree`, `branch_merge`, `star`, and `mesh`. Task-side difficulty counts two conditions: more than four turns, and a Branch-Merge or Mesh DAG. Table-side difficulty counts two separately annotated conditions stored in `table_features`: `multi_sheet` and `complex_header`. Each axis maps zero, one, or two conditions to `easy`, `medium`, or `hard`.
 
-Keep the LLM-assisted and human-written subsets distinguishable using `provenance` values `synthetic_reviewed` and `expert_written`. Preserve the concrete questions, verified answers or scoring points, table paths, and the sources used to verify them during expert review. The deterministic demo uses `demo` provenance. The released demo provides a schema example. A full evaluation requires reviewed node, difficulty, provenance, and required-table fields for each task.
+Public tasks support overall and turn-level scoring without authoring source, task type, DAG, subquestion annotations or difficulty labels. Strict validation checks supplied annotations and file references. Difficulty ablation requires both difficulty axes with supporting DAG and table features for every task. The demo uses synthetic annotations.
 
-Each `data_assets` entry has a path relative to the data root and an `env_path` relative to the workspace. `required_tables` lists the reviewed gold asset identifiers using those workspace paths. `score_points` lists the applicable scoring criteria for each turn. Use the generated demo task as a runnable example and `validate --strict` on newly annotated tasks.
+Each `data_assets` entry has a path relative to the data root and an `env_path` relative to the workspace. `required_tables` uses workspace paths. For the public tasks, run `prepare_tasks.py` before scoring to populate this field from per-turn references as a file-level proxy. Without this field or observed retrieval evidence, TRR is unavailable. `score_points` lists the applicable scoring criteria for each turn. Use the generated demo task as a runnable example and `validate --strict` on newly annotated tasks.
 
 ## Execution
 

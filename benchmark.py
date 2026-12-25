@@ -114,24 +114,33 @@ def validate(tasks, strict=False):
                 require(set(plan.get("table_slots", [])) <= slots.keys(), f"{tid}: bad table slot")
                 dag(slots, plan.get("edges", []), f"{tid}/{plan['id']}")
         if strict:
-            for field in ("provenance", "task_type", "dag_type", "difficulty_axes", "table_features",
-                          "subquestions", "question_edges", "required_tables"):
-                require(field in task, f"{tid}: missing {field}")
-            require(task["provenance"] in {"synthetic_reviewed", "expert_written", "demo"}, f"{tid}: provenance")
-            require(task["task_type"] in {"comparison", "trend", "distribution", "anomaly", "correlation"},
-                    f"{tid}: task type")
-            dag_type = task["dag_type"]
-            require(dag_type in DAG_TYPES, f"{tid}: DAG type (use branch_merge for Branch-Merge)")
-            features = task["table_features"]
-            require(set(features) == {"multi_sheet", "complex_header"}
-                    and all(type(flag) is bool for flag in features.values()), f"{tid}: table features")
-            expected = {
-                "task": DIFFICULTY_LEVELS[int(len(turns) > 4) + int(dag_type in HIGH_COMPLEXITY_DAGS)],
-                "table": DIFFICULTY_LEVELS[sum(features.values())],
-            }
-            require(task["difficulty_axes"] == expected, f"{tid}: difficulty axes must match {expected}")
-            require(task["required_tables"], f"{tid}: required tables must be nonempty")
-            require(task["subquestions"], f"{tid}: subquestions must be nonempty")
+            if "provenance" in task:
+                require(task["provenance"] in {"synthetic_reviewed", "expert_written", "demo"}, f"{tid}: provenance")
+            if "task_type" in task:
+                require(task["task_type"] in {"comparison", "trend", "distribution", "anomaly", "correlation"},
+                        f"{tid}: task type")
+            if "dag_type" in task:
+                require(task["dag_type"] in DAG_TYPES, f"{tid}: DAG type (use branch_merge for Branch-Merge)")
+            if "table_features" in task:
+                features = task["table_features"]
+                require(isinstance(features, dict) and set(features) == {"multi_sheet", "complex_header"}
+                        and all(type(flag) is bool for flag in features.values()), f"{tid}: table features")
+            if "difficulty_axes" in task:
+                require("dag_type" in task and "table_features" in task,
+                        f"{tid}: difficulty_axes needs dag_type and table_features")
+                expected = {
+                    "task": DIFFICULTY_LEVELS[int(len(turns) > 4) + int(task["dag_type"] in HIGH_COMPLEXITY_DAGS)],
+                    "table": DIFFICULTY_LEVELS[sum(task["table_features"].values())],
+                }
+                require(task["difficulty_axes"] == expected, f"{tid}: difficulty axes must match {expected}")
+            if "required_tables" in task:
+                require(task["required_tables"], f"{tid}: required tables must be nonempty")
+            require("question_edges" not in task or "subquestions" in task, f"{tid}: edges need subquestions")
+            workspace = {asset["env_path"] for asset in assets}
+            for turn in turns:
+                if "related_tables" in turn:
+                    refs = names(turn["related_tables"], f"{tid}: related tables", unique=False)
+                    require(refs and refs <= workspace, f"{tid}: invalid related tables")
         if "subquestions" in task:
             nodes = task["subquestions"]
             node_ids = names([node["id"] for node in nodes], f"{tid}: question nodes")
@@ -270,6 +279,8 @@ def score(tasks, runs, k, out, repeat_count=None, avg_reps=None,
     task_index = {task["task_id"]: task for task in tasks}
     if difficulty_ablation:
         validate(tasks, strict=True)
+        require(all("difficulty_axes" in task for task in tasks),
+                "Difficulty ablation requires difficulty_axes for every task. Omit --difficulty-ablation for public tasks.")
     grouped = defaultdict(dict)
     require(runs, "No run records")
     for row in runs:
