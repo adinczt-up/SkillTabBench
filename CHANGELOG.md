@@ -1,5 +1,9 @@
 # Migration log
 
+## Corrected review edition
+
+- Publish 134 dialogue records directly. Restore one question, resolve the missing CSV through a supplementary source, normalize file references and document repeated queries.
+
 ## Historical task import
 
 - Add a checksum-pinned offline importer, a four-turn CPI case and scoring checks. Document the two held-out records and limits of the historical trial set.

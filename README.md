@@ -2,6 +2,8 @@
 
 Review artifact for *SkillTab-Bench: Benchmarking Skill-Driven Agents for Multi-Turn Industrial Table Analysis*. It includes the released skill pool and SkillTab-Eval adapters for Nanobot, Codex, and Claude Code.
 
+**[Open the 134 dialogue records](dataset/tasks.json)** · 560 turns · 2,084 scoring points. The corrected review edition uses 669 original file paths plus one recovered CSV. [Changes and limitations](docs/release-scope.md).
+
 ## Quick start
 
 Download this snapshot and use Python 3.11 or newer from its root directory. The offline demonstration and schema check require only the standard library.
@@ -14,18 +16,17 @@ python benchmark.py run-nanobot --tasks runs/demo/tasks.json --data-root demo_da
 
 The demonstration uses invented CSVs and checks the scoring and aggregation paths. Its generated `table3.csv` is an example of the output format. The preparation command stages both example tables and the released skill pool without contacting a model provider.
 
-## Prepare historical tasks locally
+## Run the review tasks
 
-For a real four-turn task, obtain [evaluation.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/evaluation.zip) and [Source_Data.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/Source_Data.zip) from the pinned upstream revision if permitted. Put both unchanged archives in `assets/`. The importer verifies both SHA-256 digests, reads the task JSON without executing upstream code, and copies only referenced data files. Choose a fresh output directory each time.
+The [task manifest](dataset/tasks.json) is included. Validate it directly. To stage the data, download the original [Source_Data.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/Source_Data.zip) and the supplemental [metal fabrication CSV](https://github.com/201983290498/TableAgentBench/blob/f70f134f63e4a7b0c4d15b2540953b5e95388586/dataset/tables/chinese_table/金属/金属_金属.csv) using Download raw file, subject to the source terms. Save them as `Source_Data.zip` and `metal.csv` in `assets/`. Do not resave in a spreadsheet editor. The importer verifies SHA-256 digests and checks all table paths. Choose fresh output directories.
 
 ```bash
-python prepare_tasks.py --source assets --out runs/inputs
-python benchmark.py validate --tasks runs/inputs/case.json
-python benchmark.py validate --tasks runs/inputs/tasks.json
+python benchmark.py validate --tasks dataset/tasks.json
+python prepare_tasks.py --archive assets/Source_Data.zip --supplement assets/metal.csv --out runs/inputs
 python benchmark.py run-nanobot --tasks runs/inputs/case.json --data-root runs/inputs --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config config/nanobot.example.json --prepare-only --k 1 --out runs/cpi-check
 ```
 
-The CPI case checks three series against the source CSVs. The importer also tests scoring with controlled inputs. These checks make no model calls. The historical trial file contains 132 dialogues; its labels are incomplete. Read the [scope and exclusions](docs/release-scope.md) before running it.
+For all 134 records, replace `runs/inputs/case.json` with `dataset/tasks.json`. The CPI check reads the original CSVs. The scoring tests use controlled inputs. Preparation makes no model calls.
 
 ## Review artifact contents
 
@@ -33,7 +34,7 @@ The CPI case checks three series against the source CSVs. The importer also test
 | --- | --- |
 | Skills | [293 upstream packages](paper-skills/README.md), comprising 93 generic and 200 table-specific skills, with [pinned sources and license notices](paper-skills/manifest.json). |
 | Evaluation | Three framework adapters, four skill conditions, seven paper metrics, and paired difficulty-stratified exports. |
-| Task and table data | A bundled synthetic example and a local importer for 134 upstream records, including one checked CPI case. The historical source archives are external. |
+| Task and table data | 134 task records, a local loader for external tables, and a separate synthetic demonstration. |
 | Results | An offline demonstration and reproducible output schema. Paper result logs, final task labels, and the original judge configuration are separate inputs. |
 
 See [data and release scope](docs/release-scope.md) for the historical snapshot, dataset counts, and requirements for reproducing the paper tables.

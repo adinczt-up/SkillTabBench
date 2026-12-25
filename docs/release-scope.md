@@ -6,20 +6,17 @@ The review snapshot provides the 293 released skill packages, SkillTab-Eval code
 
 The earlier task manifest has 134 dialogue records, 560 turn records, and 669 task-associated table-file paths. One turn has an empty user query. The 669 file entries comprise 335 distinct byte sequences by SHA-256. The task manifest does not contain the reviewed five-way DAG labels, the two difficulty annotations, source-group labels, or the six-domain and 28-subdomain labels reported in the paper. The earlier dialogue goals and ordered user-query fields match records in the public [TableAgent-Bench task manifest](https://github.com/201983290498/TableAgentBench/blob/main/dataset/samples.json). This comparison concerns the archived snapshot.
 
-The raw table archive is withheld from the review snapshot pending file-specific redistribution verification. The earlier task export, bundled 292-skill archive, and older construction supplement were also excluded. The code under `legacy/evaluation/` remains to support the Nanobot adapter, skill description parsing, and historical log import. The source-code license is listed in the repository, and the released skill packages carry their upstream notices.
+## Corrected review edition
 
-## Local import outputs
+[dataset/tasks.json](../dataset/tasks.json) contains the actual questions, scoring points and file references. It adapts the [upstream task.json in evaluation.zip](https://github.com/zzdcn/SkillTab-Bench/blob/f34e6f999beab00c046fa072c41b56732450c793/evaluation.zip) under the [repository license](../LICENSE). The workbooks and CSVs are fetched separately by the user. Their source terms apply. The corrected edition differs from the historical inputs as follows.
 
-The importer preserves question text and scoring points, renumbers turns from zero, and omits legacy skill assignments. Agents select from the condition's pool. A per-turn table list is carried over only when every listed path matches a declared workspace file. Keep table hints disabled.
+- The empty second question in tab_9f3109c568f4 was restored from tab_e36d50f712d5. Both have matching source data and the same other questions. Their instructions differ but all four question texts now coincide. There are 134 records and 133 distinct ordered question sequences. These two records are not independent evidence.
+- Three references in tab_bdd3f8900b89 require a missing metal fabrication CSV. The [supplement](https://github.com/201983290498/TableAgentBench/blob/f70f134f63e4a7b0c4d15b2540953b5e95388586/dataset/tables/chinese_table/金属/金属_金属.csv) provides the underlying rows. Labor, machinery and base-price differences are 1.3%, 1.1% and 25.9%. The corrected input has 670 paths (669 original plus one supplement), representing 336 byte-distinct files. The validator counts paths in `unique_source_tables`.
+- Turn indices start at zero. One scoring point in tab_52252facfbb1 describes the type of contact rather than reproducing a person's name and number. All other scoring points are unchanged.
+- Each turn's `related_tables` resolves source references to workspace file paths, including sheet aliases, translated pivot names and a vehicle-category filename typo. The task-level `required_tables` is the union of those paths. This operational file-level proxy for TRR collapses sheets within one workbook. It is not independently adjudicated gold. TRR also requires observed file access. Table hints are off by default.
+- No skill names are prescribed. The agent chooses from the experimental pool. Unverified DAG, difficulty, domain and authoring labels are omitted. No random group assignments are included.
 
-| File | Intended use |
-| --- | --- |
-| archive_134_not_for_scoring.json | Historical inventory, 560 turns and 669 paths. Contains the original empty question. |
-| tasks.json | Trial inputs, 132 dialogues, 552 turns and 631 paths. Excludes tab_bdd3f8900b89 (missing metal fabrication table) and tab_9f3109c568f4 (empty second question). Other dialogues have not been exhaustively audited. |
-| case.json | One of the 132 tasks, tab_3ac3fb106c03. The first three turns query Japan, the euro area and the US. The fourth compares all three. Only this case has checked required-table paths. TRR additionally requires observed table accesses. |
-| verification.json | Archive checksums, counts, exclusions and arithmetic checks. |
-
-Use ordinary validation for these inputs. They cannot reproduce the published aggregates, difficulty ablations or authoring-source comparison. Missing source labels, difficulty and DAG annotations are omitted. No random group assignment is used. The optional skill diagnostics are outside this import protocol.
+Use ordinary validation. This edition supports task execution but cannot independently reproduce the published scores, difficulty ablations or authoring-source comparison. Do not equate new scores from the corrected edition with the original results.
 
 ## Evaluation inputs
 
