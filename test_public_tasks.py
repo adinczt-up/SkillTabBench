@@ -28,6 +28,16 @@ class PublicTasks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'invalid related tables'):
             bench.validate(self.tasks, strict=True)
 
+    def test_annotation_join(self):
+        labels = bench.read(bench.ROOT / 'dataset' / 'annotations.json')
+        self.assertEqual(labels, [dict(task_id=t['task_id'], **t['annotation']) for t in self.tasks])
+        screens = {x['task_id']: x for x in bench.read(bench.ROOT / 'dataset' / 'derived_annotations.json')}
+        for task in self.tasks:
+            levels = bench.difficulty_levels(task)
+            self.assertEqual(levels['table'], screens[task['task_id']]['table_difficulty_screen'])
+
     def test_ablation_requires_labels(self):
+        for task in self.tasks:
+            task.pop('annotation')
         with self.assertRaisesRegex(ValueError, 'difficulty_axes'):
             bench.score(self.tasks, [], 3, None, difficulty_ablation=True)

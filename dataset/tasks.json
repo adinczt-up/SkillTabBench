@@ -1,6 +1,12 @@
 [
   {
     "task_id": "tab_a72465b3c243",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "Human-written"
+    },
     "instruction": "作为公司运营分析人员，我需要通过整合库存、物流、工程项目及预算系统等多维度数据，进行对比与深度分析，精准定位关键成本驱动因素，评估资源配置效率，并为优化管理决策提供数据支撑。",
     "data_assets": [
       {
@@ -98,6 +104,12 @@
   },
   {
     "task_id": "tab_cc279d29d3fb",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "我计划贷款购车，但需要深入分析不同配置（车价、首付、期限）对还款压力的实际影响。我希望通过几个具体案例，不仅能知道月供和总利息的数字，还能理解其中的成本结构和选择策略。我们可以一步步来探讨吗？",
     "data_assets": [
       {
@@ -160,6 +172,12 @@
   },
   {
     "task_id": "tab_52252facfbb1",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "请帮我分析几份教育管理数据，通过对比不同场景（如年检、比赛、学习计划、部门联络）在流程统一性、资源利用、个体差异及任务完成度等方面的表现，揭示其中组织管理的共同模式、特殊案例及潜在效率问题。",
     "data_assets": [
       {
@@ -265,6 +283,12 @@
   },
   {
     "task_id": "tab_2e4af525e967",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为旗舰店运营负责人，我需要深入分析11月份的整体运营表现，重点评估各推广渠道的效益对比、店铺流量健康度以及客服团队效能，从而找出核心问题并制定精准的优化策略。",
     "data_assets": [
       {
@@ -333,6 +357,12 @@
   },
   {
     "task_id": "tab_437ca3438f4a",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "分析西南科技大学运动会三人制篮球赛在10月19日至21日的赛程设计，重点评估其在赛程紧凑性、组别覆盖、晋级机制和趣味性四个方面的体现。",
     "data_assets": [
       {
@@ -396,6 +426,12 @@
   },
   {
     "task_id": "tab_cc034a0e81f1",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份项目物资运输成本的深度分析报告，需要系统性地剖析不同物资的运杂费构成。我的目标是：首先获取关键数据，然后识别出成本最高的物资并剖析其成因，接着对比所有物资的成本结构模式，最后基于分析结果，推导出成本控制的关键环节和针对性管理建议。",
     "data_assets": [
       {
@@ -455,6 +491,12 @@
   },
   {
     "task_id": "tab_c10279be9ad8",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要一份关于公司近期运营状况的深度分析报告，重点包括：1) 主要原材料采购成本的波动趋势及风险点；2) 结合销售与库存数据，识别市场需求旺盛的产品及高库存风险的商品。",
     "data_assets": [
       {
@@ -548,6 +590,12 @@
   },
   {
     "task_id": "tab_bbcac3ce120b",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "对比上海、广州、北京、天津、深圳在 1999–2010 年间超高层建筑的建设数量、总投资规模、平均投资水平及单方造价，从投资强度和建筑成本两个维度分析各城市的特点与优势。",
     "data_assets": [
       {
@@ -635,6 +683,12 @@
   },
   {
     "task_id": "tab_e56c23536491",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "我想深入分析2007年至2011年北京市土地出让市场的特征与趋势，特别是通过代表性项目，比较不同区域、项目类型的成交价格、土地利用率（如容积率、楼面地价）以及规划用途的演变。",
     "data_assets": [
       {
@@ -698,6 +752,12 @@
   },
   {
     "task_id": "tab_318d5b7d859c",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我作为燮里村庄改造项目的负责人，正在制定项目前期的采购与施工规划。需要综合分析项目所在地2012年5月的钢材市场价格差异与稳定性，以及项目自身的地质风险等级和核心部门资源负荷，以评估它们对项目成本控制、施工进度和风险管理可能带来的综合影响，并形成决策建议。",
     "data_assets": [
       {
@@ -777,6 +837,12 @@
   },
   {
     "task_id": "tab_3a8913134563",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "作为公司管理者，我需要一份关于2022年（特别是上半年）经营状况的深度诊断报告。请从利润构成与波动、生产质量梯队、长期负债成本三个核心维度切入，不仅揭示数据表象，更要分析深层关联与风险，并最终提供可量化的策略优化方案。",
     "data_assets": [
       {
@@ -870,6 +936,12 @@
   },
   {
     "task_id": "tab_73da3f5513be",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "请帮我综合分析2020至2022年间，公司在生产质量、社交媒体运营和股票投资三个方面的关键表现，重点指出趋势性变化和需要关注的异常点。",
     "data_assets": [
       {
@@ -952,6 +1024,12 @@
   },
   {
     "task_id": "tab_48172113e93d",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想系统分析一下4月到6月的股票投资表现，重点了解资产与收益的整体趋势、关键波动节点，并评估投资本金调整和具体交易行为对整体收益的影响与效率。",
     "data_assets": [
       {
@@ -1012,6 +1090,12 @@
   },
   {
     "task_id": "tab_8b053e837646",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "我正在进行蒸压轻质加气混凝土板安装工程的成本分析，需要深入探究不同类型板材（角型板、隔墙板、外墙艺术板、楼板/屋面板、薄型板）的成本结构。目标是找出各类板材中成本最高的规格，分析其人工、材料、机械费用的具体构成与占比，并最终总结出影响综合单价的主要成本因素及其变化规律，特别是识别出材料主导型和人工成本敏感型的板材类别。",
     "data_assets": [
       {
@@ -1073,6 +1157,12 @@
   },
   {
     "task_id": "tab_a2b823298e31",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "请帮我深入分析广东韶钢松山股份有限公司2009年的经营与财务状况，重点剖析在收入下滑背景下，成本控制、现金流和资产投资策略如何相互作用，并最终影响其业绩表现。",
     "data_assets": [
       {
@@ -1149,6 +1239,12 @@
   },
   {
     "task_id": "tab_4e5b586eab31",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为采购与供应链分析师，我需要分析全年材料采购单价的波动趋势及关键影响因素，同时结合库存和销售数据评估产品的市场需求和库存周转压力，为优化采购策略和库存管理提供决策依据。",
     "data_assets": [
       {
@@ -1241,6 +1337,12 @@
   },
   {
     "task_id": "tab_9aa193c7475a",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为一名高考政策研究人员，我需要分析江苏省2015年至2019年普通高考中，理科与文科不同分数段考生人数的变化趋势，并比较文理科之间的差异，为评估考试难度和考生表现提供数据支持。",
     "data_assets": [
       {
@@ -1301,6 +1403,12 @@
   },
   {
     "task_id": "tab_bfed82b4a454",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为市场分析师，我需要系统分析‘鑫银日化配送中心’及其代理品牌（品姿系列、优歌系列）旗下不同产品的定价策略与溢价能力。目标是探究在容量、产品类型、是否为套装及目标性别等维度下，定价规律与利润空间的差异，最终形成一份具有数据洞察的决策参考报告。",
     "data_assets": [
       {
@@ -1383,6 +1491,12 @@
   },
   {
     "task_id": "tab_8a17f5f5dc00",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "Human-written"
+    },
     "instruction": "作为销售运营经理，我需要结合销售表现、库存周转及材料成本波动，评估产品需求热度与供应链风险，以制定精准的销售预测与库存规划方案。",
     "data_assets": [
       {
@@ -1473,6 +1587,12 @@
   },
   {
     "task_id": "tab_c908f9f7de1e",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "作为建筑行业分析师，我需要深入分析1999-2010年间上海、广州、北京、天津、深圳五个主要城市在超高层建筑领域的发展状况。我将从建设数量、总投资规模、平均投资水平以及代表性建筑单方造价等多个维度进行数据收集与对比，最终综合评价各城市在投资规模和建筑成本上的竞争优势与特点。",
     "data_assets": [
       {
@@ -1547,6 +1667,12 @@
   },
   {
     "task_id": "tab_08a0347f8da7",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为冲压厂的管理人员，我需要从生产、设备、质量、文化四个管理维度，制定下半年对标改进的具体行动计划。",
     "data_assets": [
       {
@@ -1628,6 +1754,12 @@
   },
   {
     "task_id": "tab_4580004f75b4",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我是一家水泥厂的生产主管。为了制定精准的能效提升与降本增效方案，我需要系统分析我厂与行业领先企业（海螺、红狮）及区域同行（西南）在关键运营指标上的差距。核心目标是：通过对比分析生产效率、成本结构、能耗效率及设备运行健康度，识别出对我厂竞争力影响最大、最亟待解决的关键改进点及其优化方向。",
     "data_assets": [
       {
@@ -1702,6 +1834,12 @@
   },
   {
     "task_id": "tab_ee3760a0ea94",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "作为项目管理人员，我需要全面了解这个房地产开发项目的建筑面积构成、分布特点以及施工参数符合性，并通过一些计算指标来量化评估集中度、差异性和施工效率。",
     "data_assets": [
       {
@@ -1797,6 +1935,12 @@
   },
   {
     "task_id": "tab_409d464b5e6a",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "我需要系统分析一份家庭装修预算表中关键项目的成本合理性，通过工程量、总造价和单位造价数据，评估各项成本控制的有效性，并分析它们在整体预算中的占比特征。特别关注成本异常点、性价比对比以及预算分配重点。",
     "data_assets": [
       {
@@ -1865,6 +2009,12 @@
   },
   {
     "task_id": "tab_69469a99dab6",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为库存管理员，我想通过分析产品1、产品2、产品3的入库出库数据、库存流转率及保质期，来评估市场需求、库存周转效率及库存管理的补充机制是否合理。",
     "data_assets": [
       {
@@ -1935,6 +2085,12 @@
   },
   {
     "task_id": "tab_97f064c8b386",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Hard",
+      "group": "Human-written"
+    },
     "instruction": "我想系统分析学习过程中的关键影响因素及其优化路径，需要从知识学习的类型、技能形成过程、学习策略分类及训练原则、记忆保持规律这四个核心模块入手，分别了解它们的关键概念、分类、特点/阶段以及对应的训练/保持方法，最后将这些信息整合起来形成一个完整的优化分析框架。",
     "data_assets": [
       {
@@ -2033,6 +2189,12 @@
   },
   {
     "task_id": "tab_be6f086b035f",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为库存管理人员，我需要综合分析近期库存状况，通过多个维度（库存价值、库存充足性、价格波动、周转效率）评估库存管理效果，识别存在问题和高价值产品，为供应链优化提供决策支持。",
     "data_assets": [
       {
@@ -2107,6 +2269,12 @@
   },
   {
     "task_id": "tab_4023e870172f",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Medium",
+      "group": "Human-written"
+    },
     "instruction": "我是项目经理，需要全面评估所有工程项目的运营健康度。具体来说，我希望通过资金回收效率、进度完成情况和分包管理表现三个核心维度，系统识别出优秀标杆、风险项目和需要改进的中等表现项目，并为不同类型的问题项目制定差异化的管理策略。",
     "data_assets": [
       {
@@ -2183,6 +2351,12 @@
   },
   {
     "task_id": "tab_8043e8284bd9",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "Human-written"
+    },
     "instruction": "我最近在做股票投资，想复盘一下4月到6月这段时间的投资表现。具体想了解：1）我的总资产是怎么增长的，有什么趋势；2）收益率是怎么变化的；3）投资规模的变化和交易行为对结果有什么影响。",
     "data_assets": [
       {
@@ -2246,6 +2420,12 @@
   },
   {
     "task_id": "tab_4e8beafb4a89",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为结构设计师，我需要分析不同楼层圈梁和构造柱在混凝土用量、钢筋用量及结构特性方面的差异和变化趋势，以评估结构设计的合理性和经济性。",
     "data_assets": [
       {
@@ -2320,6 +2500,12 @@
   },
   {
     "task_id": "tab_cb70557427a6",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为业务分析师，我需要对比分析成都和绵阳两家重点门店2020年度的销售业绩和盈利能力，并深入分析产品层面的利润率表现，从而评估公司整体盈利能力，为管理层提供数据驱动的优化建议。",
     "data_assets": [
       {
@@ -2392,6 +2578,12 @@
   },
   {
     "task_id": "tab_eafa3c03b4d7",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为库存经理，我需要准备2021年库存管理年度分析报告。请帮我深入分析全年库存表现，特别关注入库出库趋势、库存水平波动和周转效率，以识别管理亮点和改进点。",
     "data_assets": [
       {
@@ -2478,6 +2670,12 @@
   },
   {
     "task_id": "tab_e2b42b14e182",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Hard",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想从商品类别维度，深入分析本月食用油、方便面、水果、乳制品、坚果等类别的库存周转表现，识别各类别的压力点和机会点。",
     "data_assets": [
       {
@@ -2540,6 +2738,12 @@
   },
   {
     "task_id": "tab_bdd3f8900b89",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为工程项目预算分析师，我需要深入分析仪器仪表和金属结构制作工程中，各项费用（台班费、人工费、机械费、省基价）如何因型号、类型、形状及规格差异而变化，以便进行精准的成本预测和预算编制。请提供详细的数据分析和对比。",
     "data_assets": [
       {
@@ -2607,6 +2811,12 @@
   },
   {
     "task_id": "tab_0abde212728e",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在设计钢结构项目，需要深入理解不同类型钢材单位重量随型号尺寸和壁厚的变化规律，以便进行结构优化和材料选择。请帮我分析几种常用钢材的重量变化特征、数值对比和应用场景。",
     "data_assets": [
       {
@@ -2690,6 +2900,12 @@
   },
   {
     "task_id": "tab_0efafbc74e9d",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "在建筑工程材料选型中，需要分析螺旋肋钢丝、刻痕钢丝、冷弯不等边角钢和热轧圆钢这四类钢材产品的单位重量随规格型号增大的变化规律，包括增长趋势、显著变化点以及不同产品之间的对比，以便评估材料成本与结构设计。",
     "data_assets": [
       {
@@ -2765,6 +2981,12 @@
   },
   {
     "task_id": "tab_4a4c9efa686d",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在为一座大型工业厂房的结构设计进行钢材选型分析。需要系统了解热轧槽钢、冷弯等边槽钢、不等边角钢、等边角钢、冷弯等边角钢这五类钢材的重量分布特征，不仅要知道各类中最重的型号，还要分析它们的重量特性差异、工艺影响和应用场景适用性，以便为不同承重部位选择最合适的钢材。",
     "data_assets": [
       {
@@ -2850,6 +3072,12 @@
   },
   {
     "task_id": "tab_86b16c736c7f",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为公司管理层，我需要从业务运营和财务状况两个维度，深入分析2011年5月的经营问题，包括核心业务板块的表现、关键财务风险及其相互影响，以便制定系统性的改进策略。",
     "data_assets": [
       {
@@ -3054,6 +3282,12 @@
   },
   {
     "task_id": "tab_b1f2537c87eb",
+    "annotation": {
+      "dag_type": "Mesh",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为公司财务分析师，我需要深度诊断公司2011年5月的整体经营状况，通过构建多维指标分析框架，评估整车销售停滞、短期资金压力、保险业务盈利表现、售后衍生业务开发潜力及财务结构风险这五个关键维度的数据表现、内在关联及系统性影响，最终形成数据驱动的综合性改进策略。",
     "data_assets": [
       {
@@ -3257,6 +3491,12 @@
   },
   {
     "task_id": "tab_a076bb2f902b",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想深入了解2018年8月跨境平台销售项目的整体规划与执行关键指标，包括销售目标的汇总情况、广告ACOS控制的阶段目标与改善幅度、刷单合规风险的分析与管控，以及团队的组织结构。",
     "data_assets": [
       {
@@ -3353,6 +3593,12 @@
   },
   {
     "task_id": "tab_61624f3ca7f1",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我正在分析2014-2022年零售业态的发展，需要从门店数量角度比较便利店、超市和专业店这三种主要业态的变化趋势。",
     "data_assets": [
       {
@@ -3499,6 +3745,12 @@
   },
   {
     "task_id": "tab_f2120958f1ac",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我正在撰写一份关于2010年1月德国汽车市场表现的简报，需要从产量和出口两个维度，重点对照分析乘用车与商用车的同比及累计同比增长情况，并评价其市场表现。",
     "data_assets": [
       {
@@ -3579,6 +3831,12 @@
   },
   {
     "task_id": "tab_36c8ce990bdd",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我正在撰写一份关于2010年1月德国汽车出口表现的行业分析报告，需要深入分析该月的出口趋势，特别是乘用车与商用车在出口量和增长态势上的差异。",
     "data_assets": [
       {
@@ -3643,6 +3901,12 @@
   },
   {
     "task_id": "tab_9f99be72e233",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我需要在评估德国汽车产业2010年1月运行情况时，重点对比乘用车与商用车的出口与生产数据，分析两者在产销关系上的不同特点。",
     "data_assets": [
       {
@@ -3700,6 +3964,12 @@
   },
   {
     "task_id": "tab_e71d6887ff03",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要撰写一份2019年大家电（洗衣机、冰箱、空调）库存健康度与销售表现的对比分析报告，首先想了解这三种家电的整体销售规模，然后针对洗衣机这一重点品类，深入分析其季度库存与销量的具体关联。",
     "data_assets": [
       {
@@ -3800,6 +4070,12 @@
   },
   {
     "task_id": "tab_16c9fb8ee882",
+    "annotation": {
+      "dag_type": "Mesh",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想评估一下2019年洗衣机在库存管理上的效率，需要同时对比分析其各季度的销售增长情况和库存变动幅度，以便判断是否存在库存积压或短缺的风险。",
     "data_assets": [
       {
@@ -3910,6 +4186,12 @@
   },
   {
     "task_id": "tab_3751afee6172",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在研究2015年盘条（线材）的销售表现，需要分析其在第三季度到第四季度的波动情况，并尝试寻找与2019年相关材料波动模式的异同，以评估其波动是否典型。",
     "data_assets": [
       {
@@ -4012,6 +4294,12 @@
   },
   {
     "task_id": "tab_8488bfb4377f",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份《保险系统机构扩张趋势研究》的报告，需要分析2014至2019年间保险系统各类机构的数量演变，以确定扩张的主要驱动力和特点。",
     "data_assets": [
       {
@@ -4079,6 +4367,12 @@
   },
   {
     "task_id": "tab_baae6597d5ad",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份关于2016-2023年医疗保健和衣着类消费价格指数变化对比的研究报告，需要系统梳理这两个大类及其主要子类在2016-2023年间的年度同比价格指数变化情况，并找出它们变化趋势的相似之处。",
     "data_assets": [
       {
@@ -4212,6 +4506,12 @@
   },
   {
     "task_id": "tab_1882a220c591",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想对2016-2023年间的医疗保健和衣着消费价格变化做一个快速的趋势对比，看看它们在不同阶段的表现，特别是价格波动较大的年份。",
     "data_assets": [
       {
@@ -4314,6 +4614,12 @@
   },
   {
     "task_id": "tab_b0e0375a355d",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要分析医疗保健和衣着消费价格指数在2016-2023年间的长期趋势，并比较它们的波动幅度和周期性特征。",
     "data_assets": [
       {
@@ -4408,6 +4714,12 @@
   },
   {
     "task_id": "tab_d975cd78bd20",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在对比研究中国金融业2014-2023年的长期累积增长趋势和年度环比增长波动，以全面评估其演变。",
     "data_assets": [
       {
@@ -4477,6 +4789,12 @@
   },
   {
     "task_id": "tab_70e35e2b062d",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写研究报告，需要一步步深入分析批发零售业相对于建筑行业的增长优势是如何形成和变化的，焦点是从2014到2023年这个近十年的窗口期。",
     "data_assets": [
       {
@@ -4538,6 +4856,12 @@
   },
   {
     "task_id": "tab_b0a99d64d41f",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份《2023年8月至12月日美欧消费物价趋势研究》的报告，需要获取日本、美国和欧元区在这五个月期间的居民消费价格指数每月环比和同比变化数据。",
     "data_assets": [
       {
@@ -4617,6 +4941,12 @@
   },
   {
     "task_id": "tab_f8f1e9594fac",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "为了完成一份关于2023年下半年日美欧通胀趋势对比的报告，我需要系统地了解这三个地区从8月到12月的消费价格变化情况，包括每月的环比和同比数据。",
     "data_assets": [
       {
@@ -4711,6 +5041,12 @@
   },
   {
     "task_id": "tab_c6c2685f9ec8",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要分析2023年下半年美国和日本的消费物价走势，重点对比两国从8月开始的月度环比与同比变化。",
     "data_assets": [
       {
@@ -4799,6 +5135,12 @@
   },
   {
     "task_id": "tab_abec48880ca1",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在进行一项关于房地产行业数字化转型的研究，需要深入了解2014至2022年间该行业计算机使用数量的变化趋势，包括绝对数量增长、增长速率变化，并尝试探讨其与电子商务发展的关联。",
     "data_assets": [
       {
@@ -4916,6 +5258,12 @@
   },
   {
     "task_id": "tab_6e8548dbd4e4",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要对2014-2022年房地产行业信息化发展趋势做一个综合性评估，重点分析计算机设备投入的变化，包括总量、人均水平以及阶段性特征。",
     "data_assets": [
       {
@@ -5015,6 +5363,12 @@
   },
   {
     "task_id": "tab_82d61876bb8e",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要研究2014-2022年采矿业中，不同信息化水平阶段（以每百人使用计算机数为指标）与其电子商务采购额的关系，以便撰写一份分析报告。",
     "data_assets": [
       {
@@ -5113,6 +5467,12 @@
   },
   {
     "task_id": "tab_c1087db198e8",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在分析2020年至2024年第二季度国有控股建筑企业在房屋建筑施工与竣工面积方面的季度变化趋势，需要先了解施工面积的总体趋势，然后重点关注竣工面积中主要类型的变化，最后评估整体业务规模的发展态势。",
     "data_assets": [
       {
@@ -5183,6 +5543,12 @@
   },
   {
     "task_id": "tab_2f48e1f46838",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要对比分析2020年至2024年第二季度，国有控股建筑企业房屋建筑在施工面积和新开工面积，以及总竣工面积和住宅竣工面积这四个关键指标上的季度变化，以全面把握市场活动的不同侧面。",
     "data_assets": [
       {
@@ -5279,6 +5645,12 @@
   },
   {
     "task_id": "tab_9cd6ccddd4ed",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要准备一份报告，比较2020年至2023年各个完整年度以及2024年上半年的国有控股建筑业住宅竣工表现，核心是评估其竣工价值与面积的年度关系。",
     "data_assets": [
       {
@@ -5365,6 +5737,12 @@
   },
   {
     "task_id": "tab_1e62d7a8f71f",
+    "annotation": {
+      "dag_type": "Mesh",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在深入研究房屋建筑工程行业单位与人员的关联趋势，可能需要来回查看不同年份的数据以进行对比。",
     "data_assets": [
       {
@@ -5454,6 +5832,12 @@
   },
   {
     "task_id": "tab_9a171b2121f4",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我准备做一个关于连锁餐饮企业空间利用效率的对比分析，想了解2022年内资、港澳台商投资和外商投资这三类企业在餐厅经营面积和座位数量上的具体情况，并进行对比。",
     "data_assets": [
       {
@@ -5544,6 +5928,12 @@
   },
   {
     "task_id": "tab_54c8f0af3a41",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在分析2010-2012年每年7月韩国商用车的保有量变化趋势，需要了解这三年间，商用车大类下客车、货车及SPV（专用车）各自的保有量及其年增长额，以便编制差异分析报告。",
     "data_assets": [
       {
@@ -5606,6 +5996,12 @@
   },
   {
     "task_id": "tab_29bca3543536",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正着手撰写一份关于2010-2012年韩国商用车保有量变化的分析报告，首先想了解这三年商用车的整体变化趋势，然后再具体剖析客车、货车和SPV（专用车）各车型的表现差异。",
     "data_assets": [
       {
@@ -5686,6 +6082,12 @@
   },
   {
     "task_id": "tab_b10f8119c865",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要在报告中同时展示2010、2011、2012年7月韩国商用车的保有量数据，以便直接对比三年情况，并分析客车、货车、SPV各车型的变化。",
     "data_assets": [
       {
@@ -5764,6 +6166,12 @@
   },
   {
     "task_id": "tab_ffada3796795",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我打算评估芜湖与南京内河港口的吞吐能力变化，需要独立获取两地2014-2022年的万吨级泊位数据和码头长度数据，然后进行综合对比，判断哪个港口在此期间基础设施增长更显著或更稳定。",
     "data_assets": [
       {
@@ -5874,6 +6282,12 @@
   },
   {
     "task_id": "tab_e78fa5002a1c",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在编写《2023年全国季度GDP现价与不变价对第一产业、第二产业和第三产业的影响研究》报告，需要先了解2023年各季度的名义经济总量，然后分析三次产业的结构，接着获取实际产出数据，最后评估价格因素对产业增长的影响。",
     "data_assets": [
       {
@@ -5973,6 +6387,12 @@
   },
   {
     "task_id": "tab_c13396180d09",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写《2020Q1-2024Q2全国居民消费支出趋势分析》报告，需要先把握总体消费支出变化态势，再识别关键变化节点并深入分析其支出结构变动。",
     "data_assets": [
       {
@@ -6059,6 +6479,12 @@
   },
   {
     "task_id": "tab_3685b6094040",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份《2015年各类纺织品产销回顾》的报告，需要深入分析化学纤维布、棉布、棉混纺布和毛机织物（呢绒）在2015年各季度的销售、库存及产销效率变化，并通过多维度对比、合成指标计算和趋势分析，形成全面的产销回顾报告。",
     "data_assets": [
       {
@@ -6172,6 +6598,12 @@
   },
   {
     "task_id": "tab_427407a8259b",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要形成一份《2018年第四季度至2019年新能源汽车与钢质船舶产销率对比探索》的分析报告，重点对比这两个行业在2018Q4到2019Q4期间的产销率变化趋势和库存增减率的波动特征，以评估它们的市场供需状况和经营风险。",
     "data_assets": [
       {
@@ -6275,6 +6707,12 @@
   },
   {
     "task_id": "tab_e3688d9f22b7",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要完成一份《2015年成品糖与啤酒产销情况对比》报告，重点分析两者在产销率上的差异及变化趋势，为后续销售策略提供参考。我将从总体对比入手，然后深入分析两种产品的季度变化趋势及同比表现，最后进行综合差异分析。",
     "data_assets": [
       {
@@ -6364,6 +6802,12 @@
   },
   {
     "task_id": "tab_bb24a1bdc519",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在准备一份2015年家电产品的分析报告，需要对比电饭锅和家用电风扇这两类产品的产销变化情况，特别是销售增长趋势和库存管理策略的差异。请帮我通过多轮问题分别获取它们2015年各季度的销售与库存关键数据，并进行深入的对比分析，包括计算关键指标和解释差异原因。",
     "data_assets": [
       {
@@ -6456,6 +6900,12 @@
   },
   {
     "task_id": "tab_229ef89aa376",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为建筑行业分析师，我需要分析2019年下半年主要建筑材料的库存变化趋势，以评估市场供需状况。具体需要生成一份对比水泥与生铁在2019年第二、三、四季度期末库存比年初增减百分比变化的报告，并深入分析其变化特征、差异及可能的市场含义。",
     "data_assets": [
       {
@@ -6549,6 +6999,12 @@
   },
   {
     "task_id": "tab_87384312d705",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为一名港口研究员，我需要完成《2014至2022年内河港口泊位数量演变分析》报告。该报告需要全面分析内河港口泊位设施的整体演变趋势，深入考察重点港口（铜陵港和芜湖港）的详细变化特征，并通过数值计算和对比分析提升报告的深度和洞察力。",
     "data_assets": [
       {
@@ -6624,6 +7080,12 @@
   },
   {
     "task_id": "tab_08f3ce04170c",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "为了撰写《2020第一季度至2024年第二季度全国居民消费支出趋势分析》报告，我需要系统探究该时期全国居民人均消费支出的变化趋势、结构特征及其与收入的关联，以形成一份逻辑严密、分析深入的趋势分析报告。",
     "data_assets": [
       {
@@ -6716,6 +7178,12 @@
   },
   {
     "task_id": "tab_5156a9bcffe6",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "对比分析2010年1月德国小型货车、大中型货车和客车在产量与出口量方面的表现，包括增长趋势和出口依赖度，总结其异同及市场特点。",
     "data_assets": [
       {
@@ -6793,6 +7261,12 @@
   },
   {
     "task_id": "tab_4c42e74ad42c",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想对2018年第四季度至2019年新能源汽车与民用钢质船舶的产销率和库存增减率进行对比分析，深入探究两者的市场波动特征、供需关系变化及发展前景。",
     "data_assets": [
       {
@@ -6900,6 +7374,12 @@
   },
   {
     "task_id": "tab_614f7c1b977f",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想分别探究批发零售业和建筑业的增加值指数增长情况，先深入分析批发零售业的整体增长和复合增长率，再了解建筑业的整体增长和复合增长率，然后比较两个行业的长期增长表现，最后分析它们近年的波动性和稳定性。",
     "data_assets": [
       {
@@ -6974,6 +7454,12 @@
   },
   {
     "task_id": "tab_f63fcd54e2c0",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要从硬件基础设施和业务数字化两个层面，综合分析2014-2022年房地产行业的信息化发展状况，评估其数字化转型效果。",
     "data_assets": [
       {
@@ -7064,6 +7550,12 @@
   },
   {
     "task_id": "tab_272dc68e359b",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "深入分析2020年至2024年上半年国有及国有控股建筑业住宅竣工价值与建筑面积的关系，包括长期趋势、关键季度对比和综合市场活力评估。",
     "data_assets": [
       {
@@ -7123,6 +7615,12 @@
   },
   {
     "task_id": "tab_101b949dbdff",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "量化评估2024年上半年国有及国有控股建筑业住宅竣工情况，对比历史高峰，分析长期增长动力和市场整体表现。",
     "data_assets": [
       {
@@ -7185,6 +7683,12 @@
   },
   {
     "task_id": "tab_0e546ad9c597",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要深入分析2014至2022年内河港口泊位数量的演变情况，重点关注整体趋势和不同港口的差异化特征。",
     "data_assets": [
       {
@@ -7247,6 +7751,12 @@
   },
   {
     "task_id": "tab_0711158c5a27",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想生成一份收费站流量对比报告，需要分析各站点的总体表现、ETC使用效率以及关键车型的分布特征。",
     "data_assets": [
       {
@@ -7316,6 +7826,12 @@
   },
   {
     "task_id": "tab_fcb4e780190b",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想深入分析高速公路ETC使用情况，请帮我从整体到局部了解ETC流量占比、站点表现和路径波动特征。",
     "data_assets": [
       {
@@ -7389,6 +7905,12 @@
   },
   {
     "task_id": "tab_6051d251a60d",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "作为机械设备行业分析师，我需要撰写一份《2019年第二至第四季度机械设备市场销售对比分析报告》。核心任务是通过对挖掘机和金属切削机床的销售数据进行计算、对比与综合分析，揭示两类设备在增长趋势、市场热度及份额变化上的异同。",
     "data_assets": [
       {
@@ -7476,6 +7998,12 @@
   },
   {
     "task_id": "tab_21ae574dcee5",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As a financial analyst, I need to evaluate from a cost control perspective the department structure of equipment maintenance and repair costs, the financial impact of the maintenance workflow, and the amount composition and payment risks of September inventory procurement, to complete a special cost analysis report.",
     "data_assets": [
       {
@@ -7544,6 +8072,12 @@
   },
   {
     "task_id": "tab_1fa993155c11",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "I want to understand the company's recent operational status in sales, inventory, and procurement costs. Please help me analyze it.",
     "data_assets": [
       {
@@ -7618,6 +8152,12 @@
   },
   {
     "task_id": "tab_9f3109c568f4",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "I am writing a cross-domain trend analysis report and need to collect and calculate comparative data from four different dimensions: first, analyze the budget allocation and year-on-year growth of BBC radio services for the 2012/13 fiscal year; second, compare the performance differences of a certain player between Manchester United and Viking in 2000 and calculate the goal rate; third, analyze the changes in severity and frequency of accident data from 2009 to 2010, including calculating change rates and average mortality rates; fourth, compare the market lifespans of two Kodak film models and calculate the lifespan difference. Can you help me query and calculate this information one by one?",
     "data_assets": [
       {
@@ -7860,6 +8400,12 @@
   },
   {
     "task_id": "tab_364c480b2082",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As a road inspection engineer, I need to comprehensively analyze the deflection data of Minzhu Road to identify key anomaly points and trends. Specific tasks include: evaluating structural weaknesses on both left and right sides (e.g., K2+275 and K2+325), identifying potential data errors (e.g., K2+100), comparing pavement conditions across different sections (e.g., K0+000-K0+200 vs. K0+400-K0+600), analyzing deterioration trends (e.g., K0+600-K0+750), and ultimately proposing areas of focus.",
     "data_assets": [
       {
@@ -7943,6 +8489,12 @@
   },
   {
     "task_id": "tab_78b9c39bd570",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "As a sales manager, I need to conduct an in-depth analysis of the company's recent overall sales performance. This includes evaluating the performance ranking and gaps of the sales team, identifying the changing trends of sales amount and product prices, checking data quality and consistency, and mining potential business insights to provide data support for strategy formulation.",
     "data_assets": [
       {
@@ -7995,6 +8547,12 @@
   },
   {
     "task_id": "tab_9c5510037876",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "I need to deeply analyze performance differences across several different scenarios, including sports meet class scores, exam organization arrangements, and student academic performance. Specifically, I would like you to help me analyze the distribution patterns of TotalPoints in the athletics meet, the differences in Outboundpersonnel requirements among graduation exam sites, and the distribution of student scores, and finally comprehensively compare the characteristics of these differences and potential influencing factors.",
     "data_assets": [
       {
@@ -8072,6 +8630,12 @@
   },
   {
     "task_id": "tab_265f9d3a4c90",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "I want to comprehensively analyze the trends and performance of coarse aggregate samples tested from January 15 to 17 in four key quality indicators: Bulk Density (Unit Weight) kg/m³, Apparent density (specific gravity) kg/m³, Crushing Value (%), and sieve analysis results, in order to evaluate whether the overall technical performance of this batch of materials meets engineering requirements.",
     "data_assets": [
       {
@@ -8153,6 +8717,12 @@
   },
   {
     "task_id": "tab_32e2599e12d7",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As an inventory manager, I need to analyze the inventory aging status of key products such as Luo Han Guo, Sanqi Powder, Panax Notoginseng (60 heads), and Sapindus Spine, focusing on their inventory quantity and amount in the 180-360 days and Over 360 days long-aging segments, while assessing the inventory level of Sanqi Powder in the finished goods inventory to identify slow-moving risks and optimize inventory structure.",
     "data_assets": [
       {
@@ -8226,6 +8796,12 @@
   },
   {
     "task_id": "tab_d678f416a938",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As the project quality manager for the north campus expansion of Wuhan Central Hospital, I need to analyze the cumulative temperature growth and daily temperature fluctuations of concrete same-condition curing specimens for two critical parts: the column on axis U/8 at the 18th floor and the beam-slab on axes 11-12/F-G at the 2nd floor, during the period from June 21 to July 12, 2013. Predict when they will reach the 600°C·d testing threshold and schedule strength testing accordingly.",
     "data_assets": [
       {
@@ -8286,6 +8862,12 @@
   },
   {
     "task_id": "tab_1222f9d93ccf",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "In steel material selection and performance analysis, I need to deeply explore the theoretical weight data of four types of steel. First, verify whether there is data duplication between spiral-ribbed wire and channel steel wire, then analyze the mathematical model relationship between hot-rolled round steel diameter and weight, and finally conduct a multi-dimensional comparative analysis of cold-formed unequal-leg angle steel to provide a basis for engineering material selection.",
     "data_assets": [
       {
@@ -8352,6 +8934,12 @@
   },
   {
     "task_id": "tab_fddf1eb5b282",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As the head of the production department, please help me review and analyze the key production operation status for the week of March 19 to 25, 2012. I need an analysis from a macro to micro perspective: first, understand the overall plan achievement rate to evaluate this week's efficiency, then identify the most urgent supply chain bottleneck projects, and finally, deeply evaluate the target execution and planning of our strategic product 'Microvast PACK' across different time dimensions.",
     "data_assets": [
       {
@@ -8425,6 +9013,12 @@
   },
   {
     "task_id": "tab_93456f6437ea",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As a representative of the quality inspection department, I need to report a comprehensive evaluation of the electroslag pressure welding quality of the Sunshine and Ancun projects (floors 13-19) during the period from March 15 to April 18, 2015 at the project meeting. Please help me analyze the overall quality performance of the tests, the dynamic trends of inspection quantities, the spatial distribution characteristics of the tests, and the participation and contribution of the two projects in this inspection.",
     "data_assets": [
       {
@@ -8482,6 +9076,12 @@
   },
   {
     "task_id": "tab_54f0354fde56",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As a sales analyst, I need to analyze the sales performance of key products, focusing on products with significant monthly fluctuations and those with outstanding daily sales performance in June, and provide insights for sales strategies through comparative analysis and numerical reasoning.",
     "data_assets": [
       {
@@ -8553,6 +9153,12 @@
   },
   {
     "task_id": "tab_16b24e290419",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "I need to conduct an in-depth analysis of book sales data for the first quarter (January-March), focusing on regional market dynamics, key distributors' performance, and geographic expansion strategies.",
     "data_assets": [
       {
@@ -8629,6 +9235,12 @@
   },
   {
     "task_id": "tab_f508b9965c19",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "Comprehensively analyze the sales performance, inventory strategy, and order fulfillment efficiency of premium fruits and low-price vegetables, evaluate operational differences and optimization opportunities across categories by comparing representative products (e.g., 'Premium Crystal Red Fuji 75#' and 'Green pointed chili pepper').",
     "data_assets": [
       {
@@ -8705,6 +9317,12 @@
   },
   {
     "task_id": "tab_e36d50f712d5",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Medium",
+      "group": "LLM-assisted"
+    },
     "instruction": "I am writing a cross-domain trend analysis report, which requires collecting and comparing data from four different dimensions: first, analyze the budget allocation and year-on-year growth of BBC Radio Services in 2012/13; second, compare the performance difference of a player between Manchester United and Viking in 2000 and calculate the goal rate; third, analyze the severity and frequency changes of accident data from 2009 to 2010, including calculating the change rate and average mortality; fourth, compare the market lifespan of two Kodak film models and calculate the lifespan difference. Can you help me find and calculate this information one by one?",
     "data_assets": [
       {
@@ -8947,6 +9565,12 @@
   },
   {
     "task_id": "tab_7f1cbc675259",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "As the production manager, I need to analyze the production situation for the week of March 19-25, 2012, specifically to understand: the overall production progress and ranking of all projects, whether there are supply chain delays and their impact, and the execution of medium- to long-term plans and delivery risk assessment for Microvast PACK products.",
     "data_assets": [
       {
@@ -9032,6 +9656,12 @@
   },
   {
     "task_id": "tab_67b9199a7e9f",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要对2019年下半年（第二季度到第四季度）的汽车市场进行深度复盘，重点在于横向对比分析SUV、轿车、载货汽车这几大主力车型。我希望不仅了解各自的销售业绩，更要评估其库存管理策略的有效性，并最终合成对整个市场运行健康度的判断。",
     "data_assets": [
       {
@@ -9153,6 +9783,12 @@
   },
   {
     "task_id": "tab_a4789a333581",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要分析2014-2022年中国连锁零售企业不同业态的发展状况，重点关注百货店、便利店、超市、专业店这四类主要业态的门店数量变化趋势差异，并深入了解其背后的经营表现差异，为撰写一份全面的零售业态发展分析报告做准备。",
     "data_assets": [
       {
@@ -9284,6 +9920,12 @@
   },
   {
     "task_id": "tab_8b4280fc21ae",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "聚焦2024年第二季度数据，深度剖析国有控股建筑企业的经营现状，并从长周期视角评估其自2020年以来的发展趋势与结构变化。",
     "data_assets": [
       {
@@ -9352,6 +9994,12 @@
   },
   {
     "task_id": "tab_3ac3fb106c03",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "撰写《2023年8月至12月日美欧消费物价趋势研究》，主要分析三个地区消费价格指数的每月环比与同比变化",
     "data_assets": [
       {
@@ -9430,6 +10078,12 @@
   },
   {
     "task_id": "tab_f1b54808d850",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在准备一篇名为《批发零售业与建筑行业增加值指数的对比》的研究报告，需要以1978年为基准，深入分析这两个行业从2014年到2023年的增长路径差异。我希望不仅获取基础数据，还能进行一些深度分析，如计算复合增长率、对比波动性、识别增长拐点等。",
     "data_assets": [
       {
@@ -9501,6 +10155,12 @@
   },
   {
     "task_id": "tab_99eca1714b4e",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "用户需要生成一份《2019年第二季度、第三季度、第四季度水泥与生铁库存变化对比报告》。核心目标是：1）获取两种物料在这三个季度末相较于年初的库存百分比变化数据；2）对比分析两者变化趋势的异同；3）通过合成指标或深度推理，揭示数据背后的业务含义。",
     "data_assets": [
       {
@@ -9609,6 +10269,12 @@
   },
   {
     "task_id": "tab_11f776663216",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "完成《2019年第二季度到第四季度汽车的销量及库存变化趋势研究》，重点分析销售总量及库存增减率的变化趋势，并进行车型间的对比分析。",
     "data_assets": [
       {
@@ -9711,6 +10377,12 @@
   },
   {
     "task_id": "tab_2babfa5e68a9",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写《国内外主要股指市盈率比较研究》报告，需要系统地收集和对比国内外主要股指的市盈率数据，重点分析估值差异和结构特点，请帮我逐步获取相关信息。",
     "data_assets": [
       {
@@ -9788,6 +10460,12 @@
   },
   {
     "task_id": "tab_f8f0222de367",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "用户需要完成一份2018年第四季度至2019年新能源汽车与民用钢质船舶的产销率及库存增减率对比分析报告，重点关注两个行业在关键指标上的波动特征、差异对比以及发展趋势判断。",
     "data_assets": [
       {
@@ -9907,6 +10585,12 @@
   },
   {
     "task_id": "tab_ff6c236c1a16",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "分析2014-2022年中国综合批发与综合零售市场的表现差异，重点评估两者的增长韧性、发展趋势及市场竞争力变化",
     "data_assets": [
       {
@@ -9971,6 +10655,12 @@
   },
   {
     "task_id": "tab_8776e233c36b",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要逐年分析2010-2012年韩国商用车各车型的保有量变化，通过分段对比和综合指标来理解市场动态。",
     "data_assets": [
       {
@@ -10034,6 +10724,12 @@
   },
   {
     "task_id": "tab_b19e19d476ff",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "分析2010-2012年韩国商用车市场动态，通过各车型保有量数据识别市场变化趋势，评估不同车型的市场地位和发展潜力。",
     "data_assets": [
       {
@@ -10100,6 +10796,12 @@
   },
   {
     "task_id": "tab_d44df05f8bc7",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "分析2018年第四季度至2019年新能源汽车与民用钢质船舶的产销率波动和库存增减率变化，对比两个市场的稳定性和发展前景。",
     "data_assets": [
       {
@@ -10197,6 +10899,12 @@
   },
   {
     "task_id": "tab_37e86515cb57",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "从2023年金融业最新表现出发，逆向分析十年演变特征，重点识别结构性变化点和趋势转折点",
     "data_assets": [
       {
@@ -10263,6 +10971,12 @@
   },
   {
     "task_id": "tab_6de9c86ca281",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我需要撰写一篇名为《批发零售业与建筑行业增加值指数的对比》的研究报告，以1978年为基准，深入分析2014至2023年间两个行业的增长路径差异。报告将涵盖总体增长概况、行业细节（包括累计指数和年度增长率波动），以及综合对比（如复合年增长率和稳定性评估），以揭示增长趋势和波动性。",
     "data_assets": [
       {
@@ -10340,6 +11054,12 @@
   },
   {
     "task_id": "tab_737a086823e9",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要分析2019年度塑料制品与橡胶轮胎市场的产销趋势，以便撰写一份详细报告。请帮我查询相关数据，并进行一些计算分析，比如季度环比增长率、产销率波动对比等，以深入理解市场动态。",
     "data_assets": [
       {
@@ -10448,6 +11168,12 @@
   },
   {
     "task_id": "tab_826fbb2f7bb4",
+    "annotation": {
+      "dag_type": "Branch-Merge",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我计划在北京购置二手房，希望全面了解2024年各区房价的变动情况，通过比较不同区域的价格下降幅度、速度和当前性价比，做出最明智的购房决策。",
     "data_assets": [
       {
@@ -10588,6 +11314,12 @@
   },
   {
     "task_id": "tab_a8a4c1d47b74",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "用户需要撰写一份关于2016-2023年医疗保健和衣着类消费价格指数变化对比的研究报告，重点是分析两者价格变化的相似性和差异点，需要获取宏观统计数据、年度变化趋势、波动特征和特定时段变化模式等信息。",
     "data_assets": [
       {
@@ -10707,6 +11439,12 @@
   },
   {
     "task_id": "tab_411b59f8d7ed",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "完成《2014至2022年中国批发与零售市场结构变化分析》，重点分析批发市场与零售市场的规模对比、变化趋势差异及其结构占比变化",
     "data_assets": [
       {
@@ -10776,6 +11514,12 @@
   },
   {
     "task_id": "tab_4b4a78f74f30",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份关于中国金融业发展状况的报告，需要深入分析2014年至2023年金融业增加值的演变趋势，并且希望以1978年为基准进行长期对比。请协助我获取相关数据，包括关键年份的指数、长期增长指标、年度增长特征以及近期趋势和行业地位。",
     "data_assets": [
       {
@@ -10856,6 +11600,12 @@
   },
   {
     "task_id": "tab_176e6ac1d9b2",
+    "annotation": {
+      "dag_type": "Star",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我想深入探究2014-2023年中国证券市场股票市价总值和股票成交量之间的关联性，识别同步变化的关键节点并进行对比分析。",
     "data_assets": [
       {
@@ -10914,6 +11664,12 @@
   },
   {
     "task_id": "tab_e50418188df8",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "深入分析2020至2024年上半年国有及国有控股建筑业住宅竣工价值与建筑面积的变化趋势、关键季度表现及两者关联性",
     "data_assets": [
       {
@@ -10992,6 +11748,12 @@
   },
   {
     "task_id": "tab_cc0ec36bf0e0",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在准备一份《2015年成品糖与啤酒产销情况对比》分析报告，需要深入了解这两种产品在产销率上的差异以及背后的库存管理策略，从而为制定差异化的销售策略提供数据支持和业务洞察。",
     "data_assets": [
       {
@@ -11083,6 +11845,12 @@
   },
   {
     "task_id": "tab_4c12ee128212",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要完成一份《2014年爱尔兰轻型商用车品牌月度注册量变化趋势报告》，重点分析雪铁龙和菲亚特两个品牌的注册量变化趋势和幅度，并进行比较。",
     "data_assets": [
       {
@@ -11205,6 +11973,12 @@
   },
   {
     "task_id": "tab_a1458b0365a5",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我想深入分析2014年至2022年乡镇卫生院病床利用率的变化趋势，探究其影响因素，并提出资源优化建议。",
     "data_assets": [
       {
@@ -11286,6 +12060,12 @@
   },
   {
     "task_id": "tab_677020b5c42c",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在撰写一份关于2023年全国季度GDP现价与不变价对三次产业影响的研究报告，需要获取总体结论、各产业的详细表现数据，并对产业间的差异和价格因素影响进行深入分析。",
     "data_assets": [
       {
@@ -11379,6 +12159,12 @@
   },
   {
     "task_id": "tab_9a022192f48c",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要对比分析2024年朝阳区和东城区的二手房价格变化趋势，以便撰写一份报告。",
     "data_assets": [
       {
@@ -11538,6 +12324,12 @@
   },
   {
     "task_id": "tab_92c786e3e771",
+    "annotation": {
+      "dag_type": "Mesh",
+      "task_difficulty": "Hard",
+      "table_difficulty": "Easy",
+      "group": "Human-written"
+    },
     "instruction": "我正在准备一份题为《2015年各类纺织品产销回顾》的报告，需要全面分析化学纤维布、棉布、棉混纺布和呢绒这四类纺织品在2015年各季度的销售量及库存变化情况，并进行深入的对比分析。请帮我通过多轮问答获取关键数据并完成分析任务。",
     "data_assets": [
       {
@@ -11665,6 +12457,12 @@
   },
   {
     "task_id": "tab_585386b25639",
+    "annotation": {
+      "dag_type": "Tree",
+      "task_difficulty": "Medium",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我正在为一份汽车行业分析报告做准备，需要深入研究《2019年第二季度到第四季度汽车的销量及库存变化趋势》。具体来说，我想先掌握这段时间汽车市场整体的销售总量和库存变化的核心指标，然后深入分析不同车型（SUV、轿车、载货汽车）的销售表现与库存管理情况，最终形成对市场趋势的综合判断。",
     "data_assets": [
       {
@@ -11780,6 +12578,12 @@
   },
   {
     "task_id": "tab_637e42316f95",
+    "annotation": {
+      "dag_type": "Chain",
+      "task_difficulty": "Easy",
+      "table_difficulty": "Easy",
+      "group": "LLM-assisted"
+    },
     "instruction": "我需要完成一份《2019年第二、第三、第四季度机械设备市场销售对比分析报告》，重点关注挖掘机和金属切削机床两类设备的销售数据和市场表现。",
     "data_assets": [
       {

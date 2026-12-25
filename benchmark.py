@@ -70,6 +70,26 @@ def dag(nodes, edges, label):
         parents = {node: deps - ready for node, deps in parents.items() if node not in ready}
 
 
+def difficulty_levels(task):
+    if "annotation" not in task:
+        return task.get("difficulty_axes")
+    label = task["annotation"]
+    tid = task["task_id"]
+    require(isinstance(label, dict), f"{tid}: invalid annotation")
+    dag_type = label.get("dag_type")
+    require(dag_type in ("Chain", "Tree", "Branch-Merge", "Star", "Mesh"), f"{tid}: DAG type")
+    normalized = dag_type.lower().replace("-", "_")
+    require(task.get("dag_type", normalized) == normalized, f"{tid}: conflicting DAG types")
+    require(label.get("group") in ("Human-written", "LLM-assisted"), f"{tid}: group")
+    expected = DIFFICULTY_LEVELS[int(len(task["turns"]) > 4) + int(normalized in HIGH_COMPLEXITY_DAGS)]
+    require(label.get("task_difficulty") == expected.title(), f"{tid}: task difficulty")
+    table = label.get("table_difficulty")
+    require(table in ("Easy", "Medium", "Hard"), f"{tid}: table difficulty")
+    levels = {"task": expected, "table": table.lower()}
+    require(task.get("difficulty_axes", levels) == levels, f"{tid}: conflicting difficulty axes")
+    return levels
+
+
 def validate(tasks, strict=False):
     require(isinstance(tasks, list) and tasks, "Expected a nonempty task list")
     ids = names([task["task_id"] for task in tasks], "task IDs")
@@ -114,6 +134,7 @@ def validate(tasks, strict=False):
                 require(set(plan.get("table_slots", [])) <= slots.keys(), f"{tid}: bad table slot")
                 dag(slots, plan.get("edges", []), f"{tid}/{plan['id']}")
         if strict:
+            difficulty_levels(task)
             if "provenance" in task:
                 require(task["provenance"] in {"synthetic_reviewed", "expert_written", "demo"}, f"{tid}: provenance")
             if "task_type" in task:
@@ -279,8 +300,8 @@ def score(tasks, runs, k, out, repeat_count=None, avg_reps=None,
     task_index = {task["task_id"]: task for task in tasks}
     if difficulty_ablation:
         validate(tasks, strict=True)
-        require(all("difficulty_axes" in task for task in tasks),
-                "Difficulty ablation requires difficulty_axes for every task. Omit --difficulty-ablation for public tasks.")
+        require(all(difficulty_levels(task) is not None for task in tasks),
+                "Difficulty ablation requires annotation or difficulty_axes for every task.")
     grouped = defaultdict(dict)
     require(runs, "No run records")
     for row in runs:
@@ -370,7 +391,7 @@ def write_difficulty_ablation(path, tasks, scores):
             full_skill = conditions["full-skill"]
             for axis, metrics in (("task", ("Avg@k", "TC")), ("table", ("Avg@k", "TRR", "TC"))):
                 for level in DIFFICULTY_LEVELS:
-                    task_ids = {task["task_id"] for task in tasks if task["difficulty_axes"][axis] == level}
+                    task_ids = {task["task_id"] for task in tasks if difficulty_levels(task)[axis] == level}
                     keys = sorted(key for key in no_skill if key[0] in task_ids)
                     for metric in metrics:
                         pairs = [(no_skill[key]["metrics"][metric], full_skill[key]["metrics"][metric])
