@@ -16,12 +16,9 @@ The earlier task manifest has 134 dialogue records, 560 turn records, and 669 ta
 - Each turn's `related_tables` resolves source references to workspace file paths, including sheet aliases, translated pivot names and a vehicle-category filename typo. Run `python prepare_tasks.py --out runs/inputs` to unpack the bundled files and create `runs/inputs/tasks.json` locally. Use this local manifest for TRR. Its `required_tables` is the union of those paths. The tracked manifest omits this aggregate and returns N/A for TRR without it. This operational file-level proxy for TRR collapses sheets within one workbook. It is not independently adjudicated gold. TRR also requires observed file access. Table hints are off by default.
 - No skill names are prescribed. The agent chooses from the experimental pool. Each dialogue includes its DAG class, task and table difficulty, and authoring group in `annotation`.
 
-## Derived annotations
+## Task annotations
 
-[Derived annotations](../dataset/derived_annotations.json) are a separate post-submission analysis keyed by task ID. They do not establish the original experimental strata. The loader does not use them as expert labels.
-
-- For each task, `multi_sheet` is true if any supplied Excel workbook has multiple worksheets. Multiple separate files alone do not qualify. `complex_header_signal` indicates a possible complex header in at least one supplied file. The heuristic checks for vertical or partial-width horizontal merges starting in the first four spreadsheet rows or line breaks in a CSV header. It can miss unmerged hierarchical headers or mistake decorative merges for structure.
-- The file-level proxy uses the same union as the local loader. It is not an observed TRR score.
+[Task labels](../dataset/annotations.json) match the `annotation` fields in the task manifest. Table difficulty uses workbook sheet counts and header structure.
 
 The default tasks use 210 of the additional candidate tables (177 Chinese and 33 English). For results on this edition, evaluate agents on its workspaces and keep the corresponding traces. Both ordinary and strict validation support the public task format. This edition supports task execution but cannot independently reproduce the published scores, difficulty ablations or authoring-source comparison. Do not equate new scores from the corrected edition with the original results.
 

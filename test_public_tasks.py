@@ -13,11 +13,9 @@ class PublicTasks(unittest.TestCase):
     def test_public(self):
         counts = bench.validate(self.tasks, strict=True)
         self.assertEqual((counts['tasks_or_dialogues'], counts['turns']), (134, 560))
-        annotations = bench.read(bench.ROOT / 'dataset' / 'derived_annotations.json')
-        self.assertCountEqual([a['task_id'] for a in annotations], [t['task_id'] for t in self.tasks])
-        for entry in self.tasks + annotations:
-            self.assertFalse({'source_pattern', 'dag_type', 'dag_candidate', 'dag_basis',
-                              'authoring_source', 'provenance', 'task_difficulty_candidate'} & entry.keys())
+        for task in self.tasks:
+            self.assertEqual(set(task['annotation']),
+                             {'dag_type', 'task_difficulty', 'table_difficulty', 'group'})
 
     def test_shared_inputs(self):
         # Pin each referenced file by its task, workspace name and original bytes.
@@ -56,10 +54,10 @@ class PublicTasks(unittest.TestCase):
     def test_annotation_join(self):
         labels = bench.read(bench.ROOT / 'dataset' / 'annotations.json')
         self.assertEqual(labels, [dict(task_id=t['task_id'], **t['annotation']) for t in self.tasks])
-        screens = {x['task_id']: x for x in bench.read(bench.ROOT / 'dataset' / 'derived_annotations.json')}
         for task in self.tasks:
             levels = bench.difficulty_levels(task)
-            self.assertEqual(levels['table'], screens[task['task_id']]['table_difficulty_screen'])
+            self.assertEqual(levels['table'], task['annotation']['table_difficulty'].lower())
+            self.assertEqual(levels['task'], task['annotation']['task_difficulty'].lower())
 
     def test_ablation_requires_labels(self):
         for task in self.tasks:
