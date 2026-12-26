@@ -211,11 +211,6 @@
         "env_path": "datasets/暑假学习计划表1.xlsx"
       },
       {
-        "path": "Source_Data/tab_52252facfbb1/港澳台外籍人口教育_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/港澳台外籍人口教育_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_52252facfbb1/湖南人口教育统计_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/湖南人口教育统计_Sheet1.csv"
@@ -548,16 +543,6 @@
         "path": "Source_Data/tab_4e5b586eab31/电商商品库存明细分析表1.xlsx",
         "type": "xlsx",
         "env_path": "datasets/电商商品库存明细分析表1.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_c10279be9ad8/电商订单分析_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/电商订单分析_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_c10279be9ad8/电商订单分析_Sheet4.csv",
-        "type": "csv",
-        "env_path": "datasets/电商订单分析_Sheet4.csv"
       },
       {
         "path": "Source_Data/tab_4e5b586eab31/销售业绩分析表（带公式）1.xlsx",
@@ -1018,11 +1003,6 @@
         "path": "Source_Data/tab_73da3f5513be/保险公司财务费用动态分析表1(1).xlsx",
         "type": "xlsx",
         "env_path": "datasets/保险公司财务费用动态分析表1(1).xlsx"
-      },
-      {
-        "path": "Source_Data/tab_73da3f5513be/电商订单分析_Sheet3.csv",
-        "type": "csv",
-        "env_path": "datasets/电商订单分析_Sheet3.csv"
       },
       {
         "path": "Source_Data/tab_73da3f5513be/粉丝情况分析表1.xlsx",
@@ -1623,16 +1603,6 @@
         "path": "Source_Data/tab_4e5b586eab31/价格分析表1_主表.csv",
         "type": "csv",
         "env_path": "datasets/价格分析表1_主表.csv"
-      },
-      {
-        "path": "Source_Data/tab_8a17f5f5dc00/电商分析 (15)_明细.csv",
-        "type": "csv",
-        "env_path": "datasets/电商分析 (15)_明细.csv"
-      },
-      {
-        "path": "Source_Data/tab_8a17f5f5dc00/电商分析 (15)_销量.csv",
-        "type": "csv",
-        "env_path": "datasets/电商分析 (15)_销量.csv"
       },
       {
         "path": "Source_Data/tab_4e5b586eab31/电商商品库存明细分析表1.xlsx",
@@ -3139,11 +3109,6 @@
     "instruction": "在建筑工程材料选型中，需要分析螺旋肋钢丝、刻痕钢丝、冷弯不等边角钢和热轧圆钢这四类钢材产品的单位重量随规格型号增大的变化规律，包括增长趋势、显著变化点以及不同产品之间的对比，以便评估材料成本与结构设计。",
     "data_assets": [
       {
-        "path": "Source_Data/tab_0efafbc74e9d/建筑容量_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/建筑容量_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_0efafbc74e9d/建筑容量_Sheet2.csv",
         "type": "csv",
         "env_path": "datasets/建筑容量_Sheet2.csv"
@@ -3566,11 +3531,6 @@
         "env_path": "datasets/2011年度4S店预算报表模版(3季度)_1.2利润分析表（预算）.xlsx"
       },
       {
-        "path": "Source_Data/tab_b1f2537c87eb/保险业务统计_SheetJS.csv",
-        "type": "csv",
-        "env_path": "datasets/保险业务统计_SheetJS.csv"
-      },
-      {
         "path": "Source_Data/tab_b1f2537c87eb/山东保险业务指标2023_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东保险业务指标2023_Sheet1.csv"
@@ -3591,34 +3551,9 @@
         "env_path": "datasets/山西保险经营数据_保险业经营数据（月度）.csv"
       },
       {
-        "path": "Source_Data/tab_b1f2537c87eb/山西保险经营数据_各地区数据（月度）.csv",
-        "type": "csv",
-        "env_path": "datasets/山西保险经营数据_各地区数据（月度）.csv"
-      },
-      {
         "path": "Source_Data/tab_b1f2537c87eb/山西保险经营数据_财产保险公司数据（月度）  .csv",
         "type": "csv",
         "env_path": "datasets/山西保险经营数据_财产保险公司数据（月度）  .csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/年会物料清单表-费用预算表 (2)_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/年会物料清单表-费用预算表 (2)_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/月度财务报表1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/月度财务报表1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/格力财务报表数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/格力财务报表数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/格力财务报表数据_格力财务报表数据.csv",
-        "type": "csv",
-        "env_path": "datasets/格力财务报表数据_格力财务报表数据.csv"
       },
       {
         "path": "Source_Data/tab_b1f2537c87eb/水库资产负债表_ 表1基本情况表.csv",
@@ -3634,16 +3569,6 @@
         "path": "Source_Data/tab_b1f2537c87eb/财务分析报告_LT5ETVP1 年度利润.csv",
         "type": "csv",
         "env_path": "datasets/财务分析报告_LT5ETVP1 年度利润.csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/财务税负分析报表1(1)_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/财务税负分析报表1(1)_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_b1f2537c87eb/银禧财务分析_主要财务数据.csv",
-        "type": "csv",
-        "env_path": "datasets/银禧财务分析_主要财务数据.csv"
       }
     ],
     "turns": [
@@ -3915,11 +3840,6 @@
         "path": "Source_Data/tab_61624f3ca7f1/2014-2022年按行业分连锁零售企业零售营业面积.xls",
         "type": "xls",
         "env_path": "datasets/2014-2022年按行业分连锁零售企业零售营业面积.xls"
-      },
-      {
-        "path": "Source_Data/tab_61624f3ca7f1/湖南就业社保数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南就业社保数据_Sheet1.csv"
       }
     ],
     "turns": [
@@ -4012,11 +3932,6 @@
         "path": "Source_Data/tab_36c8ce990bdd/2010年1月份德国汽车(分车型)出口量.xlsx",
         "type": "xlsx",
         "env_path": "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_f2120958f1ac/地区人口性别比_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/地区人口性别比_Sheet1.csv"
       }
     ],
     "turns": [
@@ -4173,11 +4088,6 @@
         "path": "Source_Data/tab_36c8ce990bdd/2010年1月份德国汽车(分车型)出口量.xlsx",
         "type": "xlsx",
         "env_path": "datasets/2010年1月份德国汽车(分车型)出口量.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_9f99be72e233/人口迁移数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口迁移数据_Sheet1.csv"
       }
     ],
     "turns": [
@@ -4251,21 +4161,6 @@
         "path": "Source_Data/tab_e71d6887ff03/东莞储能电站数据_电表报表信息.csv",
         "type": "csv",
         "env_path": "datasets/东莞储能电站数据_电表报表信息.csv"
-      },
-      {
-        "path": "Source_Data/tab_e71d6887ff03/出入库 (3)_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/出入库 (3)_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_e71d6887ff03/照明能耗数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/照明能耗数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_e71d6887ff03/生产制造 表格 (19)_MES导出数据.csv",
-        "type": "csv",
-        "env_path": "datasets/生产制造 表格 (19)_MES导出数据.csv"
       },
       {
         "path": "Source_Data/tab_e71d6887ff03/第四次经济普查359_Sheet1.csv",
@@ -4364,16 +4259,6 @@
         "env_path": "datasets/2018-2019年家用电冰箱销售与库存数据.xls"
       },
       {
-        "path": "Source_Data/tab_16c9fb8ee882/电力消费数据2023_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/电力消费数据2023_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_16c9fb8ee882/第二次经济普查19_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查19_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_16c9fb8ee882/能耗变化数据表_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/能耗变化数据表_Sheet1.csv"
@@ -4460,11 +4345,6 @@
         "env_path": "datasets/2015年盘条(线材)销售与库存数据.xls"
       },
       {
-        "path": "Source_Data/tab_229ef89aa376/2019年水泥销售与库存数据.xls",
-        "type": "xls",
-        "env_path": "datasets/2019年水泥销售与库存数据.xls"
-      },
-      {
         "path": "Source_Data/tab_229ef89aa376/2019年生铁销售与库存数据.xls",
         "type": "xls",
         "env_path": "datasets/2019年生铁销售与库存数据.xls"
@@ -4483,21 +4363,6 @@
         "path": "Source_Data/tab_3751afee6172/材料成本_Sheet2.csv",
         "type": "csv",
         "env_path": "datasets/材料成本_Sheet2.csv"
-      },
-      {
-        "path": "Source_Data/tab_3751afee6172/生产制造 表格 (277)_Sheet48.csv",
-        "type": "csv",
-        "env_path": "datasets/生产制造 表格 (277)_Sheet48.csv"
-      },
-      {
-        "path": "Source_Data/tab_3751afee6172/部分材料容量汇总表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/部分材料容量汇总表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_3751afee6172/部分材料容量汇总表_Sheet3.csv",
-        "type": "csv",
-        "env_path": "datasets/部分材料容量汇总表_Sheet3.csv"
       }
     ],
     "turns": [
@@ -4671,19 +4536,9 @@
         "env_path": "datasets/山东预算支出表_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_baae6597d5ad/盐田预算支出表_1_一般公共预算支出预算总表.csv",
-        "type": "csv",
-        "env_path": "datasets/盐田预算支出表_1_一般公共预算支出预算总表.csv"
-      },
-      {
         "path": "Source_Data/tab_baae6597d5ad/盐田预算支出表_一般公共预算支出情况表.csv",
         "type": "csv",
         "env_path": "datasets/盐田预算支出表_一般公共预算支出情况表.csv"
-      },
-      {
-        "path": "Source_Data/tab_baae6597d5ad/老年人口统计表_3_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/老年人口统计表_3_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_baae6597d5ad/职业租房费用统计_Sheet1.csv",
@@ -4828,11 +4683,6 @@
         "path": "Source_Data/tab_1882a220c591/2016-2023年食品烟酒类城市居民消费价格指数.xls",
         "type": "xls",
         "env_path": "datasets/2016-2023年食品烟酒类城市居民消费价格指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_1882a220c591/人口年龄性别统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口年龄性别统计_Sheet1.csv"
       }
     ],
     "turns": [
@@ -4933,16 +4783,6 @@
         "env_path": "datasets/社保基金收入决算_2017年全市社会保险基金收入决算表.csv"
       },
       {
-        "path": "Source_Data/tab_b0e0375a355d/老年人健康统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/老年人健康统计_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_b0e0375a355d/老年人口统计表_5_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/老年人口统计表_5_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_b0e0375a355d/老年人社保数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/老年人社保数据_Sheet1.csv"
@@ -5016,11 +4856,6 @@
         "path": "Source_Data/tab_37e86515cb57/1978年基准分行业增加值指数.xls",
         "type": "xls",
         "env_path": "datasets/1978年基准分行业增加值指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_d975cd78bd20/中国银行广告部分_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/中国银行广告部分_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_37e86515cb57/历年基准分行业增加值指数.xls",
@@ -5111,11 +4946,6 @@
         "path": "Source_Data/tab_70e35e2b062d/山东人口数据2023_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东人口数据2023_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_70e35e2b062d/第六次人口普查数据56_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第六次人口普查数据56_Sheet1.csv"
       }
     ],
     "turns": [
@@ -5285,11 +5115,6 @@
         "env_path": "datasets/2023-2024年美国经济指标数据.csv"
       },
       {
-        "path": "Source_Data/tab_f8f1e9594fac/人口统计数据_4_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口统计数据_4_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_f8f1e9594fac/工业经济指标数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/工业经济指标数据_Sheet1.csv"
@@ -5388,11 +5213,6 @@
         "path": "Source_Data/tab_3ac3fb106c03/2023-2024年美国经济指标数据.csv",
         "type": "csv",
         "env_path": "datasets/2023-2024年美国经济指标数据.csv"
-      },
-      {
-        "path": "Source_Data/tab_c6c2685f9ec8/就业人口统计表_6_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/就业人口统计表_6_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_c6c2685f9ec8/物价指数数据_8-2.csv",
@@ -5504,11 +5324,6 @@
         "env_path": "datasets/国有控股工业指标_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_abec48880ca1/山东法人单位统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/山东法人单位统计_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_abec48880ca1/山东行业法人单位数_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东行业法人单位数_Sheet1.csv"
@@ -5612,11 +5427,6 @@
     "instruction": "我需要对2014-2022年房地产行业信息化发展趋势做一个综合性评估，重点分析计算机设备投入的变化，包括总量、人均水平以及阶段性特征。",
     "data_assets": [
       {
-        "path": "Source_Data/tab_6e8548dbd4e4/全球人均GNI数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/全球人均GNI数据_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_6e8548dbd4e4/各行业企业拥有网站数统计(2014-2022).xls",
         "type": "xls",
         "env_path": "datasets/各行业企业拥有网站数统计(2014-2022).xls"
@@ -5717,11 +5527,6 @@
     "instruction": "我需要研究2014-2022年采矿业中，不同信息化水平阶段（以每百人使用计算机数为指标）与其电子商务采购额的关系，以便撰写一份分析报告。",
     "data_assets": [
       {
-        "path": "Source_Data/tab_82d61876bb8e/单位.csv",
-        "type": "csv",
-        "env_path": "datasets/单位.csv"
-      },
-      {
         "path": "Source_Data/tab_82d61876bb8e/各行业企业电子商务采购额统计(2014-2022).xls",
         "type": "xls",
         "env_path": "datasets/各行业企业电子商务采购额统计(2014-2022).xls"
@@ -5760,11 +5565,6 @@
         "path": "Source_Data/tab_82d61876bb8e/财政收入数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/财政收入数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_82d61876bb8e/项目收入表欠款收款统计1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/项目收入表欠款收款统计1_Sheet1.csv"
       }
     ],
     "turns": [
@@ -5825,11 +5625,6 @@
     },
     "instruction": "我正在分析2020年至2024年第二季度国有控股建筑企业在房屋建筑施工与竣工面积方面的季度变化趋势，需要先了解施工面积的总体趋势，然后重点关注竣工面积中主要类型的变化，最后评估整体业务规模的发展态势。",
     "data_assets": [
-      {
-        "path": "Source_Data/tab_c1087db198e8/不同建筑专业图集表_水.csv",
-        "type": "csv",
-        "env_path": "datasets/不同建筑专业图集表_水.csv"
-      },
       {
         "path": "Source_Data/tab_2f48e1f46838/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
         "type": "xls",
@@ -5910,11 +5705,6 @@
         "path": "Source_Data/tab_2f48e1f46838/不同建筑专业图集表_城市道路.csv",
         "type": "csv",
         "env_path": "datasets/不同建筑专业图集表_城市道路.csv"
-      },
-      {
-        "path": "Source_Data/tab_2f48e1f46838/不同建筑专业图集表_暖通.csv",
-        "type": "csv",
-        "env_path": "datasets/不同建筑专业图集表_暖通.csv"
       },
       {
         "path": "Source_Data/tab_2f48e1f46838/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
@@ -6037,11 +5827,6 @@
         "path": "Source_Data/tab_9cd6ccddd4ed/家庭户住房间数面积_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/家庭户住房间数面积_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9cd6ccddd4ed/山东投资总额_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/山东投资总额_Sheet1.csv"
       }
     ],
     "turns": [
@@ -6120,11 +5905,6 @@
     },
     "instruction": "我正在深入研究房屋建筑工程行业单位与人员的关联趋势，可能需要来回查看不同年份的数据以进行对比。",
     "data_assets": [
-      {
-        "path": "Source_Data/tab_1e62d7a8f71f/不同建筑专业图集表_市排水.csv",
-        "type": "csv",
-        "env_path": "datasets/不同建筑专业图集表_市排水.csv"
-      },
       {
         "path": "Source_Data/tab_1e62d7a8f71f/建设工程监理企业从业人员统计2014-2022.xls",
         "type": "xls",
@@ -6254,11 +6034,6 @@
         "path": "Source_Data/tab_9a171b2121f4/2014-2022年连锁餐饮企业餐饮营业面积统计.xls",
         "type": "xls",
         "env_path": "datasets/2014-2022年连锁餐饮企业餐饮营业面积统计.xls"
-      },
-      {
-        "path": "Source_Data/tab_9a171b2121f4/港澳台外籍人口统计_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/港澳台外籍人口统计_1_Sheet1.csv"
       }
     ],
     "turns": [
@@ -6489,11 +6264,6 @@
         "path": "Source_Data/tab_29bca3543536/2012年7月份韩国汽车(分车型)保有量.xlsx",
         "type": "xlsx",
         "env_path": "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_b10f8119c865/地铁客流数据_station_20230519.csv",
-        "type": "csv",
-        "env_path": "datasets/地铁客流数据_station_20230519.csv"
       }
     ],
     "turns": [
@@ -6578,11 +6348,6 @@
         "path": "Source_Data/tab_0e546ad9c597/内河主要港口生产用码头长度统计_2014-2022.xls",
         "type": "xls",
         "env_path": "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
-      },
-      {
-        "path": "Source_Data/tab_ffada3796795/环保数据2022_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/环保数据2022_Sheet1.csv"
       }
     ],
     "turns": [
@@ -6829,11 +6594,6 @@
         "path": "Source_Data/tab_c13396180d09/第二次农业普查35_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/第二次农业普查35_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_c13396180d09/第二次农业普查9_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查9_Sheet1.csv"
       }
     ],
     "turns": [
@@ -7027,11 +6787,6 @@
         "env_path": "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
       },
       {
-        "path": "Source_Data/tab_427407a8259b/煤炭平衡表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/煤炭平衡表_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_427407a8259b/电力平衡年报_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/电力平衡年报_Sheet1.csv"
@@ -7040,11 +6795,6 @@
         "path": "Source_Data/tab_427407a8259b/电力技术统计表_技术构成功效.csv",
         "type": "csv",
         "env_path": "datasets/电力技术统计表_技术构成功效.csv"
-      },
-      {
-        "path": "Source_Data/tab_427407a8259b/石油平衡表数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/石油平衡表数据_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_427407a8259b/能源平衡表_Sheet1.csv",
@@ -7144,21 +6894,6 @@
         "path": "Source_Data/tab_e3688d9f22b7/山东社保参保数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东社保参保数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_e3688d9f22b7/登封镇财政决算_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/登封镇财政决算_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_e3688d9f22b7/老年人口健康数据_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/老年人口健康数据_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_e3688d9f22b7/老年人口健康数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/老年人口健康数据_Sheet1.csv"
       }
     ],
     "turns": [
@@ -7246,19 +6981,9 @@
         "env_path": "datasets/市场与工厂产品对接表.jsp_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_bb24a1bdc519/库存盘点统计分析表自动红字填充1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/库存盘点统计分析表自动红字填充1_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_bb24a1bdc519/开关产品销售数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/开关产品销售数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_bb24a1bdc519/电商分析 (15)_产品数据.csv",
-        "type": "csv",
-        "env_path": "datasets/电商分析 (15)_产品数据.csv"
       },
       {
         "path": "Source_Data/tab_bb24a1bdc519/第四次经济普查75_Sheet1.csv",
@@ -7362,11 +7087,6 @@
         "path": "Source_Data/tab_229ef89aa376/建筑安装工程附件一(1)_建筑安装工程附件一.csv",
         "type": "csv",
         "env_path": "datasets/建筑安装工程附件一(1)_建筑安装工程附件一.csv"
-      },
-      {
-        "path": "Source_Data/tab_229ef89aa376/房产销售数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/房产销售数据_Sheet1.csv"
       }
     ],
     "turns": [
@@ -7436,11 +7156,6 @@
         "path": "Source_Data/tab_0e546ad9c597/内河主要港口生产用码头长度统计_2014-2022.xls",
         "type": "xls",
         "env_path": "datasets/内河主要港口生产用码头长度统计_2014-2022.xls"
-      },
-      {
-        "path": "Source_Data/tab_87384312d705/调度绞车容绳量_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/调度绞车容绳量_Sheet1.csv"
       }
     ],
     "turns": [
@@ -7527,11 +7242,6 @@
         "path": "Source_Data/tab_08f3ce04170c/城镇居民人均收入季度数据_2020Q1-2024Q2.xls",
         "type": "xls",
         "env_path": "datasets/城镇居民人均收入季度数据_2020Q1-2024Q2.xls"
-      },
-      {
-        "path": "Source_Data/tab_08f3ce04170c/家庭户教育住房统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/家庭户教育住房统计_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_08f3ce04170c/山东预算收入2023_Sheet1.csv",
@@ -7705,29 +7415,14 @@
         "env_path": "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
       },
       {
-        "path": "Source_Data/tab_4c42e74ad42c/充电站物资清单_上李朗4S店超充电站.csv",
-        "type": "csv",
-        "env_path": "datasets/充电站物资清单_上李朗4S店超充电站.csv"
-      },
-      {
         "path": "Source_Data/tab_4c42e74ad42c/工业产值地区统计_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/工业产值地区统计_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_4c42e74ad42c/生产制造 表格 (521)_Sheet36.csv",
-        "type": "csv",
-        "env_path": "datasets/生产制造 表格 (521)_Sheet36.csv"
-      },
-      {
         "path": "Source_Data/tab_4c42e74ad42c/第一次经济普查754_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/第一次经济普查754_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_4c42e74ad42c/第二次经济普查21_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查21_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_4c42e74ad42c/零售商品周报(服装)_店铺销售同比.csv",
@@ -7813,11 +7508,6 @@
         "env_path": "datasets/1978年基准分行业增加值指数.xls"
       },
       {
-        "path": "Source_Data/tab_614f7c1b977f/人口统计数据_3_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口统计数据_3_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_614f7c1b977f/人口职业分布表_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/人口职业分布表_Sheet1.csv"
@@ -7897,11 +7587,6 @@
     },
     "instruction": "我需要从硬件基础设施和业务数字化两个层面，综合分析2014-2022年房地产行业的信息化发展状况，评估其数字化转型效果。",
     "data_assets": [
-      {
-        "path": "Source_Data/tab_f63fcd54e2c0/企业会计准则与小企业会计准则会计科目比较_企业会计准则与小企业会计准则会计科目比较.csv",
-        "type": "csv",
-        "env_path": "datasets/企业会计准则与小企业会计准则会计科目比较_企业会计准则与小企业会计准则会计科目比较.csv"
-      },
       {
         "path": "Source_Data/tab_f63fcd54e2c0/全球工业指数_Sheet1.csv",
         "type": "csv",
@@ -8012,11 +7697,6 @@
         "path": "Source_Data/tab_272dc68e359b/山东人口结构数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东人口结构数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_272dc68e359b/幼儿园预算_汇总表.csv",
-        "type": "csv",
-        "env_path": "datasets/幼儿园预算_汇总表.csv"
       }
     ],
     "turns": [
@@ -9881,11 +9561,6 @@
         "env_path": "datasets/Gree_Financial_Report_Data_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_e36d50f712d5/Household_Housing_Data_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/Household_Housing_Data_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_e36d50f712d5/Household_Population_Statistics_Table_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/Household_Population_Statistics_Table_Sheet1.csv"
@@ -9926,11 +9601,6 @@
         "env_path": "datasets/Operational_Data_Analysis_Report_1_Main_Table.csv"
       },
       {
-        "path": "Source_Data/tab_e36d50f712d5/Population_Marital_Status_Statistics_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/Population_Marital_Status_Statistics_1_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_e36d50f712d5/Product_Sales_Data_Record_Statistical_Analysis_Table_1_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/Product_Sales_Data_Record_Statistical_Analysis_Table_1_Sheet1.csv"
@@ -9951,11 +9621,6 @@
         "env_path": "datasets/Shandong_Investment_Growth_Rate_Table_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_e36d50f712d5/Statistical_Data_on_the_Source_of_Livelihood_for_the_Population_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/Statistical_Data_on_the_Source_of_Livelihood_for_the_Population_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_e36d50f712d5/Statistics_on_the_Number_of_Children_Educated_by_Women_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/Statistics_on_the_Number_of_Children_Educated_by_Women_Sheet1.csv"
@@ -9966,29 +9631,9 @@
         "env_path": "datasets/Statistics_on_Women_Educating_Their_Children_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_e36d50f712d5/Supermarket_Joint_Venture_Commission_Rate_and_Gross_Margin_Joint_venture_commission_rate.csv",
-        "type": "csv",
-        "env_path": "datasets/Supermarket_Joint_Venture_Commission_Rate_and_Gross_Margin_Joint_venture_commission_rate.csv"
-      },
-      {
-        "path": "Source_Data/tab_e36d50f712d5/Table_1_Analysis_of_Company's_Profitability_Profitability_Analysis.csv",
-        "type": "csv",
-        "env_path": "datasets/Table_1_Analysis_of_Company's_Profitability_Profitability_Analysis.csv"
-      },
-      {
-        "path": "Source_Data/tab_e36d50f712d5/Table_of_Illiterate_Population_Statistics_2_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/Table_of_Illiterate_Population_Statistics_2_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_e36d50f712d5/Taobao_Guest_-_Data_Analysis_Tool_Table_-_(1)_Recruitment_Post_Effect_Analysi.csv",
         "type": "csv",
         "env_path": "datasets/Taobao_Guest_-_Data_Analysis_Tool_Table_-_(1)_Recruitment_Post_Effect_Analysi.csv"
-      },
-      {
-        "path": "Source_Data/tab_e36d50f712d5/Total_Investment_in_Shandong_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/Total_Investment_in_Shandong_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_e36d50f712d5/Workforce_Statistics_Table_Sheet1.csv",
@@ -10307,49 +9952,9 @@
         "env_path": "datasets/就业统计数据_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_a4789a333581/湖南就业人口统计_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南就业人口统计_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/湖南就业人口统计_1_Sheet2.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南就业人口统计_1_Sheet2.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/湖南就业统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南就业统计_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/湖南就业统计_Sheet2.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南就业统计_Sheet2.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/经营数据月报_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/经营数据月报_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/经营数据月报_汇总.csv",
-        "type": "csv",
-        "env_path": "datasets/经营数据月报_汇总.csv"
-      },
-      {
         "path": "Source_Data/tab_a4789a333581/超市联营扣点及毛利率_Sheet3.csv",
         "type": "csv",
         "env_path": "datasets/超市联营扣点及毛利率_Sheet3.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/超市联营扣点及毛利率_联营扣点.csv",
-        "type": "csv",
-        "env_path": "datasets/超市联营扣点及毛利率_联营扣点.csv"
-      },
-      {
-        "path": "Source_Data/tab_a4789a333581/超市联营扣点及毛利率_联营毛利率.csv",
-        "type": "csv",
-        "env_path": "datasets/超市联营扣点及毛利率_联营毛利率.csv"
       },
       {
         "path": "Source_Data/tab_a4789a333581/零售商品周报(服装)_期货跟进表.csv",
@@ -10437,11 +10042,6 @@
         "path": "Source_Data/tab_8b4280fc21ae/家庭户规模统计_1_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/家庭户规模统计_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_8b4280fc21ae/家庭户规模统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/家庭户规模统计_Sheet1.csv"
       }
     ],
     "turns": [
@@ -10595,16 +10195,6 @@
         "path": "Source_Data/tab_37e86515cb57/历年基准分行业增加值指数.xls",
         "type": "xls",
         "env_path": "datasets/历年基准分行业增加值指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_f1b54808d850/工作人口统计表_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/工作人口统计表_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_f1b54808d850/第六次人口普查数据259_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第六次人口普查数据259_Sheet1.csv"
       }
     ],
     "turns": [
@@ -10687,26 +10277,6 @@
         "path": "Source_Data/tab_99eca1714b4e/汉阴工厂补贴计划_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/汉阴工厂补贴计划_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_99eca1714b4e/生产制造 表格 (628)_Sheet43.csv",
-        "type": "csv",
-        "env_path": "datasets/生产制造 表格 (628)_Sheet43.csv"
-      },
-      {
-        "path": "Source_Data/tab_99eca1714b4e/第二次经济普查15_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查15_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_99eca1714b4e/第二次经济普查17_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查17_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_99eca1714b4e/第二次经济普查20_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查20_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_99eca1714b4e/第二次经济普查2_Sheet1.csv",
@@ -10822,11 +10392,6 @@
         "path": "Source_Data/tab_11f776663216/2019年轿车销售与库存数据.xls",
         "type": "xls",
         "env_path": "datasets/2019年轿车销售与库存数据.xls"
-      },
-      {
-        "path": "Source_Data/tab_11f776663216/第二次经济普查12_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查12_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_11f776663216/能源生产数据表_Sheet1.csv",
@@ -11010,11 +10575,6 @@
         "env_path": "datasets/生产制造 表格 (19)_生产计划表.csv"
       },
       {
-        "path": "Source_Data/tab_f8f0222de367/生产制造 表格 (531)_Sheet28.csv",
-        "type": "csv",
-        "env_path": "datasets/生产制造 表格 (531)_Sheet28.csv"
-      },
-      {
         "path": "Source_Data/tab_f8f0222de367/生产大计划_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/生产大计划_Sheet1.csv"
@@ -11130,24 +10690,9 @@
         "env_path": "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
       },
       {
-        "path": "Source_Data/tab_ff6c236c1a16/万华化学合同物料表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/万华化学合同物料表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_ff6c236c1a16/人口统计数据_5_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口统计数据_5_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_ff6c236c1a16/人口统计数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/人口统计数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_ff6c236c1a16/就业人口统计表_2_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/就业人口统计表_2_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_ff6c236c1a16/就业人口统计表_Sheet1.csv",
@@ -11213,11 +10758,6 @@
         "path": "Source_Data/tab_29bca3543536/2012年7月份韩国汽车(分车型)保有量.xlsx",
         "type": "xlsx",
         "env_path": "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_8776e233c36b/运输里程表_股份.csv",
-        "type": "csv",
-        "env_path": "datasets/运输里程表_股份.csv"
       }
     ],
     "turns": [
@@ -11287,11 +10827,6 @@
         "path": "Source_Data/tab_29bca3543536/2012年7月份韩国汽车(分车型)保有量.xlsx",
         "type": "xlsx",
         "env_path": "datasets/2012年7月份韩国汽车(分车型)保有量.xlsx"
-      },
-      {
-        "path": "Source_Data/tab_b19e19d476ff/人口流动数据_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/人口流动数据_Sheet1.csv"
       }
     ],
     "turns": [
@@ -11359,16 +10894,6 @@
         "path": "Source_Data/tab_427407a8259b/2018-2019年民用钢质船舶销售与库存数据.xls",
         "type": "xls",
         "env_path": "datasets/2018-2019年民用钢质船舶销售与库存数据.xls"
-      },
-      {
-        "path": "Source_Data/tab_d44df05f8bc7/8泵类机械_8泵类机械.csv",
-        "type": "csv",
-        "env_path": "datasets/8泵类机械_8泵类机械.csv"
-      },
-      {
-        "path": "Source_Data/tab_d44df05f8bc7/出入库 (4)_模板.csv",
-        "type": "csv",
-        "env_path": "datasets/出入库 (4)_模板.csv"
       },
       {
         "path": "Source_Data/tab_d44df05f8bc7/工业经济指标2019_Sheet1.csv",
@@ -11462,11 +10987,6 @@
         "path": "Source_Data/tab_37e86515cb57/历年基准分行业增加值指数.xls",
         "type": "xls",
         "env_path": "datasets/历年基准分行业增加值指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_37e86515cb57/银行存款利率_Sheet4.csv",
-        "type": "csv",
-        "env_path": "datasets/银行存款利率_Sheet4.csv"
       }
     ],
     "turns": [
@@ -11539,16 +11059,6 @@
         "path": "Source_Data/tab_37e86515cb57/历年基准分行业增加值指数.xls",
         "type": "xls",
         "env_path": "datasets/历年基准分行业增加值指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_6de9c86ca281/第六次人口普查数据29_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第六次人口普查数据29_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_6de9c86ca281/第六次人口普查数据66_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第六次人口普查数据66_Sheet1.csv"
       }
     ],
     "turns": [
@@ -11909,24 +11419,9 @@
         "env_path": "datasets/山东财政支出统计_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_a8a4c1d47b74/湖南老年人口统计_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南老年人口统计_1_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_a8a4c1d47b74/科室耗材收入表_医院科室对比.csv",
         "type": "csv",
         "env_path": "datasets/科室耗材收入表_医院科室对比.csv"
-      },
-      {
-        "path": "Source_Data/tab_a8a4c1d47b74/第二次农业普查27_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查27_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_a8a4c1d47b74/第二次农业普查30_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查30_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_a8a4c1d47b74/蔬菜价格表_Sheet.csv",
@@ -12047,11 +11542,6 @@
         "path": "Source_Data/tab_411b59f8d7ed/2014-2022年亿元以上零售市场成交额统计.xls",
         "type": "xls",
         "env_path": "datasets/2014-2022年亿元以上零售市场成交额统计.xls"
-      },
-      {
-        "path": "Source_Data/tab_411b59f8d7ed/股票交易数据_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/股票交易数据_1_Sheet1.csv"
       }
     ],
     "turns": [
@@ -12102,11 +11592,6 @@
         "path": "Source_Data/tab_37e86515cb57/1978年基准分行业增加值指数.xls",
         "type": "xls",
         "env_path": "datasets/1978年基准分行业增加值指数.xls"
-      },
-      {
-        "path": "Source_Data/tab_4b4a78f74f30/中国GDP - 副本 (2)_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/中国GDP - 副本 (2)_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_37e86515cb57/历年基准分行业增加值指数.xls",
@@ -12263,11 +11748,6 @@
     },
     "instruction": "深入分析2020至2024年上半年国有及国有控股建筑业住宅竣工价值与建筑面积的变化趋势、关键季度表现及两者关联性",
     "data_assets": [
-      {
-        "path": "Source_Data/tab_e50418188df8/分体空调清洗报价参考_3安装报价.csv",
-        "type": "csv",
-        "env_path": "datasets/分体空调清洗报价参考_3安装报价.csv"
-      },
       {
         "path": "Source_Data/tab_2f48e1f46838/国有及国有控股建筑业企业房屋建筑施工面积统计_2020Q1-2024Q2.xls",
         "type": "xls",
@@ -12586,11 +12066,6 @@
         "path": "Source_Data/tab_a1458b0365a5/2014-2023年乡镇卫生院卫生人员统计.xls",
         "type": "xls",
         "env_path": "datasets/2014-2023年乡镇卫生院卫生人员统计.xls"
-      },
-      {
-        "path": "Source_Data/tab_a1458b0365a5/湖南出生人口统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/湖南出生人口统计_Sheet1.csv"
       }
     ],
     "turns": [
@@ -12789,69 +12264,14 @@
         "env_path": "datasets/东莞住宅销售数据_网签交易价格情况表.csv"
       },
       {
-        "path": "Source_Data/tab_9a022192f48c/乡村住房统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/乡村住房统计_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房条件统计表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房条件统计表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房来源统计_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房来源统计_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房来源统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房来源统计_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房状况统计表_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房状况统计表_1_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房设施状况表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房设施状况表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/住房费用分布表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/住房费用分布表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/家庭户分类统计表_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/家庭户分类统计表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/家庭户数统计表_1_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/家庭户数统计表_1_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_9a022192f48c/家庭户数统计表_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/家庭户数统计表_Sheet1.csv"
       },
       {
-        "path": "Source_Data/tab_9a022192f48c/家庭户类别统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/家庭户类别统计_Sheet1.csv"
-      },
-      {
         "path": "Source_Data/tab_9a022192f48c/家庭户规模统计表_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/家庭户规模统计表_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_9a022192f48c/租房费用统计_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/租房费用统计_Sheet1.csv"
       }
     ],
     "turns": [
@@ -12962,16 +12382,6 @@
         "path": "Source_Data/tab_92c786e3e771/山东外贸分类数据_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/山东外贸分类数据_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_92c786e3e771/山东外贸数据2023_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/山东外贸数据2023_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_92c786e3e771/零售商品周报(服装)_存销比.csv",
-        "type": "csv",
-        "env_path": "datasets/零售商品周报(服装)_存销比.csv"
       },
       {
         "path": "Source_Data/tab_92c786e3e771/零售商品周报(服装)_特卖资源.csv",
@@ -13105,21 +12515,6 @@
         "path": "Source_Data/tab_585386b25639/第二次经济普查10_Sheet1.csv",
         "type": "csv",
         "env_path": "datasets/第二次经济普查10_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_585386b25639/第二次经济普查14_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查14_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_585386b25639/第二次经济普查16_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查16_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_585386b25639/第二次经济普查4_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次经济普查4_Sheet1.csv"
       }
     ],
     "turns": [
@@ -13211,21 +12606,6 @@
         "path": "Source_Data/tab_6051d251a60d/2019年金属切削机床销售与库存数据.xls",
         "type": "xls",
         "env_path": "datasets/2019年金属切削机床销售与库存数据.xls"
-      },
-      {
-        "path": "Source_Data/tab_637e42316f95/第二次农业普查325_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查325_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_637e42316f95/第二次农业普查87_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查87_Sheet1.csv"
-      },
-      {
-        "path": "Source_Data/tab_637e42316f95/第二次农业普查91_Sheet1.csv",
-        "type": "csv",
-        "env_path": "datasets/第二次农业普查91_Sheet1.csv"
       },
       {
         "path": "Source_Data/tab_637e42316f95/设备报修维修记录跟进表_Sheet1.csv",

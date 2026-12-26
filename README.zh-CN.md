@@ -7,7 +7,7 @@ SkillTab-Bench 用于评估智能体在工业多表分析中定位表格、选�
 | 资源 | 内容 |
 | --- | --- |
 | [任务清单](dataset/tasks.json) | 134 条对话记录，共 560 轮，每轮附有评分标准。 |
-| [配套表格](dataset/) | 669 份内容不同的 Excel 或 CSV 文件。134 个任务共引用 793 次，平均每个任务 5.92 份。 |
+| [配套表格](dataset/) | 表格池共 669 份不同文件，默认使用 546 份，另有 123 份备用。共享文件在每个使用它的任务中各计一次，134 个任务合计分配 669 次，平均每个任务 4.99 份。 |
 | [技能池](paper-skills/README.md) | 93 个通用技能、200 个表格专用技能。智能体从当前实验条件允许的技能池中自主选择。 |
 
 ## 离线快速验证
@@ -20,7 +20,7 @@ python benchmark.py validate --tasks runs/inputs/tasks.json
 python benchmark.py run-nanobot --tasks runs/inputs/case.json --data-root runs/inputs --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config config/nanobot.example.json --prepare-only --k 1 --out runs/cpi-check
 ```
 
-第一条命令校验原始文件的 SHA-256 摘要，解压表格并生成本地评分清单。示例任务使用日本、欧元区和美国的 CPI 数据，共 4 轮。准备阶段只布置表格和技能，不调用模型。文件数量和算术检查结果保存在 `runs/inputs/verification.json`。如需单独测试评分流程，可运行 `python benchmark.py demo --out runs/demo`，该演示使用合成数据。
+第一条命令校验原始文件的 SHA-256 摘要，解压任务使用的 546 份文件并生成本地评分清单。示例任务使用日本、欧元区和美国的 CPI 数据，共 4 轮。准备阶段只布置表格和技能，不调用模型。文件数量和算术检查结果保存在 `runs/inputs/verification.json`。如需单独测试评分流程，可运行 `python benchmark.py demo --out runs/demo`，该演示使用合成数据。
 
 ## 运行模型测评
 

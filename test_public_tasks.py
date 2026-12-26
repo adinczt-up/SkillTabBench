@@ -35,8 +35,9 @@ class PublicTasks(unittest.TestCase):
             refs = {r for turn in task['turns'] for r in turn['related_tables']}
             for ref in sorted(refs):
                 records.append([task['task_id'], ref, digests[mapping[ref]]])
-        self.assertEqual(set(paths), set(entries))
-        self.assertEqual((len(paths), len(records)), (793, 322))
+        self.assertTrue(set(paths) <= set(entries))
+        self.assertEqual((len(set(paths)), len(set(entries) - set(paths))), (546, 123))
+        self.assertEqual((len(paths), len(records)), (669, 322))
         fingerprint = hashlib.sha256(json.dumps(records, ensure_ascii=False).encode()).hexdigest()
         self.assertEqual(fingerprint, '8debf2e22ca8d57b6079081762b5fc5938a87a87a4b611fd9ec4e59e4a90b5d6')
 

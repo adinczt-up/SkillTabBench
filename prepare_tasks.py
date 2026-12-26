@@ -84,10 +84,17 @@ def build(archive, out):
                 if path not in files:
                     files[path] = z.read(path)
         members = [i.filename for i in z.infolist() if not i.is_dir()]
-        bench.require(len(members) == len(files) == 669 and set(members) == set(files),
-                      "Archive does not match the task manifest")
+        assignments = sum(len(t["data_assets"]) for t in tasks)
+        reserve = set(members) - files.keys()
+        bench.require(len(members) == len(set(members)) == 669 and files.keys() <= set(members),
+                      "Invalid archive or missing assigned file")
+        bench.require((assignments, len(files), len(reserve)) == (669, 546, 123),
+                      "Unexpected task allocation")
+        # Check the entire archive, but extract only the active task inputs.
+        digests = {hashlib.sha256(data).digest() for data in files.values()}
+        digests.update(hashlib.sha256(z.read(name)).digest() for name in reserve)
+        bench.require(len(digests) == len(members), "Duplicate table content")
     bench.require(hashlib.sha256(files["Source_Data/tab_bdd3f8900b89/金属_金属.csv"]).hexdigest() == METAL_SHA, "Wrong metal CSV")
-    bench.require(len(set(files.values())) == len(files), "Duplicate table content")
     out.mkdir(parents=True, exist_ok=False)
     for name, data in files.items():
         path = out / name
@@ -95,10 +102,11 @@ def build(archive, out):
         path.write_bytes(data)
     case = [t for t in tasks if t["task_id"] == CPI]
     means = check_cpi(case[0], out)
-    report = {"revision":"shared-tables-669", "counts":bench.validate(tasks),
-              "tracked_manifest_counts":stats, "archive_file_paths":len(files),
-              "task_file_references":sum(len(t["data_assets"]) for t in tasks),
-              "distinct_full_contents":len(set(files.values())),
+    report = {"revision":"669-assignments", "counts":bench.validate(tasks),
+              "tracked_manifest_counts":stats, "archive_file_paths":len(members),
+              "task_file_references":assignments, "mean_files_per_task":round(assignments / len(tasks), 2),
+              "active_files":len(files), "reserve_files":len(reserve),
+              "distinct_full_contents":len(digests),
               "distinct_question_sequences":len({tuple(y["question"] for y in t["turns"]) for t in tasks}),
               "case_mean_yoy_percent":means, "metric_unit_tests":"passed (controlled inputs)", "model_runs":0}
     bench.write(out/"tasks.json",tasks)

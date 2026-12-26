@@ -7,7 +7,7 @@ SkillTab-Bench evaluates how agents find relevant tables, use skills and carry i
 | Resource | Contents |
 | --- | --- |
 | [Task manifest](dataset/tasks.json) | 134 dialogue records and 560 turns, with scoring criteria for each turn. |
-| [Source tables](dataset/) | 669 distinct Excel and CSV files. The 134 tasks reference them 793 times in total, averaging 5.92 files per task. |
+| [Source tables](dataset/) | The archive contains 669 distinct files. The default tasks use 546 of them, with 123 in reserve. Counting shared files once per task gives 669 assignments across 134 tasks, or 4.99 files per task. |
 | [Skill pool](paper-skills/README.md) | 93 generic and 200 table-specific skills. Agents choose skills from the available pool. |
 
 ## Offline quick start
@@ -20,7 +20,7 @@ python benchmark.py validate --tasks runs/inputs/tasks.json
 python benchmark.py run-nanobot --tasks runs/inputs/case.json --data-root runs/inputs --asset-profile paper --skills-root paper-skills --skill-mode full-skill --config config/nanobot.example.json --prepare-only --k 1 --out runs/cpi-check
 ```
 
-The first command verifies the SHA-256 digest of the table archive, extracts the tables and generates the local scoring manifest. The four-turn CPI case covers Japan, the euro area and the United States. The preparation check stages files and skills without calling a model. See `runs/inputs/verification.json` for counts and arithmetic checks. To test the scorer on synthetic inputs, run `python benchmark.py demo --out runs/demo`.
+The first command verifies the SHA-256 digest of the table archive, extracts the 546 assigned files and generates the local scoring manifest. The four-turn CPI case covers Japan, the euro area and the United States. The preparation check stages files and skills without calling a model. See `runs/inputs/verification.json` for counts and arithmetic checks. To test the scorer on synthetic inputs, run `python benchmark.py demo --out runs/demo`.
 
 ## Model evaluation
 
