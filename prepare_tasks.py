@@ -8,8 +8,7 @@ from pathlib import Path
 from statistics import mean
 import benchmark as bench
 
-ARCHIVE_SHA = "ca0222b53a0a4bb96348529f492fc35738c0391365ef9fa45054ba9762aa3039"
-SHARED_CEMENT = "Source_Data/tab_3751afee6172/2019年水泥销售与库存数据.xls"
+ARCHIVE_SHA = "819e291a9512c4b97a6c23706e1ba3b01f73ff14068afb3d4be51de4b8562d06"
 METAL_SHA = "8081c24f46266e81ba898890a608bae7b3a8e9857a88142b640ec80c8577f193"
 CPI = "tab_3ac3fb106c03"
 
@@ -17,6 +16,8 @@ def check_cpi(task, root):
     # CSV months have no leading zero. Check the original values before scoring.
     series = {}
     for asset in task["data_assets"]:
+        if asset["env_path"] not in task["required_tables"]:
+            continue
         with (root / asset["path"]).open(encoding="gb18030", newline="") as f:
             rows = [r for r in list(csv.reader(f))[1:] if r and r[0].startswith("2023")]
         values = {int(r[0][5:-1]): (float(r[2]), float(r[3])) for r in rows}
@@ -61,6 +62,9 @@ def build(archive, out):
     bench.require((len(tasks), stats["turns"], stats["score_points"], stats["empty_questions"])
                   == (134, 560, 2090, 0), "Unexpected task manifest")
     bench.require(hashlib.sha256(archive.read_bytes()).hexdigest() == ARCHIVE_SHA, "Wrong Source_Data.zip")
+    # Multiple tasks can stage the same archived file under their own workspace paths.
+    owned = {a["path"] for t in tasks for a in t["data_assets"]
+             if a["path"].startswith("Source_Data/" + t["task_id"] + "/")}
     files = {}
     with zipfile.ZipFile(archive) as z:
         for task in tasks:
@@ -72,16 +76,18 @@ def build(archive, out):
             task["required_tables"] = sorted(refs)  # Local file-level proxy only
             for a in task["data_assets"]:
                 path = a["path"]
-                shared = path == SHARED_CEMENT and task["task_id"] == "tab_99eca1714b4e"
-                bench.require((out / path).resolve().is_relative_to(out.resolve()), "Unsafe path")
-                bench.require(shared or path.startswith("Source_Data/"+task["task_id"]+"/"), "Unknown asset")
+                parts = path.split("/")
+                bench.require(len(parts) == 3 and path in owned and parts[2] not in ("", ".", "..")
+                              and not any(c in path for c in ("\\", ":"))
+                              and a["env_path"] == "datasets/" + parts[2]
+                              and (out / path).resolve().is_relative_to(out.resolve()), "Invalid source path")
                 if path not in files:
                     files[path] = z.read(path)
         members = [i.filename for i in z.infolist() if not i.is_dir()]
         bench.require(len(members) == len(files) == 669 and set(members) == set(files),
                       "Archive does not match the task manifest")
     bench.require(hashlib.sha256(files["Source_Data/tab_bdd3f8900b89/金属_金属.csv"]).hexdigest() == METAL_SHA, "Wrong metal CSV")
-    bench.require(len(set(files.values())) == 336, "Asset content count mismatch")
+    bench.require(len(set(files.values())) == len(files), "Duplicate table content")
     out.mkdir(parents=True, exist_ok=False)
     for name, data in files.items():
         path = out / name
@@ -89,7 +95,7 @@ def build(archive, out):
         path.write_bytes(data)
     case = [t for t in tasks if t["task_id"] == CPI]
     means = check_cpi(case[0], out)
-    report = {"revision":"corrected review edition", "counts":bench.validate(tasks),
+    report = {"revision":"shared-tables-669", "counts":bench.validate(tasks),
               "tracked_manifest_counts":stats, "archive_file_paths":len(files),
               "task_file_references":sum(len(t["data_assets"]) for t in tasks),
               "distinct_full_contents":len(set(files.values())),

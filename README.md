@@ -7,7 +7,7 @@ SkillTab-Bench evaluates how agents find relevant tables, use skills and carry i
 | Resource | Contents |
 | --- | --- |
 | [Task manifest](dataset/tasks.json) | 134 dialogue records and 560 turns, with scoring criteria for each turn. |
-| [Source tables](dataset/) | 669 Excel and CSV files for offline evaluation. |
+| [Source tables](dataset/) | 669 distinct Excel and CSV files. The 134 tasks reference them 793 times in total, averaging 5.92 files per task. |
 | [Skill pool](paper-skills/README.md) | 93 generic and 200 table-specific skills. Agents choose skills from the available pool. |
 
 ## Offline quick start
